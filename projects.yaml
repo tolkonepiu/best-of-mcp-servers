@@ -3555,3 +3555,12 @@ projects:
       Fill official US government forms (W-9, W-4, 1040, DS-82 and more)
       from any AI assistant via a hosted MCP server.
     category: workplace-and-productivity
+  - name: assetfeed/assetfeed-mcp
+    github_id: assetfeed/assetfeed-mcp
+    homepage: https://assetfeed.com/mcp
+    description: >-
+      Hosted MCP server with read-only mention counts, recaps and market data
+      for crypto, stocks, ETFs, forex and commodities, plus an AI text
+      detection endpoint. Remote Streamable HTTP at
+      https://api.assetfeed.com/mcp (OAuth or API key; tool calls use credits).
+    category: finance-and-fintech
