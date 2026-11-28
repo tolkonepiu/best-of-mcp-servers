@@ -1998,6 +1998,13 @@ projects:
     description:
       Provides access to OpenTelemetry traces and metrics through Logfire
     category: monitoring
+  - name: 12happyhq/12happy-mcp
+    github_id: 12happyhq/12happy-mcp
+    description: >-
+      Uptime monitoring from your AI assistant: create and pause website, API,
+      ping and port monitors, read incidents and uptime, and manage status
+      pages in 12happy (works on the free plan)
+    category: monitoring
   - name: fclairamb/solidping
     github_id: fclairamb/solidping
     description: >-
