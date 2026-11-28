@@ -3560,7 +3560,7 @@ projects:
     homepage: https://assetfeed.com/mcp
     description: >-
       Hosted MCP server with read-only mention counts, recaps and market data
-      for crypto, stocks, ETFs, forex and commodities, plus an AI text
-      detection endpoint. Remote Streamable HTTP at
+      for crypto, stocks, ETFs, forex and commodities, plus AI text detection
+      for English text and web pages. Remote Streamable HTTP at
       https://api.assetfeed.com/mcp (OAuth or API key; tool calls use credits).
     category: finance-and-fintech
