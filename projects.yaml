@@ -3548,3 +3548,10 @@ projects:
       server at https://yellowstake.com/mcp (Streamable HTTP, no account),
       plus a Node.js library.
     category: other-tools-and-integrations
+  - name: benjammartin/formsdot-mcp
+    github_id: benjammartin/formsdot-mcp
+    homepage: https://formsdot.com
+    description: >-
+      Fill official US government forms (W-9, W-4, 1040, DS-82 and more)
+      from any AI assistant via a hosted MCP server.
+    category: workplace-and-productivity
