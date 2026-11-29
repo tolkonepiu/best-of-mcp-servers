@@ -2747,6 +2747,14 @@ projects:
       once, keep secrets in the OS keychain, and get flagged when a tool
       definition changes.
     category: aggregators
+  - name: Kopachelli/x402-mcp
+    github_id: Kopachelli/x402-mcp
+    description: >-
+      MCP server exposing 487 pay-per-call x402 data APIs (1,391 endpoints:
+      government open data, scientific APIs, finance, weather, geocoding) as
+      140 curated tools plus a catalog/router. Agents sign USDC payments
+      locally from their own wallet on Base, Polygon, Arbitrum and World.
+    category: aggregators
   - name: DeanChensj/jiangshan-map
     github_id: DeanChensj/jiangshan-map
     description: >-
