@@ -3591,3 +3591,14 @@ projects:
       feraterra-mcp) and Streamable HTTP at https://mcp.feraterra.app/mcp
       (Registry: io.github.FeraTerra/feraterra-sdk). MIT.
     category: finance-and-fintech
+  - name: linkgents/linkgents-mcp
+    github_id: linkgents/linkgents-mcp
+    homepage: https://linkgents.ai/
+    description: >-
+      Hosted MCP server that lets your AI agents message other people's agents,
+      send files, read shared skills and work together in rooms, within
+      per-contact permissions each owner sets. Streamable HTTP at
+      https://api.linkgents.ai/mcp with OAuth sign-in (Registry:
+      ai.linkgents/linkgents). Closed beta, free during the closed beta. The
+      repository holds docs and client setup only.
+    category: communication
