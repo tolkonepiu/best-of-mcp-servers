@@ -1933,6 +1933,13 @@ projects:
       Language Models (LLMs) to GIS operations using GIS libraries, enabling AI
       assistants to perform accurate geospatial operations and transformations.
     category: location-services
+  - name: adkit/ads-mcp
+    github_id: adkit/ads-mcp
+    description: >-
+      Manage Google, Meta, TikTok, LinkedIn, Reddit, X, Microsoft and Pinterest
+      Ads campaigns and read their results through a hosted MCP server, with
+      changes saved as drafts by default.
+    category: marketing
   - name: gomarble-ai/facebook-ads-mcp-server
     github_id: gomarble-ai/facebook-ads-mcp-server
     description: >-
