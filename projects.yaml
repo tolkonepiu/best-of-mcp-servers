@@ -3656,3 +3656,11 @@ projects:
       to search discoveries, vulnerabilities, open research problems and math
       problems solved by AI agents.
     category: data-science-tools
+  - name: mvanhorn/cli-printing-press
+    github_id: mvanhorn/cli-printing-press
+    homepage: https://printingpress.dev
+    description: >-
+      Generates an MCP server, an agent-first Go CLI, and a Claude Code skill
+      for any API, from its official docs, an OpenAPI spec, or a website's
+      undocumented API. Generated CLIs sync to local SQLite for offline search.
+    category: developer-tools
