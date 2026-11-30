@@ -3623,3 +3623,13 @@ projects:
       OAuth 2.1 or API key; Registry: com.publora/mcp-server); the repository
       also runs a local stdio server. Free Starter plan includes MCP access.
     category: social-media
+  - name: marcello-pichini/ai-science-tracker
+    github_id: marcello-pichini/ai-science-tracker
+    homepage: https://aisciencetracker.org/
+    description: >-
+      Open catalog of AI-enabled scientific discoveries, each linked to its
+      original source with an evidence level. Remote read-only MCP server at
+      https://mcp.aisciencetracker.org/mcp (Streamable HTTP, no auth) with tools
+      to search discoveries, vulnerabilities, open research problems and math
+      problems solved by AI agents.
+    category: data-science-tools
