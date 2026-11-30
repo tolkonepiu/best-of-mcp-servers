@@ -3611,3 +3611,15 @@ projects:
       ai.linkgents/linkgents). Closed beta, free during the closed beta. The
       repository holds docs and client setup only.
     category: communication
+  - name: publora/mcp-server
+    github_id: publora/mcp-server
+    npm_id: '@publora/mcp-server'
+    homepage: https://publora.com
+    description: >-
+      Official MCP server for Publora. Draft, schedule and publish posts to
+      LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky,
+      Mastodon and Telegram, with media uploads, post and profile stats and
+      agency workspaces. Hosted at https://mcp.publora.com/mcp (Streamable HTTP,
+      OAuth 2.1 or API key; Registry: com.publora/mcp-server); the repository
+      also runs a local stdio server. Free Starter plan includes MCP access.
+    category: social-media
