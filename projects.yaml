@@ -3664,3 +3664,11 @@ projects:
       for any API, from its official docs, an OpenAPI spec, or a website's
       undocumented API. Generated CLIs sync to local SQLite for offline search.
     category: developer-tools
+
+  - name: noderings/mcp
+    github_id: noderings/mcp
+    homepage: https://noderings.com/mcp
+    description: >-
+      Search VPS plans on the NodeRings marketplace and manage VMs, DNS,
+      GeoDNS and support tickets from an MCP client.
+    category: cloud-platforms
