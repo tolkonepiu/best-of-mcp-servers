@@ -2778,6 +2778,13 @@ projects:
       reusing your components and tokens, or create frames, text, styles,
       variables and screens.
     category: architecture-and-design
+  - name: orkestralai/codesignflo
+    github_id: orkestralai/codesignflo
+    description: >-
+      Keeps Figma in sync with your Storybook and sends designers' Figma edits
+      to your coding agent as exact changes, with a check that the code matches
+      the design.
+    category: architecture-and-design
   - name: DayuanJiang/next-ai-draw-io
     github_id: DayuanJiang/next-ai-draw-io
     description: >-
