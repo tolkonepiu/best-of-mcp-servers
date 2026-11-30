@@ -1605,6 +1605,15 @@ projects:
     github_id: aaronjmars/web3-research-mcp
     description: Deep Research for crypto - free & fully local
     category: finance-and-fintech
+  - name: agent402-dev/agent402-toolkit
+    github_id: agent402-dev/agent402-toolkit
+    npm_id: "@agent402-dev/pay-mcp"
+    description: >-
+      Local stdio MCP server that pays x402 APIs in USDC on Solana (Base
+      optional) from the user's own wallet file, only within per-payment and
+      daily caps and domain and recipient allowlists the user sets; refuses
+      every payment when not configured.
+    category: finance-and-fintech
   - name: alchemyplatform/alchemy-mcp-server
     github_id: alchemyplatform/alchemy-mcp-server
     description: Allow AI agents to interact with Alchemy's blockchain APIs.
