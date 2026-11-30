@@ -716,6 +716,13 @@ projects:
       workflow recording, structured data extraction, and browser DOM
       inspection.
     category: coding-agents
+  - name: z99wE/soloknuckle
+    github_id: z99wE/soloknuckle
+    description: >-
+      Local-first quality gate for AI coding agents that scans staged changes
+      for secrets and dangerous commands, runs mutation and flaky-test checks,
+      and blocks a merge when the gate fails.
+    category: coding-agents
   - name: aymericzip/intlayer
     github_id: aymericzip/intlayer
     description: >-
