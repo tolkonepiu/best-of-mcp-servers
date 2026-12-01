@@ -3575,6 +3575,17 @@ projects:
       (npx -y ironheights mcp), or a GitHub Action. Apache-2.0, no
       account, API key or telemetry.
     category: security
+  - name: devlab-group/mcp-scanner
+    github_id: devlab-group/mcp-scanner
+    homepage: https://mcp.devlab.group
+    description: >-
+      DevLab MCP Scanner: an Apache-2.0 security scanner for MCP servers.
+      It reads source code in Go, Python, JavaScript, TypeScript, Java and
+      Rust, npm and PyPI packages, and live remote or stdio servers, traces
+      tool inputs to command, file and network sinks, flags servers that
+      accept requests without authentication and poisoned tool descriptions,
+      and reports what it could not check. JSON and SARIF output.
+    category: security
   - name: mcpfinder/mcpfinder
     github_id: mcpfinder/mcpfinder
     npm_id: "@mcpfinder/server"
