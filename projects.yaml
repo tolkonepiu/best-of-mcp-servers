@@ -3748,3 +3748,12 @@ projects:
       forms, focus guards, virtual display and hidden desktop, occlusion-proof
       capture.
     category: os-automation
+  - name: wilsonbright/ilolink-mcp
+    github_id: wilsonbright/ilolink-mcp
+    homepage: https://ilolink.com/mcp
+    description: >-
+      Official hosted MCP server from ilolink: publish documents (Markdown,
+      HTML, PDF, images) to shareable links with read analytics, and read or
+      write a shared team registry of skills, specs, plans and runbooks.
+      Remote, Streamable HTTP, OAuth 2.1 sign-in.
+    category: knowledge-and-memory
