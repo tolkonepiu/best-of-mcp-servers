@@ -125,6 +125,14 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - name: modelflare-ai/modelflare-mcp
+    github_id: modelflare-ai/modelflare-mcp
+    npm_id: "@modelflare/mcp-server"
+    homepage: https://modelflare.dev
+    description: >-
+      Image and video generation for any MCP client with one Modelflare
+      Smart API Key. Runs locally over stdio (`npx -y @modelflare/mcp-server`).
+    category: multimedia-process
   - name: Eventtia/connect-mcp-server
     github_id: Eventtia/connect-mcp-server
     homepage: https://www.eventtia.com/mcp-server/
