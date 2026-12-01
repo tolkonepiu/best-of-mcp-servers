@@ -3729,3 +3729,11 @@ projects:
       No API key required. Returns ranked results with titles, URLs,
       snippets, and optional answer summaries from multiple engines.
     category: search-data-extraction
+  - name: jeanluyac-sketch/antigravity-computer-use
+    github_id: jeanluyac-sketch/antigravity-computer-use
+    pypi_id: windows-computer-use-mcp
+    description: >-
+      Zero-disturbance Windows computer use: background input, UI Automation
+      forms, focus guards, virtual display and hidden desktop, occlusion-proof
+      capture.
+    category: os-automation
