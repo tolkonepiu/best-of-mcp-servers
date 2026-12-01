@@ -1183,6 +1183,14 @@ projects:
       dbt Core/Cloud CLI, project metadata discovery, model information, and
       semantic layer querying capabilities.
     category: data-platforms
+  - name: global-database/mcp-server
+    github_id: global-database/mcp-server
+    homepage: https://mcp.globaldatabase.com
+    description: >-
+      Official hosted MCP server for company data from 400+ official
+      registries: profiles, financials, ownership, directors, prospecting and
+      KYB checks. Connect to https://mcp.globaldatabase.com/mcp with OAuth.
+    category: data-platforms
   - name: keboola/mcp-server
     github_id: keboola/mcp-server
     description: >-
