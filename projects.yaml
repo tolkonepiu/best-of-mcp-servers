@@ -10,7 +10,6 @@ configuration:
   require_license: false
   allowed_licenses:
     - all
-
 categories:
   - category: aggregators
     title: Aggregators
@@ -125,7 +124,6 @@ categories:
   - category: other-tools-and-integrations
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
-
 projects:
   - name: editin-labs/editin-record
     github_id: editin-labs/editin-record
