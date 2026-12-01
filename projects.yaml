@@ -125,8 +125,8 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
-  - name: eventtia-tech/eventtia-mcp-server
-    github_id: eventtia-tech/eventtia-mcp-server
+  - name: Eventtia/connect-mcp-server
+    github_id: Eventtia/connect-mcp-server
     homepage: https://www.eventtia.com/mcp-server/
     description: >-
       Official hosted MCP server for Eventtia. Manage events, attendees,
