@@ -127,6 +127,15 @@ categories:
     subtitle: MCP servers for other tools and integrations
 
 projects:
+  - name: editin-labs/editin-record
+    github_id: editin-labs/editin-record
+    npm_id: editin-record
+    homepage: https://editin.app/tools/ai-screen-recorder
+    description: >-
+      Open-source AI screen recorder MCP: agents record 60 fps web demos with
+      auto-zoom and 9:16. Runs locally over stdio (`npx -y editin-record mcp`)
+      with no account or watermark.
+    category: multimedia-process
   - name: thrivedesk/thrivedesk-mcp
     github_id: thrivedesk/thrivedesk-mcp
     homepage: https://www.thrivedesk.com/mcp/
