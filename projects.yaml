@@ -125,6 +125,14 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - name: HappyMealSteak/apizone-mcp
+    github_id: HappyMealSteak/apizone-mcp
+    homepage: https://apizone.io/mcp
+    description: >-
+      Hosted, no-auth remote MCP server giving agents live status, uptime and
+      incident history for 294 popular APIs, so they can check whether Stripe,
+      OpenAI, GitHub or any other API is down before they debug.
+    category: monitoring
   - name: modelflare-ai/modelflare-mcp
     github_id: modelflare-ai/modelflare-mcp
     npm_id: "@modelflare/mcp-server"
