@@ -3794,3 +3794,15 @@ projects:
       (Streamable HTTP, OAuth 2.1) or local via npx slatebox-mcp. Listed in
       the official MCP Registry as com.slatebox/slatebox.
     category: architecture-and-design
+  - name: calypso-so/whatsapp-agent-mcp
+    github_id: calypso-so/whatsapp-agent-mcp
+    npm_id: "@calypsohq/whatsapp-agent-mcp-server"
+    homepage: https://www.calypso.so/whatsapp
+    description: >-
+      Read your team's WhatsApp CRM and shared inbox from Claude, ChatGPT or
+      Cursor: which customers are waiting, who owns each chat, and what the
+      team and the AI agent handled. Nine read-only tools; it never sends,
+      moves or closes a chat. Remote, Streamable HTTP at
+      https://whatsapp-mcp.calypso.so/whatsapp/mcp with OAuth 2.1 sign-in, or
+      run locally with an API key. MIT.
+    category: communication
