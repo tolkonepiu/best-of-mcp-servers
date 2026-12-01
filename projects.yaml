@@ -125,6 +125,15 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - name: eventtia-tech/eventtia-mcp-server
+    github_id: eventtia-tech/eventtia-mcp-server
+    homepage: https://www.eventtia.com/mcp-server/
+    description: >-
+      Official hosted MCP server for Eventtia. Manage events, attendees,
+      registrations, agendas, check-ins and payments on Eventtia from any AI
+      assistant (51 tools). Users sign in with their Eventtia account via
+      OAuth 2.1. Remote Streamable HTTP at https://connect-mcp.eventtia.com/mcp.
+    category: workplace-and-productivity
   - name: spranab/brainstorm-mcp
     github_id: spranab/brainstorm-mcp
     npm_id: brainstorm-mcp
