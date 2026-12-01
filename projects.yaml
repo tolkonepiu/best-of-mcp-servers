@@ -2072,6 +2072,14 @@ projects:
       observability data, including metrics, logs, systems, containers,
       processes, and network connections.
     category: monitoring
+  - name: LogBrewCo/mcp
+    github_id: LogBrewCo/mcp
+    homepage: https://logbrew.co
+    description: >-
+      Hosted MCP server for LogBrew error monitoring. Agents read issues, logs
+      and traces from the projects you approve, and with the write scope can
+      resolve, assign and prioritize issues.
+    category: monitoring
   - name: sunriseapps/imagesorcery-mcp
     github_id: sunriseapps/imagesorcery-mcp
     description: >-
