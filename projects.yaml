@@ -3678,3 +3678,10 @@ projects:
       Search VPS plans on the NodeRings marketplace and manage VMs, DNS,
       GeoDNS and support tickets from an MCP client.
     category: cloud-platforms
+  - name: peeyushx/weeple-mcp
+    github_id: peeyushx/weeple-mcp
+    homepage: https://www.weeple.in/tools/mcp-server
+    description: >-
+      Hosted MCP server with 217 logistics calculators (CFT, CBM, freight,
+      customs duty), India pincode search and transport quote links.
+    category: travel-and-transportation
