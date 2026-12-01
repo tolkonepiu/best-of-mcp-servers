@@ -1682,6 +1682,13 @@ projects:
     github_id: alchemyplatform/alchemy-mcp-server
     description: Allow AI agents to interact with Alchemy's blockchain APIs.
     category: finance-and-fintech
+  - name: arche-mcp-api/arche-mcp
+    github_id: arche-mcp-api/arche-mcp
+    description: >-
+      Hosted remote MCP server for SEC EDGAR filings, XBRL facts and
+      normalized financial statements of US public companies, point-in-time
+      by filing acceptance.
+    category: finance-and-fintech
   - name: ariadng/metatrader-mcp-server
     github_id: ariadng/metatrader-mcp-server
     description: Enable AI LLMs to execute trades using MetaTrader 5 platform
