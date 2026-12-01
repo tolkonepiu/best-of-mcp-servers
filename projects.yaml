@@ -3766,3 +3766,15 @@ projects:
       write a shared team registry of skills, specs, plans and runbooks.
       Remote, Streamable HTTP, OAuth 2.1 sign-in.
     category: knowledge-and-memory
+  - name: Slatebox/slatebox
+    github_id: Slatebox/slatebox
+    npm_id: slatebox-mcp
+    homepage: https://slatebox.com
+    description: >-
+      Free, open-source (MIT) team canvas. Agents create and edit mind maps,
+      flowcharts, architecture diagrams, Gantt plans and presentations as
+      editable notes on a live slate the team edits too. Mermaid in and out,
+      draw.io and Visio import. Hosted at https://app.slatebox.com/mcp
+      (Streamable HTTP, OAuth 2.1) or local via npx slatebox-mcp. Listed in
+      the official MCP Registry as com.slatebox/slatebox.
+    category: architecture-and-design
