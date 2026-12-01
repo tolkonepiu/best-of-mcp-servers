@@ -125,6 +125,14 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - name: spranab/brainstorm-mcp
+    github_id: spranab/brainstorm-mcp
+    npm_id: brainstorm-mcp
+    description: >-
+      Runs multi-round debates between several models (GPT, Gemini, DeepSeek,
+      Claude, local Ollama), then returns a structured synthesis with the
+      recommendation, tradeoffs and the strongest disagreement.
+    category: developer-tools
   - name: editin-labs/editin-record
     github_id: editin-labs/editin-record
     npm_id: editin-record
