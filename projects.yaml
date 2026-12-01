@@ -3705,3 +3705,11 @@ projects:
       Hosted MCP server with 217 logistics calculators (CFT, CBM, freight,
       customs duty), India pincode search and transport quote links.
     category: travel-and-transportation
+  - name: scaff-search/scaff-search
+    github_id: scaff-search/scaff-search
+    homepage: https://search.scaff.dev
+    description: >-
+      Free web search for AI agents via remote MCP (Streamable HTTP).
+      No API key required. Returns ranked results with titles, URLs,
+      snippets, and optional answer summaries from multiple engines.
+    category: search-data-extraction
