@@ -3610,17 +3610,6 @@ projects:
       DMARC through the hosted Apify MCP endpoint. Users connect with their
       own Apify account (OAuth or API token) and pay per event.
     category: search-data-extraction
-  - name: truonggiang0111/b2b-market-intel-mcp
-    github_id: truonggiang0111/b2b-market-intel-mcp
-    description: >-
-      Zero-dependency Node.js stdio MCP server (npx) with a hosted Apify PPE
-      catalog for B2B market intelligence. Three zero-key local tools decode
-      Google News CBMi/AU_yqL URLs and preview UK Gov Contracts Finder
-      tenders and ClinicalTrials.gov biotech leads; optional APIFY_TOKEN
-      batch tools and hosted Apify PPE Actors (mcp.apify.com) add RAG
-      article extraction, iOS/Play 1-star churn, UK/AU direct jobs, and
-      Google Ads Transparency data.
-    category: search-data-extraction
   - name: evergreen-it-dev/folio
     github_id: evergreen-it-dev/folio
     description: >-
@@ -3661,17 +3650,6 @@ projects:
       for crypto, stocks, ETFs, forex and commodities, plus AI text detection
       for English text and web pages. Remote Streamable HTTP
       (OAuth or API key; tool calls use credits).
-    category: finance-and-fintech
-  - name: FeraTerra/feraterra-sdk
-    github_id: FeraTerra/feraterra-sdk
-    pypi_id: feraterra-sdk
-    npm_id: feraterra-mcp
-    description: >-
-      24-tool MCP gateway and SDK for FeraTerra sovereign CLOB spot,
-      perpetuals, stateless order preview, flash arbitrage, and L2 Merkle
-      custody on Base. Runs over stdio (uvx feraterra-sdk or npx -y
-      feraterra-mcp) and Streamable HTTP
-      (Registry: io.github.FeraTerra/feraterra-sdk). MIT.
     category: finance-and-fintech
   - name: linkgents/linkgents-mcp
     github_id: linkgents/linkgents-mcp
