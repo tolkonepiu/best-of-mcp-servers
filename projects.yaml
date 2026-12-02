@@ -3763,3 +3763,8 @@ projects:
       The repo holds client configs, a Gemini CLI extension, an agent plugin
       and docs (MIT).
     category: travel-and-transportation
+  - name: jitbit/jitbit-helpdesk-mcp
+    github_id: jitbit/jitbit-helpdesk-mcp
+    description: Official MCP server for Jitbit Helpdesk. Lets AI assistants search, list and read support tickets on SaaS or on-premise Jitbit, as a stdio proxy to the built-in Jitbit MCP endpoint.
+    npm_id: jitbit-helpdesk-mcp
+    category: support-and-service-management
