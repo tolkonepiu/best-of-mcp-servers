@@ -125,6 +125,12 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - name: imiraoui/rivalead-mcp
+    github_id: imiraoui/rivalead-mcp
+    description: >-
+      Track competitor pricing and product changes, compare positioning,
+      and prepare sales battlecards with a Rivalead workspace token.
+    category: marketing
   - name: GWIX-ai/gwix-mcp
     github_id: GWIX-ai/gwix-mcp
     description: >-
