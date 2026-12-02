@@ -125,6 +125,14 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - name: GWIX-ai/gwix-mcp
+    github_id: GWIX-ai/gwix-mcp
+    description: >-
+      GWIX gives AI agents cited market intelligence: advertised pay
+      percentiles, hiring demand, company hiring, occupation code mapping and
+      government economic statistics for over 240 countries and major
+      territories, with source, data release and sample size on every answer.
+    category: finance-and-fintech
   - name: tristan-mcinnis/china-snapshot-mcp
     github_id: tristan-mcinnis/china-snapshot-mcp
     description: >-
