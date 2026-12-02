@@ -3753,3 +3753,13 @@ projects:
       are free; paid tools use one-time prepaid credits with a daily free
       trial. The repo holds client configs and docs (MIT).
     category: workplace-and-productivity
+  - name: iquota/iquota-mcp
+    github_id: iquota/iquota-mcp
+    description: >-
+      iQuota Hotels, a hosted remote MCP server (Streamable HTTP, no account or
+      API key): search live availability and official rates of independent
+      hotels, apartments and villas, re-check the price and book direct with
+      the property on the traveler's confirmation; payment at the property.
+      The repo holds client configs, a Gemini CLI extension, an agent plugin
+      and docs (MIT).
+    category: travel-and-transportation
