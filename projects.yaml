@@ -3821,3 +3821,13 @@ projects:
       https://whatsapp-mcp.calypso.so/whatsapp/mcp with OAuth 2.1 sign-in, or
       run locally with an API key. MIT.
     category: communication
+  - name: aifusionone/allai-mcp
+    github_id: aifusionone/allai-mcp
+    description: >-
+      All AI Data API, our hosted remote MCP server (Streamable HTTP at
+      https://allai-api.allaihq.workers.dev/mcp): invoices and quotes as PDF,
+      Markdown/HTML/.docx template fill, 20 fillable PDF and Word business and
+      safety documents, calculators and a forms catalog. Nine catalog tools
+      are free; paid tools use one-time prepaid credits with a daily free
+      trial. The repo holds client configs and docs (MIT).
+    category: workplace-and-productivity
