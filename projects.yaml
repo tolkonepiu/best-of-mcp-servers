@@ -3671,6 +3671,14 @@ projects:
       OAuth 2.1 or API key; Registry: com.publora/mcp-server); the repository
       also runs a local stdio server. Free Starter plan includes MCP access.
     category: social-media
+  - name: xtikapi/xtikapi
+    github_id: xtikapi/xtikapi
+    npm_id: "@xtikapi/mcp"
+    pypi_id: xtikapi-mcp
+    description: >-
+      Hosted and stdio MCP server for public posts, videos, comments, creators
+      and trends across 19 social platforms (Douyin, Xiaohongshu, WeChat, TikTok, YouTube, X, Reddit)
+    category: social-media
   - name: marcello-pichini/ai-science-tracker
     github_id: marcello-pichini/ai-science-tracker
     description: >-
