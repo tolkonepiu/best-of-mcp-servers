@@ -125,6 +125,13 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - name: tristan-mcinnis/china-snapshot-mcp
+    github_id: tristan-mcinnis/china-snapshot-mcp
+    description: >-
+      Hosted remote MCP server for dated, sourced Chinese government
+      publications, official indicator prints and platform attention, each
+      record with a first-party source URL.
+    category: search-data-extraction
   - name: mifsopo1/MifBlender
     github_id: mifsopo1/MifBlender
     pypi_id: mifblender-mcp
