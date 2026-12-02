@@ -125,6 +125,13 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - name: mifsopo1/MifBlender
+    github_id: mifsopo1/MifBlender
+    pypi_id: mifblender-mcp
+    description: >-
+      Free MCP server and Blender add-on with 724 typed tools that read each
+      result back.
+    category: art-and-culture
   - name: HappyMealSteak/apizone-mcp
     github_id: HappyMealSteak/apizone-mcp
     homepage: https://apizone.io/mcp
