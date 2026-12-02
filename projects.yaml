@@ -125,7 +125,7 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
-  - name: Rivalead
+  - name: imiraoui/rivalead-mcp
     github_id: imiraoui/rivalead-mcp
     description: >-
       Track competitor pricing and product changes, compare positioning,
