@@ -125,6 +125,15 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - name: tom-otto-engineer/launch-llama-cursor-plugin
+    github_id: tom-otto-engineer/launch-llama-cursor-plugin
+    homepage: https://tools.launchllama.co
+    description: >-
+      Launch Llama Tools MCP: hosted, no-auth remote MCP server for launching a
+      product. Checks launch readiness, plans and logs submissions to up to 268
+      directories, opens a free listing and distributes launches to 70,000+
+      founders via newsletters and social channels. 26 tools.
+    category: marketing
   - name: tristan-mcinnis/china-snapshot-mcp
     github_id: tristan-mcinnis/china-snapshot-mcp
     description: >-
