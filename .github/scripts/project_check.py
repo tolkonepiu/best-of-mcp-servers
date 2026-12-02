@@ -1,4 +1,4 @@
-"""Check GitHub availability for added or modified PR projects."""
+"""Check descriptions and GitHub availability for added or modified PR projects."""
 
 import argparse
 import json
@@ -11,10 +11,19 @@ from urllib.request import Request, urlopen
 
 import yaml
 
+from project_yaml import project_document, removed_entries
+
 
 GITHUB_ID = re.compile(
     r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?/"
     r"[A-Za-z0-9_.-]{1,100}\Z"
+)
+DESCRIPTION_URL = re.compile(
+    r"[a-z][a-z0-9+.-]*://[^\s<>\"']+"
+    r"|(?<![\w/])//[^\s/<>\"']+"
+    r"|(?<!\w)www\.[^\s<>\"']+"
+    r"|\b(?:mailto|tel|data):[^\s<>\"']+",
+    re.IGNORECASE,
 )
 
 
@@ -57,6 +66,22 @@ def select_projects(base_path, head_path):
     return [project for key, project in head.items() if base.get(key) != project]
 
 
+def check_additions(base_path, head_path):
+    """Auto-merge gate: removing complete new records must reconstruct base."""
+    original = Path(base_path).read_bytes()
+    project_document(original)
+    text, document, nodes = project_document(Path(head_path).read_bytes())
+    base = load_projects(base_path)
+    head = load_projects(head_path)
+    added = {index for index, key in enumerate(head) if key not in base}
+    if not added:
+        raise ValueError("Add at least one new project")
+    retained, count = removed_entries(text, document, nodes, added)
+    if retained != original:
+        raise ValueError("Only complete new project lines may be inserted in projects")
+    print(f"Auto-merge additions check passed for {count} new projects.")
+
+
 def check_repository(github_id, token):
     request = Request(
         f"https://api.github.com/repos/{github_id}",
@@ -85,6 +110,14 @@ def check_repository(github_id, token):
 
 def check_projects(base_path, head_path, token):
     selected = select_projects(base_path, head_path)
+    for project in selected:
+        if "homepage" in project:
+            raise ValueError(f"{project['github_id']}: homepage must be absent")
+        description = project.get("description")
+        if not isinstance(description, str) or not description.strip():
+            raise ValueError(f"{project['github_id']}: description must be a nonempty string")
+        if DESCRIPTION_URL.search(description):
+            raise ValueError(f"{project['github_id']}: description must not contain URLs")
     if selected and not token:
         raise ValueError("GH_TOKEN is required to check repositories")
     for project in selected:
@@ -96,12 +129,17 @@ def check_projects(base_path, head_path, token):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--additions-only", action="store_true",
+                        help="Validate auto-merge insertion policy without network requests")
     parser.add_argument("base_yaml")
     parser.add_argument("head_yaml")
     args = parser.parse_args()
     try:
-        check_projects(args.base_yaml, args.head_yaml, os.environ.get("GH_TOKEN"))
-    except (OSError, UnicodeError, ValueError) as exc:
+        if args.additions_only:
+            check_additions(args.base_yaml, args.head_yaml)
+        else:
+            check_projects(args.base_yaml, args.head_yaml, os.environ.get("GH_TOKEN"))
+    except (OSError, UnicodeError, ValueError, yaml.YAMLError) as exc:
         message = str(exc).replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
         print(f"::error::{message}", file=sys.stderr)
         return 1

@@ -17,6 +17,13 @@ jobs:
       contents: write
       pull-requests: write
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.workflow_sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install dependencies
+        run: python3 -m pip install --requirement .github/scripts/requirements.txt
       - name: Enable native auto-merge for checked projects-only PRs
         shell: bash
         env:
@@ -33,6 +40,17 @@ jobs:
                 .[0].status == "modified" and .[0].previous_filename == null and
                 .[0].additions > 0 and .[0].deletions == 0')
             if [[ "$eligible" == true ]]; then
+              base_sha=$(gh api "repos/$GH_REPO/pulls/$number" --jq .base.sha)
+              snapshots=$(mktemp -d "$RUNNER_TEMP/automerge-projects.XXXXXX")
+              if ! git fetch --no-tags origin "$base_sha" "$HEAD_SHA" ||
+                 ! merge_base=$(git merge-base "$base_sha" "$HEAD_SHA") ||
+                 [[ -n "$(git diff --summary "$merge_base" "$HEAD_SHA")" ]] ||
+                 ! git show "$merge_base:projects.yaml" > "$snapshots/base.yaml" ||
+                 ! git show "$HEAD_SHA:projects.yaml" > "$snapshots/head.yaml" ||
+                 ! python3 .github/scripts/project_check.py --additions-only "$snapshots/base.yaml" "$snapshots/head.yaml"; then
+                echo "::notice::Skipping PR #$number: not exclusively new project additions"
+                continue
+              fi
               gh pr merge "$number" --repo "$GH_REPO" --auto --squash --match-head-commit "$HEAD_SHA"
             fi
           done

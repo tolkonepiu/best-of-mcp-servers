@@ -30,11 +30,15 @@ Add a project by modifying the [projects.yaml](https://github.com/tolkonepiu/bes
 Before opening a pull request, please ensure that you adhere to the following guidelines:
 
 - Please make sure that the project was not already added or suggested to this best-of list. You can ensure this by searching the projects.yaml, the Readme, and the open pull requests.
+- For automatic merging, the entire pull request must contain only added lines introducing new entries in the `projects:` collection of `projects.yaml`. Changes to existing entries, other YAML sections, or other files require manual merging.
 - Set `name` to exactly the same value as `github_id`, including letter case (`owner/repo`).
+- Provide a `github_id` pointing to an accessible public GitHub repository and a non-empty `description`.
+- Do not include the `homepage` field, even with an empty or `null` value. Do not put explicit URLs in `description` (including links with a scheme, `//host`, or `www.` links). Bare domains and names such as `Node.js` are allowed.
 - Add the project to the `projects.yaml` and never to the `README.md` file directly. Use the yaml format and the properties documented in the [project properties](#project-properties) section below to add a new project, for example:
     ```yaml
     - name: tensorflow/tensorflow
       github_id: tensorflow/tensorflow
+      description: An open-source machine learning framework.
       pypi_id: tensorflow
       conda_id: tensorflow
       labels: ["tensorflow"]
@@ -51,6 +55,7 @@ Update a project by modifying the [projects.yaml](https://github.com/tolkonepiu/
 Before opening a pull request, please ensure that you adhere to the following guidelines:
 
 - Only update the project in the `projects.yaml` and never to the `README.md` file directly. Use the yaml format and the properties documented in the [project properties](#project-properties) section below to update a new project.
+- Updated projects must follow the same metadata rules: a non-empty `description` without explicit URLs, no `homepage` field, and a passing GitHub repository check.
 - Please create an individual pull request for each project.
 - Please use the following title format for the pull request: `Update project: project-name`.
 
@@ -67,7 +72,11 @@ Before opening a pull request, please ensure that you adhere to the following gu
     </tr>
     <tr>
         <td><code>github_id</code></td>
-        <td>Github ID of the project based on user or organization and the repository name, e.g. <code>best-of-lists/best-of-generator</code>.</td>
+        <td>Required ID of an accessible public GitHub repository, based on the user or organization and repository name, e.g. <code>best-of-lists/best-of-generator</code>.</td>
+    </tr>
+    <tr>
+        <td><code>description</code></td>
+        <td>Required non-empty text describing the project, without explicit URLs. Bare domains and names such as <code>Node.js</code> are allowed.</td>
     </tr>
     <tr>
         <td colspan="2"><b>Optional Properties:</b></td>
