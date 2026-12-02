@@ -1885,6 +1885,14 @@ projects:
       robust validation architecture, versioning, and a public
       collection of shareable content.
     category: knowledge-and-memory
+  - name: solderwright/solderwright-mcp
+    github_id: solderwright/solderwright-mcp
+    homepage: https://solderwright.com/connect/
+    description: >-
+      Hosted MCP for circuit design: describe a circuit, then review,
+      simulate and export KiCad and fab files. You remain responsible.
+      No authentication. Endpoint https://mcp.solderwright.com/mcp.
+    category: embedded-system
   - name: lostintangent/gistpad-mcp
     github_id: lostintangent/gistpad-mcp
     description: >-
