@@ -12,8 +12,6 @@ Contributions are encouraged and always welcome! To add or update projects, modi
 
 The project's `name` must exactly equal its `github_id`, including letter case (`owner/repo`).
 
-For questions and suggestions, contact [me@popov.wtf](mailto:me@popov.wtf).
-
 For more information on how to add or update projects, please read the [contribution guidelines](https://github.com/tolkonepiu/best-of-mcp-servers/blob/main/CONTRIBUTING.md). By participating in this project, you agree to abide by its [Code of Conduct](https://github.com/tolkonepiu/best-of-mcp-servers/blob/main/.github/CODE_OF_CONDUCT.md).
 
 ## License
