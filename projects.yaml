@@ -126,6 +126,13 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - name: Outreachgenie/outreachgenie-linkedin-mcp
+    github_id: Outreachgenie/outreachgenie-linkedin-mcp
+    description: >-
+      Hosted OAuth MCP access to saved prospects, lists and outreach flows in
+      an authorized OutreachGenie workspace. Account required; proprietary
+      service with MIT-licensed setup documentation, independent of LinkedIn.
+    category: customer-data-platforms
   - name: imiraoui/rivalead-mcp
     github_id: imiraoui/rivalead-mcp
     description: >-
