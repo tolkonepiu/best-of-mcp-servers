@@ -3815,3 +3815,11 @@ projects:
       Read-only MCP server for Laravel log files with paginated,
       level-filtered reads and secret redaction.
     category: monitoring
+  - name: qrdxinc/qrdx
+    github_id: qrdxinc/qrdx
+    description: >-
+      Hosted MCP server for styled QR codes with a scan score, barcodes, and
+      Wi-Fi, contact and payment codes, over Streamable HTTP on mcp.qrdx.dev.
+      Most tools need no account or key; the four dynamic-code tools ask you
+      to sign in.
+    category: multimedia-process
