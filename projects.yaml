@@ -3809,3 +3809,7 @@ projects:
       own block and allow rules. Returns send, challenge, hold or drop with a
       score. Remote, OAuth 2.1.
     category: security
+  - name: lincyang720/type-chart-calculator
+    github_id: lincyang720/type-chart-calculator
+    description: TypeMatchup provides five read-only tools for Pokémon lookups and single- or dual-type damage calculations.
+    category: gaming
