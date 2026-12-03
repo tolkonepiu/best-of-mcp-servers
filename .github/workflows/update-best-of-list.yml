@@ -46,7 +46,7 @@ jobs:
           git fetch --tags --force
           git show-ref --tags --verify --quiet -- "refs/tags/$VERSION" && echo "VERSION=$(date '+%Y.%m.%d-%H.%M')" >> "$GITHUB_ENV" || exit 0
       - name: update-best-of-list
-        uses: tolkonepiu/best-of-update-action@45d8ec4c0c92da451414e1ff318b2846af567f7c # v1.1.0
+        uses: tolkonepiu/best-of-update-action@c061dc2ef8fc2f2179ce8f3d4183743ea348c7ae # v1.1.1
         with:
           github_key: ${{ secrets.GH_API_TOKEN }}
       - name: create-app-token
