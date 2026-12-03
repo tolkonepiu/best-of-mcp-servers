@@ -3809,3 +3809,12 @@ projects:
       own block and allow rules. Returns send, challenge, hold or drop with a
       score. Remote, OAuth 2.1.
     category: security
+  - name: DiffCI/core
+    github_id: DiffCI/core
+    npm_id: "@diffci.com/diffci"
+    description: >-
+      Verification for AI coding agents: MCP server and CLI that work out which
+      tests and checks a change affects, run them before push, and leave a
+      receipt. Falls back to the full suite when the evidence is incomplete.
+      Hosted streamable-http endpoint or local stdio; MIT.
+    category: developer-tools
