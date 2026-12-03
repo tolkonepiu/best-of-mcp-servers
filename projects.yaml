@@ -3809,3 +3809,9 @@ projects:
       own block and allow rules. Returns send, challenge, hold or drop with a
       score. Remote, OAuth 2.1.
     category: security
+  - name: prajwal89/laravel-logs-mcp
+    github_id: prajwal89/laravel-logs-mcp
+    description: >-
+      Read-only MCP server for Laravel log files with paginated,
+      level-filtered reads and secret redaction.
+    category: monitoring
