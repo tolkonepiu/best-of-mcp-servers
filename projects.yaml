@@ -3790,8 +3790,9 @@ projects:
     github_id: kowalcg/inbox-switchboard
     npm_id: inbox-switchboard
     description: >-
-      A free local MCP server that connects any number of Gmail and Google
-      Workspace mailboxes. Search, read, label, draft, reply and send, with
+      A free local MCP server that connects Gmail, Outlook, Microsoft 365,
+      iCloud, Yahoo and any IMAP mailbox. Search one inbox or all of them,
+      read, file, attach and save files, draft, unsubscribe and send, with
       an optional drafts-only mode.
     category: communication
   - name: querytap/querytap.dev
