@@ -3824,3 +3824,10 @@ projects:
       Most tools need no account or key; the four dynamic-code tools ask you
       to sign in.
     category: multimedia-process
+  - name: thebareminimo/minimo-mcp
+    github_id: thebareminimo/minimo-mcp
+    description: >-
+      Hosted Minimo MCP server (Streamable HTTP on api.minimo.it, OAuth or API
+      key) to run email, WhatsApp and SMS campaigns, automations, contacts and
+      the shared inbox from Claude, ChatGPT or Cursor.
+    category: marketing
