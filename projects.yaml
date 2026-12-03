@@ -139,6 +139,13 @@ projects:
       Track competitor pricing and product changes, compare positioning,
       and prepare sales battlecards with a Rivalead workspace token.
     category: marketing
+  - name: JoodasCode/okaytosend-plugin
+    github_id: JoodasCode/okaytosend-plugin
+    description: >-
+      Verify marketing emails before an AI agent sends them. Checks every price,
+      date and offer against the brand's own pages and files, and finds dead
+      links, leftover merge tags and discount maths that doesn't add up.
+    category: marketing
   - name: GWIX-ai/gwix-mcp
     github_id: GWIX-ai/gwix-mcp
     description: >-
