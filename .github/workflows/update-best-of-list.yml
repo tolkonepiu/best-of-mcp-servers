@@ -6,6 +6,10 @@ on:
       version:
         description: "Version to use for this update"
         required: false
+      automerge:
+        description: "Enable auto-merge for the update PR"
+        type: boolean
+        default: true
   schedule:
     - cron: "0 0 * * 3" # Runs at 00:00 on Wednesday UTC
 
@@ -71,6 +75,7 @@ jobs:
           title: Update best-of list for version ${{ env.VERSION }}
       - name: enable-auto-merge
         if: >-
+          (github.event_name != 'workflow_dispatch' || inputs.automerge) &&
           steps.update-pr.outputs.pull-request-number != '' &&
           (steps.update-pr.outputs.pull-request-operation == 'created' ||
            steps.update-pr.outputs.pull-request-operation == 'updated')
