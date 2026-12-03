@@ -1805,6 +1805,17 @@ projects:
       Form 4 insider filings, Base token verdicts, and quant tools, with
       pay-per-call USDC via x402.
     category: finance-and-fintech
+  - name: sirenic-eu/sirenic-mcp
+    github_id: sirenic-eu/sirenic-mcp
+    npm_id: sirenic-mcp
+    homepage: https://api.sirenic.eu/en
+    description: >-
+      Company data from the official French and European registers for AI
+      agents: search, profiles, filed accounts, KYB files, sanctions
+      screening, VAT and IBAN checks. Local stdio server (npx -y sirenic-mcp)
+      paid per call with an API key (150 free calls a month) or an x402
+      wallet; hosted endpoint at https://api.sirenic.eu/mcp. MIT.
+    category: finance-and-fintech
   - name: CoderGamester/mcp-unity
     github_id: CoderGamester/mcp-unity
     description:
