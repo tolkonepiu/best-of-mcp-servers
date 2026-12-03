@@ -1,4 +1,3 @@
-# Based on https://github.com/best-of-lists/best-of-update-action/blob/v0.8.5/workflows/update-best-of-list.yml
 name: update-best-of-list
 
 on:
@@ -7,6 +6,10 @@ on:
       version:
         description: "Version to use for this update"
         required: false
+      automerge:
+        description: "Enable auto-merge for the update PR"
+        type: boolean
+        default: true
   schedule:
     - cron: "0 0 * * 3" # Runs at 00:00 on Wednesday UTC
 
@@ -43,9 +46,8 @@ jobs:
           git fetch --tags --force
           git show-ref --tags --verify --quiet -- "refs/tags/$VERSION" && echo "VERSION=$(date '+%Y.%m.%d-%H.%M')" >> "$GITHUB_ENV" || exit 0
       - name: update-best-of-list
-        uses: best-of-lists/best-of-update-action@ee4e7b88df0e3538d496eab82fe5b4e613c999ef # v0.8.5
+        uses: tolkonepiu/best-of-update-action@056877379ab2252d89f8515cd36ff809de4aa99a # v1.0.0
         with:
-          libraries_key: ${{ secrets.LIBRARIES_KEY }}
           github_key: ${{ secrets.GH_API_TOKEN }}
       - name: create-app-token
         id: app
@@ -73,6 +75,7 @@ jobs:
           title: Update best-of list for version ${{ env.VERSION }}
       - name: enable-auto-merge
         if: >-
+          (github.event_name != 'workflow_dispatch' || inputs.automerge) &&
           steps.update-pr.outputs.pull-request-number != '' &&
           (steps.update-pr.outputs.pull-request-operation == 'created' ||
            steps.update-pr.outputs.pull-request-operation == 'updated')
