@@ -3803,7 +3803,6 @@ projects:
     category: search-data-extraction
   - name: wilsonbright/sortance-mcp
     github_id: wilsonbright/sortance-mcp
-    homepage: https://sortance.com/docs/mcp
     description: >-
       Hosted MCP server that checks email addresses at signup: disposable
       domains, no mail server, typo domains and made-up addresses, plus your
