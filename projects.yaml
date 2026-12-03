@@ -3811,5 +3811,7 @@ projects:
     category: security
   - name: prajwal89/laravel-logs-mcp
     github_id: prajwal89/laravel-logs-mcp
-    description: Read-only MCP server for Laravel log files with paginated, level-filtered reads and secret redaction.
+    description: >-
+      Read-only MCP server for Laravel log files with paginated,
+      level-filtered reads and secret redaction.
     category: monitoring
