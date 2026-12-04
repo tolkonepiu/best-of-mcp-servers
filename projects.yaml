@@ -3862,3 +3862,10 @@ projects:
       generate and run C/C++ unit and integration tests for functional-safety
       projects. Requires a licensed CT installation.
     category: developer-tools
+  - name: west-kite-org/west-kite-mcp
+    github_id: west-kite-org/west-kite-mcp
+    description: >-
+      The data API for the physical world: US land, buildings and ownership,
+      energy, transport, environmental risk and economic activity from 13,000+
+      sources, through a hosted MCP server with OAuth.
+    category: location-services
