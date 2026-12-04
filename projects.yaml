@@ -3846,3 +3846,10 @@ projects:
       key) to run email, WhatsApp and SMS campaigns, automations, contacts and
       the shared inbox from Claude, ChatGPT or Cursor.
     category: marketing
+  - name: SuresoftTechnologies/dvera-plugin
+    github_id: SuresoftTechnologies/dvera-plugin
+    description: >-
+      Local MCP server and agent skills that drive Suresoft CT to set up,
+      generate and run C/C++ unit and integration tests for functional-safety
+      projects. Requires a licensed CT installation.
+    category: developer-tools
