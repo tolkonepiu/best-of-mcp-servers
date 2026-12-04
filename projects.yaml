@@ -3309,3 +3309,10 @@ projects:
       for AI coding agents. Features 12.9 ms recall, 0 LLM write fees, free
       memory uploads, and runs over stdio (`npx -y @kolivri/memoreal-mcp`).
     category: knowledge-and-memory
+  - github_id: SwarmMonkey/corral-mcp
+    description: >-
+      AI usage analytics for teams. A hosted MCP server with OAuth that logs
+      each finished AI task, so a team sees models, agents, tokens and
+      estimated cost by person and project across Claude Code, Cursor, Codex
+      and other AI apps on one dashboard.
+    category: monitoring
