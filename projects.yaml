@@ -3316,3 +3316,9 @@ projects:
       estimated cost by person and project across Claude Code, Cursor, Codex
       and other AI apps on one dashboard.
     category: monitoring
+  - github_id: hussamsi2040/transcriptlab-claude-plugin
+    description: >-
+      Hosted MCP server for timestamped YouTube captions, explicit speech-to-text
+      transcription of public media URLs, transcript search, TXT, JSON, SRT, VTT
+      and Markdown exports, and batch jobs. Remote over Streamable HTTP with OAuth.
+    category: multimedia-process
