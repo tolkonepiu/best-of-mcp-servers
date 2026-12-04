@@ -26,8 +26,8 @@ jobs:
         run: python .github/scripts/maintain_projects.py cleanup
       - name: update-repository-identities
         run: python .github/scripts/maintain_projects.py update-github-ids
-      - name: remove-duplicate-names
-        run: python .github/scripts/maintain_projects.py remove-duplicate-names
+      - name: remove-duplicate-github-ids
+        run: python .github/scripts/maintain_projects.py remove-duplicate-github-ids
       - name: create-app-token
         id: app
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0

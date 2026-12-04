@@ -25,6 +25,8 @@ DESCRIPTION_URL = re.compile(
     r"|\b(?:mailto|tel|data):[^\s<>\"']+",
     re.IGNORECASE,
 )
+# The update action derives these from GitHub and rejects them in project YAML.
+FORBIDDEN_FIELDS = ("name", "homepage", "license", "license_url")
 
 
 def load_projects(path):
@@ -52,7 +54,7 @@ def load_projects(path):
         key = github_id.lower()
         if key in projects:
             raise ValueError(f"{prefix}: duplicate github_id {github_id!r}")
-        for field in ("name", "description", "category"):
+        for field in ("description", "category"):
             if field in project and not isinstance(project[field], str):
                 raise ValueError(f"{prefix}: {field} must be a string")
         projects[key] = project
@@ -111,8 +113,9 @@ def check_repository(github_id, token):
 def check_projects(base_path, head_path, token):
     selected = select_projects(base_path, head_path)
     for project in selected:
-        if "homepage" in project:
-            raise ValueError(f"{project['github_id']}: homepage must be absent")
+        for field in FORBIDDEN_FIELDS:
+            if field in project:
+                raise ValueError(f"{project['github_id']}: {field} must be absent")
         description = project.get("description")
         if not isinstance(description, str) or not description.strip():
             raise ValueError(f"{project['github_id']}: description must be a nonempty string")
@@ -121,8 +124,6 @@ def check_projects(base_path, head_path, token):
     if selected and not token:
         raise ValueError("GH_TOKEN is required to check repositories")
     for project in selected:
-        if project.get("name") != project["github_id"]:
-            raise ValueError(f"{project['github_id']}: name must exactly equal github_id")
         check_repository(project["github_id"], token)
     print(f"GitHub availability check passed for {len(selected)} added/modified projects.")
 

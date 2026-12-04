@@ -49,11 +49,9 @@ def project_document(original):
         if not isinstance(node, yaml.MappingNode) or node.flow_style:
             raise ValueError("YAML projects must contain block mappings")
         project = data["projects"][index]
-        for field in ("github_id", "name"):
-            if field in project and (
-                not isinstance(project[field], str) or not project[field].strip()
-            ):
-                raise ValueError(f"YAML {field} must be a nonempty string")
+        github_id = project.get("github_id")
+        if not isinstance(github_id, str) or not github_id.strip():
+            raise ValueError("YAML github_id must be a nonempty string")
     return text, data, projects
 
 
