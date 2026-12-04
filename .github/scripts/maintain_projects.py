@@ -83,22 +83,19 @@ def updated_identities(original, rows):
             raise ValueError(f"Invalid repository rename: {old!r} -> {updated!r}")
         for project in expected:
             if project.get("github_id", "").strip().casefold() == old.casefold():
-                project["name"] = project["github_id"] = updated
+                project["github_id"] = updated
     edits = []
     count = 0
     for project, renamed, node in zip(data["projects"], expected, projects.value):
         if project != renamed:
-            if "name" not in project:
-                raise ValueError("Renamed YAML project must have a name")
             fields = {key.value: value for key, value in node.value}
-            for field in ("name", "github_id"):
-                scalar = fields[field]
-                if scalar.style not in (None, "'", '"'):
-                    raise ValueError(f"Renamed YAML {field} must use a single-line scalar")
-                replacement = renamed[field]
-                if scalar.style:
-                    replacement = scalar.style + replacement + scalar.style
-                edits.append((scalar.start_mark.index, scalar.end_mark.index, replacement))
+            scalar = fields["github_id"]
+            if scalar.style not in (None, "'", '"'):
+                raise ValueError("Renamed YAML github_id must use a single-line scalar")
+            replacement = renamed["github_id"]
+            if scalar.style:
+                replacement = scalar.style + replacement + scalar.style
+            edits.append((scalar.start_mark.index, scalar.end_mark.index, replacement))
             count += 1
     for start, end, replacement in sorted(edits, reverse=True):
         text = text[:start] + replacement + text[end:]
@@ -118,18 +115,16 @@ def update_github_ids(projects, history, dry_run=False):
     return count
 
 
-def remove_duplicate_names(projects, dry_run=False):
+def remove_duplicate_github_ids(projects, dry_run=False):
     original = projects.read_bytes()
     text, data, nodes = project_document(original)
-    names = set()
+    seen = set()
     removed = set()
     for index, project in enumerate(data["projects"]):
-        if "name" not in project:
-            raise ValueError("YAML project must have a name for duplicate removal")
-        name = project["name"].strip().casefold()
-        if name in names:
+        github_id = project["github_id"].strip().casefold()
+        if github_id in seen:
             removed.add(index)
-        names.add(name)
+        seen.add(github_id)
     updated, count = removed_entries(text, data, nodes, removed)
     if not dry_run and updated != original:
         projects.write_bytes(updated)
@@ -151,14 +146,14 @@ def cleanup(projects, history, dry_run=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action",
-                        choices=("cleanup", "update-github-ids", "remove-duplicate-names"))
+                        choices=("cleanup", "update-github-ids", "remove-duplicate-github-ids"))
     parser.add_argument("--projects", type=Path, default=Path("projects.yaml"))
     parser.add_argument("--history", type=Path, default=Path("history"))
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
     try:
-        if args.action == "remove-duplicate-names":
-            remove_duplicate_names(args.projects, args.dry_run)
+        if args.action == "remove-duplicate-github-ids":
+            remove_duplicate_github_ids(args.projects, args.dry_run)
         elif args.action == "update-github-ids":
             update_github_ids(args.projects, args.history, args.dry_run)
         else:

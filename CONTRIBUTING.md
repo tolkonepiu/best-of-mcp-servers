@@ -31,16 +31,13 @@ Before opening a pull request, please ensure that you adhere to the following gu
 
 - Please make sure that the project was not already added or suggested to this best-of list. You can ensure this by searching the projects.yaml, the Readme, and the open pull requests.
 - For automatic merging, the entire pull request must contain only added lines introducing new entries in the `projects:` collection of `projects.yaml`. Changes to existing entries, other YAML sections, or other files require manual merging.
-- Set `name` to exactly the same value as `github_id`, including letter case (`owner/repo`).
 - Provide a `github_id` pointing to an accessible public GitHub repository and a non-empty `description`.
-- Do not include the `homepage` field, even with an empty or `null` value. Do not put explicit URLs in `description` (including links with a scheme, `//host`, or `www.` links). Bare domains and names such as `Node.js` are allowed.
+- Do not include the `name`, `homepage`, `license`, or `license_url` fields, even with an empty or `null` value. The display name, homepage, and license are taken from the GitHub repository. Do not put explicit URLs in `description` (including links with a scheme, `//host`, or `www.` links). Bare domains and names such as `Node.js` are allowed.
 - Add the project to the `projects.yaml` and never to the `README.md` file directly. Use the yaml format and the properties documented in the [project properties](#project-properties) section below to add a new project, for example:
     ```yaml
-    - name: tensorflow/tensorflow
-      github_id: tensorflow/tensorflow
+    - github_id: tensorflow/tensorflow
       description: An open-source machine learning framework.
       pypi_id: tensorflow
-      conda_id: tensorflow
       labels: ["tensorflow"]
       category: ml-frameworks
     ```
@@ -55,7 +52,7 @@ Update a project by modifying the [projects.yaml](https://github.com/tolkonepiu/
 Before opening a pull request, please ensure that you adhere to the following guidelines:
 
 - Only update the project in the `projects.yaml` and never to the `README.md` file directly. Use the yaml format and the properties documented in the [project properties](#project-properties) section below to update a new project.
-- Updated projects must follow the same metadata rules: a non-empty `description` without explicit URLs, no `homepage` field, and a passing GitHub repository check.
+- Updated projects must follow the same metadata rules: a non-empty `description` without explicit URLs, no `name`, `homepage`, `license`, or `license_url` fields, and a passing GitHub repository check.
 - Please create an individual pull request for each project.
 - Please use the following title format for the pull request: `Update project: project-name`.
 
@@ -67,12 +64,8 @@ Before opening a pull request, please ensure that you adhere to the following gu
         <th>Description</th>
     </tr>
     <tr>
-        <td><code>name</code></td>
-        <td>Name of the project. Must exactly equal <code>github_id</code>, including letter case (<code>owner/repo</code>), and be unique on the best-of list.</td>
-    </tr>
-    <tr>
         <td><code>github_id</code></td>
-        <td>Required ID of an accessible public GitHub repository, based on the user or organization and repository name, e.g. <code>best-of-lists/best-of-generator</code>.</td>
+        <td>Required ID of an accessible public GitHub repository, based on the user or organization and repository name, e.g. <code>best-of-lists/best-of-generator</code>. It identifies the project and must be unique on the best-of list (ignoring case). It is also used as the display name.</td>
     </tr>
     <tr>
         <td><code>description</code></td>
@@ -97,20 +90,12 @@ Before opening a pull request, please ensure that you adhere to the following gu
         <td>Project ID on the python package index (<a href="https://pypi.org">PyPi</a>).</td>
     </tr>
     <tr>
-        <td><code>conda_id</code></td>
-        <td>Project ID on the <a href="https://anaconda.org">conda package manager</a>. If the main package is provided on a different channel, prefix the ID with the given channel: e.g. <code>conda-forge/tensorflow</code></td>
-    </tr>
-    <tr>
         <td><code>npm_id</code></td>
         <td>Project ID on the Node package manager (<a href="https://www.npmjs.com">npm</a>).</td>
     </tr>
     <tr>
         <td><code>dockerhub_id</code></td>
         <td>Project ID on the <a href="https://hub.docker.com">Docker Hub container registry</a>. </td>
-    </tr>
-    <tr>
-        <td><code>maven_id</code></td>
-        <td>Artifact ID on <a href="https://mvnrepository.com">Maven central</a>, e.g. <code>org.apache.flink:flink-core</code>. </td>
     </tr>
 </table>
 
