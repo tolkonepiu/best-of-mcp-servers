@@ -2152,6 +2152,12 @@ projects:
       Hosted and local MCP server for public posts, comments, creators and
       trends from Douyin, Xiaohongshu, WeChat, TikTok, X and YouTube
     category: social-media
+  - github_id: FeedMCP/feedmcp
+    description: >-
+      Hosted Streamable HTTP MCP server for public posts, comments, creators,
+      ads, and trends across 21 global and Chinese social platforms including
+      TikTok, YouTube, X, Instagram, Reddit, Xiaohongshu, Douyin, and WeChat.
+    category: social-media
   - github_id: shivanshmehendiratta/groundsocial-mcp
     description: >-
       Hosted MCP server (Streamable HTTP,
