@@ -3351,3 +3351,8 @@ projects:
       Two paid tools over x402. Grounded Extract is 0.005 USDC per call and
       Grounded Screen is 0.003 USDC per call.
     category: security
+  - github_id: JesperLive/grip-screen
+    description: >-
+      Lets an AI assistant see a World of Warcraft window on Windows and send
+      it keys, text and mouse input for addon testing, inside an allowlist.
+    category: gaming
