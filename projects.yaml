@@ -3311,3 +3311,9 @@ projects:
       companies, countries, cities and universities, each with a verbatim
       source quote, date and trust level.
     category: knowledge-and-memory
+  - github_id: tengbot/nene-video-mcp
+    description: >-
+      Zero-auth Streamable HTTP remote MCP server (mcp.nene.video) for
+      generating AI videos, free preview images, and 60fps motion graphics
+      storyboards and HTML/CSS/JS snippets without an API key.
+    category: art-and-culture
