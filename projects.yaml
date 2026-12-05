@@ -3346,3 +3346,8 @@ projects:
       content and tracks page changes, with a remote Streamable HTTP endpoint
       and a local stdio adapter.
     category: search-data-extraction
+  - github_id: argus-forge/grounded-screen
+    description: >-
+      Two paid tools over x402. Grounded Extract is 0.005 USDC per call and
+      Grounded Screen is 0.003 USDC per call.
+    category: security
