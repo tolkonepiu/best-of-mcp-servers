@@ -3305,3 +3305,9 @@ projects:
       VS Code/Cursor extension auditing MCP configs and AI agent rules
       (AGENTS.md, .cursorrules) against 16 rules with --fix auto-remediation.
     category: security
+  - github_id: RYTIFY-ai/rytify-examples
+    description: >-
+      Remote MCP server (no key) that gives AI agents verified facts on
+      companies, countries, cities and universities, each with a verbatim
+      source quote, date and trust level.
+    category: knowledge-and-memory
