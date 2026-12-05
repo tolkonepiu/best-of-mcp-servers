@@ -3316,3 +3316,10 @@ projects:
       estimated cost by person and project across Claude Code, Cursor, Codex
       and other AI apps on one dashboard.
     category: monitoring
+  - github_id: CraftCamp1/apify-mcp-servers
+    description: >-
+      Hosted Streamable HTTP remote MCP servers on Apify for ATS career jobs,
+      domain contact and tech stack enrichment, Shopify store intel,
+      SEO and llms.txt audits, and iOS/Android app store intelligence.
+      Supports Apify OAuth and Bearer tokens with free monthly credit.
+    category: search-data-extraction
