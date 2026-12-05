@@ -3323,3 +3323,10 @@ projects:
       SEO and llms.txt audits, and iOS/Android app store intelligence.
       Supports Apify OAuth and Bearer tokens with free monthly credit.
     category: search-data-extraction
+  - github_id: Propheus/digital-atlas
+    description: >-
+      Hosted remote MCP server for US location intelligence across 20 tools:
+      demographics, household spending, livability, H3 spatial economics,
+      places, drive/walk trade areas, lookalike area similarity, and site
+      scorecards across all 50 states via Streamable HTTP.
+    category: location-services
