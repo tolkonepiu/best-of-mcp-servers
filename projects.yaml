@@ -3286,3 +3286,10 @@ projects:
       transcription of public media URLs, transcript search, TXT, JSON, SRT,
       VTT and Markdown exports, and batch jobs over Streamable HTTP with OAuth.
     category: multimedia-process
+  - github_id: sprites-ai/ads-mcp-servers
+    description: >-
+      Hosted MCP server for Sprites, an AI marketing agent for Google, Meta,
+      LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO. Audits
+      accounts, finds wasted spend and proposes changes that only run after you
+      approve them.
+    category: marketing
