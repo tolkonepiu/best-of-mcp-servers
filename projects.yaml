@@ -1450,6 +1450,22 @@ projects:
       HTML/URLs, images (OCR) and audio/video metadata, with read, search and
       inspect tools. Local Rust binary, no API key. Formerly pdf-reader-mcp.
     category: file-systems
+  - github_id: iisakovbusiness-wq/fudaut-erechnung-bmf-mcp
+    description: >-
+      MIT-licensed MCP server and CLI for German E-Rechnung validation
+      (BMF letter of 15 October 2026, EN 16931), PDF/A-3 XMP checks and GAEB
+      X83/X84/X86 to ERP JSON conversion.
+    category: finance-and-fintech
+  - github_id: iisakovbusiness-wq/fudaut-datev-extf-mcp
+    description: >-
+      MIT-licensed MCP server for reading, validating and writing DATEV EXTF
+      accounting batches (Buchungsstapel) from AI agents.
+    category: finance-and-fintech
+  - github_id: iisakovbusiness-wq/fudaut-bmecat-oci-mcp
+    description: >-
+      MIT-licensed MCP server and CLI for BMEcat 1.2/2005 catalog validation,
+      ERP JSON/CSV conversion and SAP OCI 4.0/5.0 PunchOut cart checks.
+    category: other-tools-and-integrations
   - github_id: aaronjmars/web3-research-mcp
     description: Deep Research for crypto - free & fully local
     category: finance-and-fintech
