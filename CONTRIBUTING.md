@@ -31,19 +31,17 @@ Before opening a pull request, please ensure that you adhere to the following gu
 
 - Please make sure that the project was not already added or suggested to this best-of list. You can ensure this by searching the projects.yaml, the Readme, and the open pull requests.
 - For automatic merging, the entire pull request must contain only added lines introducing new entries in the `projects:` collection of `projects.yaml`. Changes to existing entries, other YAML sections, or other files require manual merging.
-- Provide a `github_id` pointing to an accessible public GitHub repository and a non-empty `description`.
-- Do not include the `name`, `homepage`, `license`, or `license_url` fields, even with an empty or `null` value. The display name, homepage, and license are taken from the GitHub repository. Do not put explicit URLs in `description` (including links with a scheme, `//host`, or `www.` links). Bare domains and names such as `Node.js` are allowed.
+- Provide exactly three fields: `github_id` pointing to an accessible public GitHub repository, a non-empty `description`, and a `category`. The update action discovers npm and PyPI packages from repository metadata; do not specify package IDs.
+- Do not put explicit URLs in `description` (including links with a scheme, `//host`, or `www.` links). Bare domains and names such as `Node.js` are allowed.
 - Add the project to the `projects.yaml` and never to the `README.md` file directly. Use the yaml format and the properties documented in the [project properties](#project-properties) section below to add a new project, for example:
     ```yaml
-    - github_id: tensorflow/tensorflow
-      description: An open-source machine learning framework.
-      pypi_id: tensorflow
-      labels: ["tensorflow"]
-      category: ml-frameworks
+    - github_id: modelcontextprotocol/inspector
+      description: A tool for testing and debugging MCP servers.
+      category: developer-tools
     ```
 - Please create an individual pull request for each project.
 - Please use the following title format for the pull request: `Add project: project-name`.
-- If a project doesn't fit into any of the pre-existing categories, it should go under the `Others` category by not assigning any category. You can also suggest a new category in a pull request.
+- If a project doesn't fit into any of the existing categories, use `other-tools-and-integrations` or propose a new category in a pull request.
 
 ## Update a project
 
@@ -52,7 +50,7 @@ Update a project by modifying the [projects.yaml](https://github.com/tolkonepiu/
 Before opening a pull request, please ensure that you adhere to the following guidelines:
 
 - Only update the project in the `projects.yaml` and never to the `README.md` file directly. Use the yaml format and the properties documented in the [project properties](#project-properties) section below to update a new project.
-- Updated projects must follow the same metadata rules: a non-empty `description` without explicit URLs, no `name`, `homepage`, `license`, or `license_url` fields, and a passing GitHub repository check.
+- Updated projects must follow the same [project properties](#project-properties) requirements as new projects and pass the GitHub repository check.
 - Please create an individual pull request for each project.
 - Please use the following title format for the pull request: `Update project: project-name`.
 
@@ -72,34 +70,10 @@ Before opening a pull request, please ensure that you adhere to the following gu
         <td>Required non-empty text describing the project, without explicit URLs. Bare domains and names such as <code>Node.js</code> are allowed.</td>
     </tr>
     <tr>
-        <td colspan="2"><b>Optional Properties:</b></td>
-    </tr>
-    <tr>
         <td><code>category</code></td>
-        <td>Category that this project is most related to. You can find all available category IDs in the <code>projects.yaml</code> file. The project will be sorted into the <code>Others</code> category if no category is provided.</td>
-    </tr>
-    <tr>
-        <td><code>labels</code></td>
-        <td>List of labels that this project is related to. You can find all available label IDs in the <code>projects.yaml</code> file.</td>
-    </tr>
-    <tr>
-        <td colspan="2"><b>Supported Package Managers:</b></td>
-    </tr>
-    <tr>
-        <td><code>pypi_id</code></td>
-        <td>Project ID on the python package index (<a href="https://pypi.org">PyPi</a>).</td>
-    </tr>
-    <tr>
-        <td><code>npm_id</code></td>
-        <td>Project ID on the Node package manager (<a href="https://www.npmjs.com">npm</a>).</td>
-    </tr>
-    <tr>
-        <td><code>dockerhub_id</code></td>
-        <td>Project ID on the <a href="https://hub.docker.com">Docker Hub container registry</a>. </td>
+        <td>Required category ID from the <code>categories</code> section of <code>projects.yaml</code>.</td>
     </tr>
 </table>
-
-Please refer to the [best-of-generator documentation](https://github.com/best-of-lists/best-of-generator#project-properties) for a complete and up-to-date list of supported project properties.
 
 ## Improve metadata collection
 
