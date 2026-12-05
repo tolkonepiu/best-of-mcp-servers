@@ -261,6 +261,12 @@ projects:
       structured data extraction, with page interaction and an autonomous
       research agent.
     category: search-data-extraction
+  - github_id: keenableai/keenable-mcp
+    description: >-
+      MCP server for live web search and clean-markdown page fetch over the
+      Keenable web index, hosted at api.keenable.ai with a stdio bridge for
+      local clients.
+    category: search-data-extraction
   - github_id: cocoindex-io/cocoindex-code
     description: >-
       AST/tree-sitter code search MCP server that indexes a codebase and
