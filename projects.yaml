@@ -3339,3 +3339,10 @@ projects:
       generating AI videos, free preview images, and 60fps motion graphics
       storyboards and HTML/CSS/JS snippets without an API key.
     category: art-and-culture
+  - github_id: Apexflowlabsllc/apex-flow-web-scraper
+    description: >-
+      Firecrawl-compatible web scraping API and MCP server that scrapes pages
+      to clean Markdown, crawls and maps sites, searches the web with page
+      content and tracks page changes, with a remote Streamable HTTP endpoint
+      and a local stdio adapter.
+    category: search-data-extraction
