@@ -3316,6 +3316,20 @@ projects:
       estimated cost by person and project across Claude Code, Cursor, Codex
       and other AI apps on one dashboard.
     category: monitoring
+  - github_id: CraftCamp1/apify-mcp-servers
+    description: >-
+      Hosted Streamable HTTP remote MCP servers on Apify for ATS career jobs,
+      domain contact and tech stack enrichment, Shopify store intel,
+      SEO and llms.txt audits, and iOS/Android app store intelligence.
+      Supports Apify OAuth and Bearer tokens with free monthly credit.
+    category: search-data-extraction
+  - github_id: Propheus/digital-atlas
+    description: >-
+      Hosted remote MCP server for US location intelligence across 20 tools:
+      demographics, household spending, livability, H3 spatial economics,
+      places, drive/walk trade areas, lookalike area similarity, and site
+      scorecards across all 50 states via Streamable HTTP.
+    category: location-services
   - github_id: hussamsi2040/transcriptlab-claude-plugin
     description: >-
       Hosted MCP server for timestamped YouTube captions, explicit STT
