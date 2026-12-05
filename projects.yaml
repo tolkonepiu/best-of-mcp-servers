@@ -3318,7 +3318,7 @@ projects:
     category: monitoring
   - github_id: hussamsi2040/transcriptlab-claude-plugin
     description: >-
-      Hosted MCP server for timestamped YouTube captions, explicit speech-to-text
-      transcription of public media URLs, transcript search, TXT, JSON, SRT, VTT
-      and Markdown exports, and batch jobs. Remote over Streamable HTTP with OAuth.
+      Hosted MCP server for timestamped YouTube captions, explicit STT
+      transcription of public media URLs, transcript search, TXT, JSON, SRT,
+      VTT and Markdown exports, and batch jobs over Streamable HTTP with OAuth.
     category: multimedia-process
