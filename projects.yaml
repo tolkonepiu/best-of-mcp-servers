@@ -3299,3 +3299,9 @@ projects:
       accounts, finds wasted spend and proposes changes that only run after you
       approve them.
     category: marketing
+  - github_id: CraftCamp1/mcp-config-guard
+    description: >-
+      Zero-dependency security linter CLI, GitHub Action (SARIF 2.1.0), and
+      VS Code/Cursor extension auditing MCP configs and AI agent rules
+      (AGENTS.md, .cursorrules) against 16 rules with --fix auto-remediation.
+    category: security
