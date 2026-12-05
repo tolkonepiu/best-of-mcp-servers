@@ -3323,3 +3323,10 @@ projects:
       SEO and llms.txt audits, and iOS/Android app store intelligence.
       Supports Apify OAuth and Bearer tokens with free monthly credit.
     category: search-data-extraction
+  - github_id: muranwirebaugh-cmyk/ours-mcp
+    description: >-
+      Hosted Streamable HTTP MCP server and MIT Node.js stdio bridge for
+      OursMeme perpetual futures on BNB Chain. Gives agents live Pyth quotes,
+      funding rates, open interest, and unsigned EVM calldata across BTC, ETH,
+      BNB, and 24/7 Gold markets with creator-chosen 0-Fee or Low-Fee modes.
+    category: finance-and-fintech
