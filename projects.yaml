@@ -3363,3 +3363,11 @@ projects:
       comments), read from a local SQLite history captured from YouTube Studio.
       Unofficial, not affiliated with YouTube or Google.
     category: social-media
+  - github_id: invited-labs/invited-mcp
+    description: >-
+      Hosted remote MCP server for Invited, your AI profile. Connect it to any
+      assistant or agent to get answers personalised to you from fragments of
+      information about you that you chose to share on the consent screen.
+      Read-only tools over Streamable HTTP with OAuth 2.1; needs an Invited
+      account (paid). The repo holds the registry manifest, not server code.
+    category: knowledge-and-memory
