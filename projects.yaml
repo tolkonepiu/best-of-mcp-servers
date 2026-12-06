@@ -3356,3 +3356,10 @@ projects:
       Lets an AI assistant see a World of Warcraft window on Windows and send
       it keys, text and mouse input for addon testing, inside an allowlist.
     category: gaming
+  - github_id: nicklaunches/youtube-advanced-suite
+    description: >-
+      Read-only MCP server over your own YouTube channel analytics (overview,
+      videos, traffic sources with impressions and CTR, retention, audience,
+      comments), read from a local SQLite history captured from YouTube Studio.
+      Unofficial, not affiliated with YouTube or Google.
+    category: social-media
