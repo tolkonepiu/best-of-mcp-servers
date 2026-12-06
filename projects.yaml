@@ -3371,3 +3371,9 @@ projects:
       Read-only tools over Streamable HTTP with OAuth 2.1; needs an Invited
       account (paid). The repo holds the registry manifest, not server code.
     category: knowledge-and-memory
+  - github_id: Linker-Technology-GmbH/eu-bess-grid-mcp
+    description: >-
+      Read-only MCP server for European commercial battery storage grid
+      compliance (VDE-AR-N 4105/4110, DE/AT/CH/DK), EU CN 2026 and ADR
+      classifications, and inverter-battery compatibility checks.
+    category: data-platforms
