@@ -3418,9 +3418,9 @@ projects:
       Base USDC micropayments ($0.01-$0.02/call) for LLM cost routing, CI log
       compression, and x402 endpoint auditing.
     category: finance-and-fintech
-      - github_id: rodrigo-orzari/ccc-mcp-server
+    - github_id: rodrigo-orzari/ccc-mcp-server
     description: >-
         MCP server for cross-provider cloud pricing — compare prices, search
-          AI models, estimate workload architecture costs, and check datacenter
+        AI models, estimate workload architecture costs, and check datacenter
             compliance across 33 cloud providers.
             category: cloud-platforms
