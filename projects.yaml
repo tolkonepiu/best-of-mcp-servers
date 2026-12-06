@@ -3377,3 +3377,9 @@ projects:
       compliance (VDE-AR-N 4105/4110, DE/AT/CH/DK), EU CN 2026 and ADR
       classifications, and inverter-battery compatibility checks.
     category: data-platforms
+  - github_id: Nolvihq/nolvi
+    description: >-
+      MCP server built into Nolvi, a self-hosted CRM and invoicing app for
+      agencies and freelancers. Read deals, proposals, projects, time entries
+      and invoices, log time, and prepare proposal and invoice drafts.
+    category: finance-and-fintech
