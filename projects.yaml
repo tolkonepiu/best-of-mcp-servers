@@ -3406,3 +3406,15 @@ projects:
       Free bilingual financial news and market-intelligence MCP server with
       read-only remote access.
     category: finance-and-fintech
+  - github_id: xgbtxy/tokenradar
+    description: >-
+      Zero-dependency Node.js CLI and local stdio MCP server for LLM API cost
+      estimation, 80/20 hybrid model routing, official free-credits discovery,
+      and deterministic anti-scam redline checks.
+    category: developer-tools
+  - github_id: xgbtxy/cf-x402-mcp
+    description: >-
+      Hosted Cloudflare Workers MCP server with pay-per-call HTTP 402 (x402)
+      Base USDC micropayments ($0.01-$0.02/call) for LLM cost routing, CI log
+      compression, and x402 endpoint auditing.
+    category: finance-and-fintech
