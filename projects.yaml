@@ -3401,3 +3401,8 @@ projects:
       a company: website and app hosting, own domain, company email, Stripe
       payments, analytics and Git repos. Hosted at firmkit.cc.
     category: workplace-and-productivity
+  - github_id: wangdada8208/finhot-mcp
+    description: >-
+      Free bilingual financial news and market-intelligence MCP server with
+      read-only remote access.
+    category: finance-and-fintech
