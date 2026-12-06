@@ -177,6 +177,12 @@ projects:
       Image and video generation for any MCP client with one Modelflare
       Smart API Key. Runs locally over stdio (`npx -y @modelflare/mcp-server`).
     category: multimedia-process
+  - github_id: klingai-tech/claude-plugin
+    description: >-
+      Official Global Kling AI plugin and OAuth 2.1 remote MCP client
+      for video, image, storyboard, reusable Elements, and motion
+      control generation (kling.ai).
+    category: multimedia-process
   - github_id: Eventtia/connect-mcp-server
     description: >-
       Official hosted MCP server for Eventtia. Manage events, attendees,
