@@ -125,7 +125,9 @@ categories:
     subtitle: MCP servers for other tools and integrations
 projects:
   - github_id: carsxe/carsxe-mcp-server
-    description: Vehicle data for AI agents: VIN decoding, license plate decoding, specs, market value, history, recalls, images and OBD code diagnosis.
+    description: >-
+      Vehicle data for AI agents: VIN decoding, license plate decoding, specs,
+      market value, history, recalls, images and OBD code diagnosis.
     category: search-data-extraction
   - github_id: goodnight000/api-anything
     description: >-
