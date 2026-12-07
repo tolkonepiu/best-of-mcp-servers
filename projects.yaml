@@ -3450,3 +3450,9 @@ projects:
       from, scopes memories per project and client, and lets you review or undo
       them in a local journal. No model is called by default.
     category: knowledge-and-memory
+  - github_id: cachly-dev/cachly-mcp
+    description: >-
+      Explain it once. Every AI knows it. Keeps your project's rules, decisions
+      and fixes for every AI tool, for individuals, teams and companies.
+      EU-hosted.
+    category: knowledge-and-memory
