@@ -3254,6 +3254,12 @@ projects:
       read, file, attach and save files, draft, unsubscribe and send, with
       an optional drafts-only mode.
     category: communication
+  - github_id: Albretsen/MCPEmails
+    description: >-
+      Hosted MCP server that connects Gmail, Outlook / Microsoft 365 or any
+      IMAP/SMTP mailbox to AI clients to read, search, send, draft and
+      organize email. Also self-hostable with Docker.
+    category: communication
   - github_id: querytap/querytap.dev
     description: >-
       Remote MCP server for US, Canadian and Quebec government data: federal
