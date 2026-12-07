@@ -3443,3 +3443,10 @@ projects:
       leads and pull reports over Streamable HTTP with OAuth 2.1 or an API key.
       Needs a LinkedCamp plan with API access (Pro or Agency).
     category: marketing
+  - github_id: Cliping2077/somnia
+    description: >-
+      Local-first long-term memory for AI coding agents such as Claude Code,
+      Codex, Gemini CLI and Cursor. Keeps each memory with the quote it came
+      from, scopes memories per project and client, and lets you review or undo
+      them in a local journal. No model is called by default.
+    category: knowledge-and-memory
