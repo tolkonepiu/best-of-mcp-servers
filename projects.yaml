@@ -3462,3 +3462,9 @@ projects:
       and fixes for every AI tool, for individuals, teams and companies.
       EU-hosted.
     category: knowledge-and-memory
+  - github_id: groovesheet/groovesheet-mcp
+    description: >-
+      Hosted MCP server for sheet music, MIDI and isolated stems. Search
+      GrooveSheet's library of AI song transcriptions and get the score, PDF and
+      Guitar Pro links.
+    category: art-and-culture
