@@ -3473,3 +3473,9 @@ projects:
       Local MCP server with create_vow and verify_vow for Ed25519 co-signed,
       hash-chained receipts between agents.
     category: other-tools-and-integrations
+  - github_id: prodbat/prodbat
+    description: >-
+      Error tracking and uptime run by your coding agent. Hosted at prodbat.com
+      or self-hosted; the agent gets each problem as a task with evidence, and
+      fixes are re-checked on the live site.
+    category: monitoring
