@@ -3471,6 +3471,3 @@ projects:
   - github_id: Santiago1971/botvow
     description: Local MCP server with create_vow and verify_vow for Ed25519 co-signed, hash-chained receipts between agents.
     category: other-tools-and-integrations
-
-
-
