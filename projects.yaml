@@ -3479,3 +3479,9 @@ projects:
       or self-hosted; the agent gets each problem as a task with evidence, and
       fixes are re-checked on the live site.
     category: monitoring
+  - github_id: Sky-Enterprises/frostbyte-plugin
+    description: >-
+      Plugin for Frostbyte, a hosted project tracker for software built with
+      agents. Its remote MCP server lets the agent read the plan, start and
+      complete tasks, and log decisions and handoff notes back.
+    category: workplace-and-productivity
