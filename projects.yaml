@@ -3431,3 +3431,10 @@ projects:
       verification and public company and careers page scraping. Free plan with
       1,000 free enrichments plus 100 free search records, no card.
     category: search-data-extraction
+  - github_id: LinkedCamp/linkedcamp-mcp
+    description: >-
+      Hosted remote MCP server for LinkedCamp, a LinkedIn and email outreach
+      platform. 133 tools to build campaigns, triage the unified inbox, manage
+      leads and pull reports over Streamable HTTP with OAuth 2.1 or an API key.
+      Needs a LinkedCamp plan with API access (Pro or Agency).
+    category: marketing
