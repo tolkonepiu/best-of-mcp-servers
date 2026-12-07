@@ -1771,6 +1771,11 @@ projects:
       Language Models (LLMs) to GIS operations using GIS libraries, enabling AI
       assistants to perform accurate geospatial operations and transformations.
     category: location-services
+  - github_id: gmapsscraper/gmapsscraper-mcp
+    description: >-
+      Extract Google Maps business leads (names, phones, emails, ratings, websites)
+      for Claude, Cursor, or any MCP client via @gmapsscraper/mcp.
+    category: location-services
   - github_id: adkit/ads-mcp
     description: >-
       Manage Google, Meta, TikTok, LinkedIn, Reddit, X, Microsoft and Pinterest
