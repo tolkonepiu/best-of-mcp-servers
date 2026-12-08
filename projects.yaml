@@ -3524,3 +3524,9 @@ projects:
       MCP plus crypto-funded virtual Visa/Mastercard cards, 150+ country
       travel eSIMs, and 20,000+ gift cards.
     category: finance-and-fintech
+  - github_id: pantafive/stenografista
+    description: >-
+      macOS call recorder with a built-in local MCP server: agents list, search
+      and read on-device call transcripts, speaker labels and summaries, and
+      write back corrections.
+    category: workplace-and-productivity
