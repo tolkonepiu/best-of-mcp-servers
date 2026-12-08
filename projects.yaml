@@ -3518,3 +3518,9 @@ projects:
       coding-agent pet reactions, speech bubbles, toys, SVG-created mascots,
       and herds of up to eight pets.
     category: coding-agents
+  - github_id: IMBAwallet/agent-mcp
+    description: >-
+      Official MIT MCP server and Ed25519 API for IMBA Wallet: keyless docs
+      MCP plus crypto-funded virtual Visa/Mastercard cards, 150+ country
+      travel eSIMs, and 20,000+ gift cards.
+    category: finance-and-fintech
