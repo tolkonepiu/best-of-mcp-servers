@@ -3530,3 +3530,8 @@ projects:
       and read on-device call transcripts, speaker labels and summaries, and
       write back corrections.
     category: workplace-and-productivity
+  - github_id: superlowburn/agentrank-skill
+    description: >-
+      Evidence-based MCP server and agent skill discovery via agentrank-ai.com
+      scores from commit activity, issue health, and package usage.
+    category: aggregators
