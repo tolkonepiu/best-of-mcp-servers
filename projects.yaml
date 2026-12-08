@@ -3512,3 +3512,9 @@ projects:
       Codex, ChatGPT and your own agents share over MCP, hosted or local, with
       the source on every search result.
     category: knowledge-and-memory
+  - github_id: modulate-ai/velma-mcp
+    description: >-
+      MCP server for Velma voice AI that detects deepfake voices and AI-generated
+      music, redacts PII from audio and transcribes speech. Runs locally over
+      stdio.
+    category: multimedia-process
