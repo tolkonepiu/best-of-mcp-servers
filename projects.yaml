@@ -3492,3 +3492,12 @@ projects:
       agents. Its remote MCP server lets the agent read the plan, start and
       complete tasks, and log decisions and handoff notes back.
     category: workplace-and-productivity
+  - github_id: agentsvc/agentsvc
+    description: >-
+      Remote MCP server and docs for agentsvc.io: 133 pay-per-call tools for
+      agents (web scrape and search, PDF and table extraction, OCR, email
+      verification, company and sanctions checks, crypto prices and token
+      security, EU-hosted Mistral chat). Paid per call in USDC over x402 on
+      Base, Solana, Polygon or Arbitrum, or with prepaid credit; no account
+      or API key.
+    category: aggregators
