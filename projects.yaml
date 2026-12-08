@@ -3506,3 +3506,11 @@ projects:
       Your AI agent writes the letter or you bring a PDF. We print it, mail it
       First-Class or Certified, and track it to the mailbox.
     category: communication
+  - github_id: tradermarketcap/tradermarketcap-open
+    description: >-
+      Free, no-key crypto market data for 630+ coins from 13,000+ exchange
+      markets: prices, market caps, volume and rankings, with every
+      circulating supply read from the coin's own chain and every number
+      linked to its source. Remote server at tradermarketcap.com/mcp or a
+      stdio bridge.
+    category: finance-and-fintech
