@@ -3546,3 +3546,9 @@ projects:
       Hosted MCP server for NixGuard: security alerts, vulnerabilities,
       endpoints, and SOC 2 and ISO 27001 controls and evidence.
     category: security
+  - github_id: sensai-academy/sensai-gsc
+    description: >-
+      SensAI GSC: free, MIT-licensed MCP server and CLI for read-only access to
+      Google Search Console. List properties, query performance, export CSV,
+      check sitemaps and inspect indexed URLs.
+    category: marketing
