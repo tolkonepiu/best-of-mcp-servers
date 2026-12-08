@@ -3535,3 +3535,8 @@ projects:
       Evidence-based MCP server and agent skill discovery via agentrank-ai.com
       scores from commit activity, issue health, and package usage.
     category: aggregators
+  - github_id: aaad-studio/homelo-mcp
+    description: >-
+      Search rooms, flat shares and apartments across Europe and manage
+      listings, viewings and applications (remote, OAuth).
+    category: other-tools-and-integrations
