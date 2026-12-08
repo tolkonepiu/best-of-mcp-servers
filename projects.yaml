@@ -3535,3 +3535,9 @@ projects:
       Evidence-based MCP server and agent skill discovery via agentrank-ai.com
       scores from commit activity, issue health, and package usage.
     category: aggregators
+  - github_id: DenysVolynskyi/variafy-plugins
+    description: >-
+      Variafy hosted MCP connector for Meta Ads, Google Ads, Amazon Ads and GA4
+      with CRM payments matched to ads; Meta changes run only after a preview
+      and confirmation.
+    category: marketing
