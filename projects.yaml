@@ -3512,3 +3512,9 @@ projects:
       Codex, ChatGPT and your own agents share over MCP, hosted or local, with
       the source on every search result.
     category: knowledge-and-memory
+  - github_id: smresponsibilities/diypets
+    description: >-
+      Desktop mascot engine in Rust with a built-in stdio MCP server for
+      coding-agent pet reactions, speech bubbles, toys, SVG-created mascots,
+      and herds of up to eight pets.
+    category: coding-agents
