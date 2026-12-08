@@ -3501,3 +3501,8 @@ projects:
       Base, Solana, Polygon or Arbitrum, or with prepaid credit; no account
       or API key.
     category: aggregators
+  - github_id: sendforme-co/sendforme
+    description: >-
+      Your AI agent writes the letter or you bring a PDF. We print it, mail it
+      First-Class or Certified, and track it to the mailbox.
+    category: communication
