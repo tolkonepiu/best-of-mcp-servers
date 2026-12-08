@@ -3506,3 +3506,9 @@ projects:
       Your AI agent writes the letter or you bring a PDF. We print it, mail it
       First-Class or Certified, and track it to the mailbox.
     category: communication
+  - github_id: membaseai/membase
+    description: >-
+      Long-term memory for AI agents. One memory that Claude Code, Cursor,
+      Codex, ChatGPT and your own agents share over MCP, hosted or local, with
+      the source on every search result.
+    category: knowledge-and-memory
