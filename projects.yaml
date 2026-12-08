@@ -2073,6 +2073,12 @@ projects:
       provides tools for IP lookups, device searches, DNS lookups, vulnerability
       queries, CPE lookups, and more.
     category: security
+  - github_id: warsang/merovea-agent
+    description: >-
+      Read-only MCP server for Merovea Cyber assessments, findings, SARIF and
+      reports. Exposes assessment listing and detail, activity, findings, PDF or
+      DOCX reports and SARIF export with a scoped, revocable token.
+    category: security
   - github_id: w0h1v/mcp-virustotal
     description: >-
       MCP server for querying the VirusTotal API. This server provides tools for
