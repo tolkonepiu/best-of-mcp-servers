@@ -3541,3 +3541,8 @@ projects:
       with CRM payments matched to ads; Meta changes run only after a preview
       and confirmation.
     category: marketing
+  - github_id: thenexlabs/nixguard-mcp
+    description: >-
+      Hosted MCP server for NixGuard: security alerts, vulnerabilities,
+      endpoints, and SOC 2 and ISO 27001 controls and evidence.
+    category: security
