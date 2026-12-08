@@ -825,6 +825,13 @@ projects:
       rules, calendars, newsletters and webhooks. Runs locally or at a hosted
       Streamable HTTP endpoint.
     category: communication
+  - github_id: cloudmail-hq/email-mcp-server
+    description: >-
+      Official cloudmail email MCP server. Read, search, draft, send, reply,
+      forward and schedule email on your own domain, and manage labels, rules,
+      templates and agent inboxes. Every send waits for the user's approval.
+      Runs locally over stdio (npm or PyPI) or at a remote endpoint with OAuth.
+    category: communication
   - github_id: Softeria/ms-365-mcp-server
     description: >-
       MCP server that connects to Microsoft Office and the whole Microsoft 365
