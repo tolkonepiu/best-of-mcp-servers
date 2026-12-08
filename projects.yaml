@@ -3485,3 +3485,6 @@ projects:
       agents. Its remote MCP server lets the agent read the plan, start and
       complete tasks, and log decisions and handoff notes back.
     category: workplace-and-productivity
+  - github_id: f-o-x11/deed-page-skill
+    description: Hosted MCP server that publishes websites and files from ChatGPT and other agents to a permanent public link, with no account.
+    category: cloud-platforms
