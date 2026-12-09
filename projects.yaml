@@ -3558,6 +3558,14 @@ projects:
       Google Search Console. List properties, query performance, export CSV,
       check sitemaps and inspect indexed URLs.
     category: marketing
+  - github_id: buildmvpfast/aiseocrew-plugin
+    description: >-
+      Hosted remote MCP server for SEO on autopilot. Plans articles from real
+      Google searches, writes them in the site's own style with sources and
+      publishes them to WordPress, Shopify, Webflow, Wix, Framer or a coded
+      site, then reports Google results. Also checks pages for AI crawler
+      access and generates llms.txt. OAuth sign-in, Streamable HTTP.
+    category: marketing
   - github_id: tekvisions/getmcpindex-mcp
     description: >-
       Read-only search of 35,000+ active MCP servers from getmcpindex.com with
