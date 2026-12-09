@@ -3634,3 +3634,9 @@ projects:
       checks, swap creation and status over Streamable HTTP at zcashswap.app,
       with no API key.
     category: finance-and-fintech
+  - github_id: textbee/textbee-mcp
+    description: >-
+      Send and read SMS through your own Android phone and number: send, wait
+      for replies, check delivery, manage webhooks. Hosted with sign-in or
+      local via npx.
+    category: communication
