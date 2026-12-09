@@ -3605,3 +3605,11 @@ projects:
       lookup, and a two-step forget; stdio MCP server from the quotemem npm
       package.
     category: knowledge-and-memory
+  - github_id: norbertlevente/posty-agent
+    description: >-
+      Hosted MCP server for Posty, a Hungarian social media scheduler
+      (Streamable HTTP, OAuth sign-in): plan, write and schedule posts to
+      Facebook, Instagram, TikTok, LinkedIn, YouTube, X, Threads, Pinterest and
+      more from one calendar, with previews, rescheduling, retries and
+      analytics.
+    category: social-media
