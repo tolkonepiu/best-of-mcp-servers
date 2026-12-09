@@ -3563,3 +3563,9 @@ projects:
       Read-only search of 35,000+ active MCP servers from getmcpindex.com with
       install commands for Claude Code, Cursor, Codex and Gemini CLI.
     category: search-data-extraction
+  - github_id: pjrpjr/sovereign-tariff-fleet
+    description: >-
+      Formal Z3 SMT/Optimize US customs tariff (USITC 2026HTSRev24 Ch.99),
+      19 U.S.C. 1313(j)(2) duty-drawback matching, SAM.gov TAA RFI, CIT
+      catalysts, and US FTZ inverted-tariff MCP server (11 tools).
+    category: finance-and-fintech
