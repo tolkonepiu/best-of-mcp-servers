@@ -3575,3 +3575,8 @@ projects:
       4 meta-tools across any MCP client, with lightweight AI routing,
       zero-downtime hot-swap auto-updates, and defense-in-depth security.
     category: aggregators
+  - github_id: Markbase-Team/Markbase
+    description: >-
+      Shared markdown docs for a team and its agents. Agents read, search and
+      edit them over a hosted MCP server, with comments and version history.
+    category: knowledge-and-memory
