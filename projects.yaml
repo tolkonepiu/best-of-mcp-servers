@@ -3592,3 +3592,9 @@ projects:
       set. It never sends a message. Hosted remote Streamable HTTP server with
       OAuth 2.1, or self-host with Node and Postgres.
     category: customer-data-platforms
+  - github_id: Nyria-LLC/nyria-mcp
+    description: >-
+      Hosted remote MCP server that lets Claude, ChatGPT or Cursor send trade
+      alerts to a Nyria bot, which places each order in your own broker or
+      exchange account. Free paper trading.
+    category: finance-and-fintech
