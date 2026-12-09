@@ -3640,3 +3640,10 @@ projects:
       for replies, check delivery, manage webhooks. Hosted with sign-in or
       local via npx.
     category: communication
+  - github_id: farsirouter-ai/farsirouter-mcp
+    description: >-
+      Remote MCP server for the FarsiRouter AI API gateway: search hundreds of
+      AI models, read live prices in USD and Toman, estimate what a workload
+      costs and read the docs. Read-only, over Streamable HTTP at
+      farsirouter.ir or a stdio bridge on npm and PyPI.
+    category: developer-tools
