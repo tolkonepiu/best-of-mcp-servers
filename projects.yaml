@@ -3598,3 +3598,10 @@ projects:
       alerts to a Nyria bot, which places each order in your own broker or
       exchange account. Free paper trading.
     category: finance-and-fintech
+  - github_id: QuoteMem/QuoteMem
+    description: >-
+      Local long-term memory for AI agents where each memory keeps the exact
+      quote it came from, with versioned updates, history and provenance
+      lookup, and a two-step forget; stdio MCP server from the quotemem npm
+      package.
+    category: knowledge-and-memory
