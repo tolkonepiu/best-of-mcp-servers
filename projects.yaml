@@ -3569,3 +3569,9 @@ projects:
       19 U.S.C. 1313(j)(2) duty-drawback matching, SAM.gov TAA RFI, CIT
       catalysts, and US FTZ inverted-tariff MCP server (11 tools).
     category: finance-and-fintech
+  - github_id: gogoymh/meta-agentic-mcp
+    description: >-
+      Universal single-entrypoint MCP hub and shared local daemon exposing only
+      4 meta-tools across any MCP client, with lightweight AI routing,
+      zero-downtime hot-swap auto-updates, and defense-in-depth security.
+    category: aggregators
