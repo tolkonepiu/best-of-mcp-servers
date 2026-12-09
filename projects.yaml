@@ -3626,3 +3626,11 @@ projects:
       Validate, schedule and publish social media posts to 18 platforms from
       any MCP client, with media upload and post analytics.
     category: social-media
+  - github_id: zcashswap/crypto-swap-no-kyc-mcp
+    description: >-
+      Remote MCP server and agent skill for crypto swaps with No KYC and no
+      account: any pair among 600+ coins on 60+ networks, such as BTC, ETH,
+      SOL, USDT, USDC, XMR and ZEC. Coin lookup, limits, quotes, address
+      checks, swap creation and status over Streamable HTTP at zcashswap.app,
+      with no API key.
+    category: finance-and-fintech
