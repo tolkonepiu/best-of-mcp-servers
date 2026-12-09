@@ -3558,3 +3558,9 @@ projects:
       Google Search Console. List properties, query performance, export CSV,
       check sitemaps and inspect indexed URLs.
     category: marketing
+  - github_id: liufeng124lwx-ux/video2mp4-mcp
+    description: >-
+      Hosted Streamable HTTP MCP server for video2mp4.com (OAuth 2.1 / API key):
+      resolve public video links across 10 platforms, quote credits upfront, and
+      issue one-time MP4/MP3 download links (paid/gifted credits or Lifetime pass).
+    category: multimedia-process
