@@ -3605,3 +3605,12 @@ projects:
       lookup, and a two-step forget; stdio MCP server from the quotemem npm
       package.
     category: knowledge-and-memory
+  - github_id: norbertlevente/hostemi-agent
+    description: >-
+      Hosted MCP server for vacation rental hosts (Streamable HTTP, OAuth
+      sign-in): one calendar, prices and minimum stays across Airbnb,
+      Booking.com, Vrbo, Expedia, Agoda, Trip.com and Szállás.hu, plus
+      bookings, guest messages, reviews, pricing advice, reports and a direct
+      booking website. Every change is previewed and applies only after the
+      host approves.
+    category: travel-and-transportation
