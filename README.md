@@ -1827,6 +1827,7 @@ _MCP servers for search and data extraction_
 
 ## Security
 
+- [foredstudio/oleg-x402-tools](https://github.com/foredstudio/oleg-x402-tools) - Live Base USDC x402 v2.18 remote MCP server (`https://x402.fored.id/mcp`, 173 tools) for smart-contract security audits, x402 conformance, and OSV CVE scanning.
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
 _MCP servers for security analysis and vulnerability scanning_
