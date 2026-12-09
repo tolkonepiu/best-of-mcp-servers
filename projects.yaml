@@ -3580,3 +3580,8 @@ projects:
       Shared markdown docs for a team and its agents. Agents read, search and
       edit them over a hosted MCP server, with comments and version history.
     category: knowledge-and-memory
+  - github_id: mintdotgg/mint-agent-skills
+    description: >-
+      Hosted remote Streamable HTTP MCP server and agent skills for AI 3D model
+      generation, GLB revision, and searching 8,573+ free CC0 3D models.
+    category: architecture-and-design
