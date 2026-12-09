@@ -3575,3 +3575,11 @@ projects:
       4 meta-tools across any MCP client, with lightweight AI routing,
       zero-downtime hot-swap auto-updates, and defense-in-depth security.
     category: aggregators
+
+  - github_id: gyq901545-rgb/edgepost
+    description: >-
+      Self-hosted mail domain on Cloudflare Workers + Email Routing + D1 for
+      humans and AI agents. Includes Hosted Remote MCP (Streamable HTTP) and
+      local stdio MCP, prefix-scoped tokens, OTP/magic-link long-poll
+      extraction, and HTMLRewriter prompt-injection sanitizing.
+    category: communication
