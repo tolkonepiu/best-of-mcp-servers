@@ -3621,3 +3621,8 @@ projects:
       more from one calendar, with previews, rescheduling, retries and
       analytics.
     category: social-media
+  - github_id: awpthorp/posterly-mcp-server
+    description: >-
+      Validate, schedule and publish social media posts to 18 platforms from
+      any MCP client, with media upload and post analytics.
+    category: social-media
