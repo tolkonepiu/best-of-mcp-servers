@@ -3585,3 +3585,10 @@ projects:
       Hosted remote Streamable HTTP MCP server and agent skills for AI 3D model
       generation, GLB revision, and searching 8,573+ free CC0 3D models.
     category: architecture-and-design
+  - github_id: alexandre-sarfati/supacrm
+    description: >-
+      Open-source CRM your AI assistant reads and writes with two tools, ask and
+      log: one row per person, everything said with them and the reminders you
+      set. It never sends a message. Hosted remote Streamable HTTP server with
+      OAuth 2.1, or self-host with Node and Postgres.
+    category: customer-data-platforms
