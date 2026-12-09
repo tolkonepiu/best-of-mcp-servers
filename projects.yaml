@@ -3640,3 +3640,15 @@ projects:
       for replies, check delivery, manage webhooks. Hosted with sign-in or
       local via npx.
     category: communication
+  - github_id: xgbtxy/base-stock-sentinel-mcp
+    description: >-
+      Hosted Cloudflare Workers MCP server with HTTP 402 (x402) Base USDC
+      micropayments for tokenized stock analytics, KKT multi-pool execution
+      optimization, and ERC-8021 attribution telemetry.
+    category: finance-and-fintech
+  - github_id: xgbtxy/coingecko-longtail-agent
+    description: >-
+      Hosted Cloudflare Workers MCP server and Solana Actions agent with HTTP
+      402 (x402) Solana USDC micropayments for CoinGecko Pro long-tail token
+      discovery, OHLCV analytics, and pre-trade price checks.
+    category: finance-and-fintech
