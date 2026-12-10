@@ -14,8 +14,11 @@ jobs:
       github.event.workflow_run.event == 'pull_request'
     runs-on: ubuntu-latest
     permissions:
+      actions: read
+      checks: read
       contents: write
       pull-requests: write
+      statuses: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -49,6 +52,16 @@ jobs:
                  ! git show "$HEAD_SHA:projects.yaml" > "$snapshots/head.yaml" ||
                  ! python3 .github/scripts/project_check.py --additions-only "$snapshots/base.yaml" "$snapshots/head.yaml"; then
                 echo "::notice::Skipping PR #$number: not exclusively new project additions"
+                continue
+              fi
+              if ! gh pr view "$number" --repo "$GH_REPO" --json headRefOid,statusCheckRollup |
+                jq -e --arg head "$HEAD_SHA" '
+                  .headRefOid == $head and
+                  (.statusCheckRollup |
+                    length > 0 and
+                    all(.[]; (.status == "COMPLETED" and .conclusion == "SUCCESS") or .state == "SUCCESS"))
+                ' >/dev/null; then
+                echo "::notice::Skipping PR #$number: current head has no CI results or a check has not passed"
                 continue
               fi
               gh pr merge "$number" --repo "$GH_REPO" --auto --squash --match-head-commit "$HEAD_SHA"
