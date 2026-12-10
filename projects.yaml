@@ -3664,3 +3664,9 @@ projects:
       micropayments for Jupiter Perps funding-rate monitoring, JLP on-chain
       pool health decoding, and prediction-market depth auditing.
     category: finance-and-fintech
+  - github_id: lkj1998/cardmove-bazi-mcp
+    description: >-
+      Deterministic MCP server for True Solar Time BaZi (Four Pillars),
+      hourly Qi Men Dun Jia Nine Palaces, 64 I Ching hexagram lookup, and
+      Chinese lunar almanac verified 22/22 on CERN Zenodo DOI 10.5281/zenodo.25019485.
+    category: art-and-culture
