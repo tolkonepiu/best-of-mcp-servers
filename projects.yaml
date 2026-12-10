@@ -1290,6 +1290,15 @@ projects:
       MCP servers to coexist independently with unique namespaces and
       configurations.
     category: developer-tools
+  - github_id: kinti/achander
+    description: >-
+      The accessibility layer for AI coding agents: WCAG 2.2 static and rendered audits
+      measured against the official W3C ACT corpus (37 of 37 approved rules complete with
+      sealed oracle records and a zero-false-positive gate in CI), accessible names validated
+      on the WPT AccName corpus, HTML-AAM and Core-AAM role mappings, PDF and DOCX checks,
+      verifiable conformance evidence packs, SARIF and EARL exports, and real-browser
+      keyboard journeys. MCP server with 38 tools, CLI and GitHub Action.
+    category: developer-tools
   - name: langfuse/mcp-server-langfuse
     github_id: langfuse/mcp-server-langfuse
     description: >-
