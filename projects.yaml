@@ -124,11 +124,6 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
-  - github_id: carsxe/carsxe-mcp-server
-    description: >-
-      Vehicle data for AI agents: VIN decoding, license plate decoding, specs,
-      market value, history, recalls, images and OBD code diagnosis.
-    category: search-data-extraction
   - github_id: goodnight000/api-anything
     description: >-
       Gives agents JSON reads for websites that have no API. It learns a site's
@@ -320,11 +315,6 @@ projects:
       Intelligent search capabilities to let every model and client use Claude
       Agent Skills like native.
     category: aggregators
-  - github_id: metatool-ai/metamcp
-    description: >-
-      MetaMCP is the one unified middleware MCP server that manages your MCP
-      connections with GUI.
-    category: aggregators
   - github_id: mindsdb/mindshub
     description: >-
       Connect and unify data across various platforms and databases with MindsDB
@@ -421,11 +411,6 @@ projects:
       A MCP server that supports searching for Bilibili content. Provides
       LangChain integration examples and test scripts.
     category: browser-automation
-  - github_id: browserbase/mcp-server-browserbase
-    description: >-
-      Automate browser interactions in the cloud (e.g. web navigation, data
-      extraction, form filling, and more)
-    category: browser-automation
   - github_id: BrowserMCP/mcp
     description: Automate your local Chrome browser
     category: browser-automation
@@ -459,16 +444,6 @@ projects:
       Official Microsoft Playwright MCP server, enabling LLMs to interact with
       web pages through structured accessibility snapshots
     category: browser-automation
-  - github_id: refreshdotdev/web-eval-agent
-    description: >-
-      An MCP Server that autonomously debugs web applications with browser-use
-      browser agents
-    category: browser-automation
-  - github_id: bytedance/UI-TARS-desktop
-    description: >-
-      Browser automation capabilities using Puppeteer, both support local and
-      remote browser connection.
-    category: browser-automation
   - github_id: Skyvern-AI/skyvern
     description: >-
       Automates browser-based workflows using LLMs and computer vision —
@@ -481,19 +456,6 @@ projects:
       mobile tests. Its MCP server lets coding agents author tests and enqueue
       runs, inspect evidence, and triage failures with persistent test memory.
     category: browser-automation
-  - github_id: alexei-led/cloud-mcp-server
-    description: >-
-      A lightweight but powerful server that enables AI assistants to execute
-      AWS CLI commands, use Unix pipes, and apply prompt templates for common
-      AWS tasks in a safe Docker environment with multi-architecture support
-    category: cloud-platforms
-  - github_id: alexei-led/k8s-mcp-server
-    description: >-
-      A lightweight yet robust server that empowers AI assistants to securely
-      execute Kubernetes CLI commands (kubectl, helm, istioctl, and argocd)
-      using Unix pipes in a safe Docker environment with multi-architecture
-      support.
-    category: cloud-platforms
   - github_id: aliyun/alibaba-cloud-ops-mcp-server
     description: >-
       A MCP server that enables AI assistants to operation resources on Alibaba
@@ -506,11 +468,6 @@ projects:
   - github_id: cloudflare/mcp-server-cloudflare
     description:
       Integration with Cloudflare services including Workers, KV, R2, and D1
-    category: cloud-platforms
-  - github_id: costory-io/costory-finops-mcp-skills
-    description: >-
-      FinOps agent MCP: allocated AWS, GCP, Azure, Kubernetes, SaaS & AI cost
-      for Claude or any agent
     category: cloud-platforms
   - github_id: Flux159/mcp-server-kubernetes
     description: >-
@@ -613,12 +570,6 @@ projects:
       Kubernetes bulk port forwarding with service discovery, /etc/hosts
       management, traffic monitoring, and pod log streaming.
     category: cloud-platforms
-  - github_id: alfonsograziano/node-code-sandbox-mcp
-    description: >-
-      A Node.js MCP server that spins up isolated Docker-based sandboxes for
-      executing JavaScript snippets with on-the-fly npm dependency installation
-      and clean teardown
-    category: code-execution
   - github_id: ckanthony/openapi-mcp
     description: >-
       OpenAPI-MCP: Dockerized MCP Server to allow your AI agent to access any
@@ -664,11 +615,6 @@ projects:
       A MCP Server that allows AI such as Claude to read from the directory
       structure in a VS Code workspace, see problems picked up by linter(s) and
       the language server, read code files, and make edits.
-    category: coding-agents
-  - github_id: micl2e2/code-to-tree
-    description: >-
-      A single-binary MCP server that converts source code into AST, regardless
-      of language.
     category: coding-agents
   - github_id: oraios/serena
     description: >-
@@ -789,12 +735,6 @@ projects:
       channels, groups), retrieving messages, sending messages and handling read
       status.
     category: communication
-  - github_id: hannesrudolph/imessage-query-fastmcp-mcp-server
-    description: >-
-      An MCP server that provides safe access to your iMessage database through
-      Model Context Protocol (MCP), enabling LLMs to query and analyze iMessage
-      conversations with proper phone number validation and attachment handling
-    category: communication
   - github_id: InditexTech/mcp-teams-server
     description: >-
       MCP server that integrates Microsoft Teams messaging (read, post, mention,
@@ -910,10 +850,6 @@ projects:
       engines, with access control, data masking, SQL review, and audit
       logging enforced at the MCP boundary.
     category: databases
-  - github_id: Canner/wren-engine
-    description:
-      The Semantic Engine for Model Context Protocol(MCP) Clients and AI Agents
-    category: databases
   - github_id: ChristianHinge/dicom-mcp
     description: >-
       DICOM integration to query, read, and move medical images and reports from
@@ -952,11 +888,6 @@ projects:
     description: >-
       Server implementation for Google BigQuery integration that enables direct
       BigQuery database access and querying capabilities
-    category: databases
-  - github_id: f4ww4z/mcp-mysql-server
-    description: >-
-      Node.js-based MySQL database integration that provides secure MySQL
-      database operations
     category: databases
   - github_id: FreePeak/db-mcp-server
     description: >-
@@ -1019,13 +950,6 @@ projects:
       MySQL, MariaDB, SQLite, Oracle, MS SQL Server and many more databases.
       Features schema and relationship inspection, and large dataset analysis
       capabilities.
-    category: databases
-  - github_id: Snowflake-Labs/mcp
-    description: >-
-      Open-source MCP server for Snowflake from official Snowflake-Labs supports
-      prompting Cortex Agents, querying structured & unstructured data, object
-      management, SQL execution, semantic view querying, and more. RBAC,
-      fine-grained CRUD controls, and all authentication methods supported.
     category: databases
   - github_id: subnetmarco/pgmcp
     description: >-
@@ -1156,11 +1080,6 @@ projects:
   - github_id: CircleCI-Public/mcp-server-circleci
     description: Enable AI Agents to fix build failures from CircleCI.
     category: developer-tools
-  - github_id: ckanthony/gin-mcp
-    description: >-
-      A zero-configuration Go library to automatically expose existing Gin web
-      framework APIs as MCP tools.
-    category: developer-tools
   - github_id: ckreiling/mcp-server-docker
     description:
       Integrate with Docker to manage containers, images, volumes, and networks.
@@ -1197,12 +1116,6 @@ projects:
       Provide coding agents direct access to Figma data to help them write
       Flutter code for building apps including assets exports, widgets
       maintenance and full screens implementations.
-    category: developer-tools
-  - github_id: Govcraft/rust-docs-mcp-server
-    description: >-
-      Provides up-to-date documentation context for a specific Rust crate to
-      LLMs via an MCP tool, using semantic search (embeddings) and LLM
-      summarization.
     category: developer-tools
   - github_id: haris-musa/excel-mcp-server
     description: >-
@@ -1268,12 +1181,6 @@ projects:
       The ROS MCP Server supports robot control by converting user-issued
       natural language commands into ROS or ROS2 control commands.
     category: developer-tools
-  - github_id: lpigeon/unitree-go2-mcp-server
-    description: >-
-      The Unitree Go2 MCP Server is a server built on the MCP that enables users
-      to control the Unitree Go2 robot using natural language commands
-      interpreted by a LLM.
-    category: developer-tools
   - github_id: mobile-next/mobile-mcp
     description: >-
       MCP Server for Android/iOS application and device automation, development
@@ -1291,11 +1198,6 @@ projects:
       AI-powered developer assistant that enables advanced research, analysis
       and discovery across GitHub and NPM realms in realtime.
     category: developer-tools
-  - github_id: PostHog/mcp
-    description: >-
-      An MCP server for interacting with PostHog analytics, feature flags, error
-      tracking and more.
-    category: developer-tools
   - github_id: public-ui/kolibri
     description: >-
       Streaming KoliBri MCP server (NPM: @public-ui/mcp) delivering 200+
@@ -1312,22 +1214,8 @@ projects:
       Xcode integration for project management, file operations, and build
       automation
     category: developer-tools
-  - github_id: sapientpants/sonarqube-mcp-server
-    description: >-
-      A Model Context Protocol (MCP) server that integrates with SonarQube to
-      provide AI assistants with access to code quality metrics, issues, and
-      quality gate statuses
-    category: developer-tools
   - github_id: janwilmake/openapi-mcp-server
     description: Connect any HTTP/REST API server using an Open API spec (v3)
-    category: developer-tools
-  - github_id: st3v3nmw/sourcerer-mcp
-    description:
-      MCP for semantic code search & navigation that reduces token waste
-    category: developer-tools
-  - github_id: storybookjs/mcp
-    description:
-      Help agents automatically write and test stories for your UI components.
     category: developer-tools
   - github_id: TencentEdgeOne/edgeone-makers-mcp
     description: >-
@@ -1412,11 +1300,6 @@ projects:
   - github_id: datalayer/jupyter-mcp-server
     description: Model Context Protocol (MCP) Server for Jupyter.
     category: data-science-tools
-  - github_id: kdqed/zaturn
-    description: >-
-      Link multiple data sources (SQL, CSV, Parquet, etc.) and ask AI to analyze
-      the data for insights and visualizations.
-    category: data-science-tools
   - github_id: optuna/optuna-mcp
     description: >-
       Official MCP server enabling seamless orchestration of hyperparameter
@@ -1431,10 +1314,6 @@ projects:
       Tools and templates to create validated and maintainable data charts and
       dashboards.
     category: data-science-tools
-  - github_id: horw/esp-mcp
-    description:
-      Workflow for fixing build issues in ESP32 series chips using ESP-IDF.
-    category: embedded-system
   - github_id: stack-chan/stack-chan
     description: >-
       A JavaScript-driven M5Stack-embedded super-kawaii robot with MCP server
@@ -1448,9 +1327,6 @@ projects:
     category: file-systems
   - github_id: cyberchitta/llm-context.py
     description: Share code context with LLMs via MCP or clipboard
-    category: file-systems
-  - github_id: mark3labs/mcp-filesystem-server
-    description: Golang implementation for local file system access.
     category: file-systems
   - github_id: mickael-kerjean/filestash
     description: >-
@@ -1506,24 +1382,10 @@ projects:
   - github_id: ariadng/metatrader-mcp-server
     description: Enable AI LLMs to execute trades using MetaTrader 5 platform
     category: finance-and-fintech
-  - github_id: base/base-mcp-legacy
-    description: >-
-      Base Network integration for onchain tools, allowing interaction with Base
-      Network and Coinbase API for wallet management, fund transfers, smart
-      contracts, and DeFi operations
-    category: finance-and-fintech
   - github_id: ferdousbhai/investor-agent
     description: >-
       Yahoo Finance integration to fetch stock market data including options
       recommendations
-    category: finance-and-fintech
-  - github_id: heurist-network/heurist-mesh-mcp-server
-    description: >-
-      Access specialized web3 AI agents for blockchain analysis, smart contract
-      security auditing, token metrics evaluation, and on-chain interactions
-      through the Heurist Mesh network. Provides comprehensive tools for DeFi
-      analysis, NFT valuation, and transaction monitoring across multiple
-      blockchains
     category: finance-and-fintech
   - github_id: kukapay/crypto-indicators-mcp
     description: >-
@@ -1694,13 +1556,6 @@ projects:
       Local memory for coding agents. What you teach one agent goes into a
       store in your repo, and your other agents read the same store.
     category: knowledge-and-memory
-  - github_id: mem0ai/mem0-mcp
-    description: >-
-      A Model Context Protocol server for Mem0 that helps manage coding
-      preferences and patterns, providing tools for storing, retrieving and
-      semantically handling code implementations, best practices and technical
-      documentation in IDEs like Cursor and Windsurf
-    category: knowledge-and-memory
   - github_id: pi22by7/In-Memoria
     description: >-
       Persistent intelligence infrastructure for agentic development that gives
@@ -1724,13 +1579,6 @@ projects:
     description: >-
       Retrieve context from your Ragie (RAG) knowledge base connected to
       integrations like Google Drive, Notion, JIRA and more.
-    category: knowledge-and-memory
-  - github_id: redleaves/context-keeper
-    description: >-
-      LLM-driven context and memory management with wide-recall +
-      precise-reranking RAG architecture. Features multi-dimensional retrieval
-      (vector/timeline/knowledge graph), short/long-term memory, and complete
-      MCP support (HTTP/WebSocket/SSE).
     category: knowledge-and-memory
   - github_id: upstash/context7
     description: Up-to-date code documentation for LLMs and AI code editors.
@@ -1778,12 +1626,6 @@ projects:
       Language Models (LLMs) to GIS operations using GIS libraries, enabling AI
       assistants to perform accurate geospatial operations and transformations.
     category: location-services
-  - github_id: adkit/ads-mcp
-    description: >-
-      Manage Google, Meta, TikTok, LinkedIn, Reddit, X, Microsoft and Pinterest
-      Ads campaigns and read their results through a hosted MCP server, with
-      changes saved as drafts by default.
-    category: marketing
   - github_id: gomarble-ai/facebook-ads-mcp-server
     description: >-
       MCP server acting as an interface to the Facebook Ads, enabling
@@ -1818,12 +1660,6 @@ projects:
       quality scores), recommend optimizations (bids, budgets, negatives, ad
       copy), and execute approved changes via the Google Ads API with a
       built-in human-approval gate.
-    category: marketing
-  - github_id: bereach-ai/bereach-claude-plugin
-    description: >-
-      BeReach remote MCP server (Streamable HTTP, OAuth). Describe your ideal
-      customer in one sentence, or paste a LinkedIn post, and BeReach finds the
-      people who match and helps you write the first message.
     category: marketing
   - github_id: grafana/mcp-grafana
     description: >-
@@ -1899,11 +1735,6 @@ projects:
   - github_id: andybrandt/mcp-simple-pubmed
     description:
       MCP to search and read medical / life sciences papers from PubMed.
-    category: search-data-extraction
-  - github_id: apify/mcp-server-rag-web-browser
-    description: >-
-      An MCP server for Apify's open-source RAG Web Browser Actor to perform web
-      searches, scrape URLs, and return content in Markdown.
     category: search-data-extraction
   - github_id: blazickjp/arxiv-mcp-server
     description: Search ArXiv research papers
@@ -2188,7 +2019,7 @@ projects:
       ads, and trends across 21 global and Chinese social platforms including
       TikTok, YouTube, X, Instagram, Reddit, Xiaohongshu, Douyin, and WeChat.
     category: social-media
-  - github_id: shivanshmehendiratta/groundsocial-mcp
+  - github_id: groundsocial/groundsocial-mcp
     description: >-
       Hosted MCP server (Streamable HTTP,
       OAuth or API key) for public posts, comments, profiles, transcripts and
@@ -2292,19 +2123,8 @@ projects:
       Use 3,000+ pre-built cloud tools, known as Actors, to extract data from
       websites, e-commerce, social media, search engines, maps, and more
     category: other-tools-and-integrations
-  - github_id: apinetwork/piapi-mcp-server
-    description: >-
-      PiAPI MCP server makes users able to generate media content with
-      Midjourney/Flux/Kling/Hunyuan/Udio/Trellis directly from Claude or any
-      other MCP-compatible apps.
-    category: other-tools-and-integrations
   - github_id: awkoy/replicate-flux-mcp
     description: Provides the ability to generate images via Replicate's API.
-    category: other-tools-and-integrations
-  - github_id: Azure/azure-mcp
-    description: >-
-      Official Microsoft MCP server for Azure services including Storage, Cosmos
-      DB, and Azure Monitor.
     category: other-tools-and-integrations
   - github_id: caol64/wenyan-mcp
     description: >-
@@ -2404,9 +2224,6 @@ projects:
     category: other-tools-and-integrations
   - github_id: punkpeye/fastmcp
     description: A high-level framework for building MCP servers in TypeScript
-    category: other-tools-and-integrations
-  - github_id: Klavis-AI/klavis
-    description: Extract and convert YouTube video information.
     category: other-tools-and-integrations
   - github_id: modelcontextprotocol/servers
     description: >-
@@ -2804,7 +2621,7 @@ projects:
       Local-first cognitive agent memory with FSRS-6 scheduling, smart ingest,
       SQLite storage, portable sync, an embedded dashboard and optional hooks.
     category: knowledge-and-memory
-  - github_id: vectorize-io/hindsight
+  - github_id: hindsightai/hindsight
     description: >-
       Hindsight: long-term memory for AI agents modeled on human memory.
     category: knowledge-and-memory
@@ -2993,13 +2810,6 @@ projects:
       limits, settings that do nothing), so the agent gets the cause and fix
       before it writes the code. Read tools need no sign-in.
     category: developer-tools
-  - github_id: onlsol/relay.remotify.run
-    description: >-
-      Local stdio MCP server for remote shell commands through an HTTP relay.
-      Supervised mode requires approval on the receiving computer; automatic
-      mode runs without per-command approval. The remote needs curl and bash,
-      with no SSH access or installed agent.
-    category: command-line
   - github_id: wilsonbright/clema-mcp
     description: >-
       Official hosted MCP server from Clema for higher-ed institutional
@@ -3008,13 +2818,6 @@ projects:
       datasets with read-only SQL. Remote, Streamable HTTP, OAuth 2.1 sign-in
       in the browser. Needs a paid Clema plan (free trial available).
     category: data-platforms
-  - github_id: Recall-Kitchen/rk-mcp
-    description: >-
-      Go client for the hosted Recall Kitchen MCP server: search product
-      recall notices from government sources (CPSC, FDA, USDA, NHTSA, Health
-      Canada) by product name or UPC. Remote Streamable HTTP with no OAuth;
-      free API key or pay-per-call x402.
-    category: search-data-extraction
   - github_id: ZhuLinsen/alphasift
     description: >-
       Read-only 14-tool stdio MCP server and CLI for multi-market quantitative
@@ -3108,12 +2911,6 @@ projects:
       accept requests without authentication and poisoned tool descriptions,
       and reports what it could not check. JSON and SARIF output.
     category: security
-  - github_id: mcpfinder/mcpfinder
-    description: >-
-      MCP server that finds MCP servers. Search, evaluate and install MCP
-      servers from the Official MCP Registry and Glama, with trust signals
-      and install config for Claude, Cursor, Claude Code, Cline and Windsurf.
-    category: aggregators
   - github_id: GeminiGeorge22/publicrecords-mcp
     description: >-
       Hosted MCP catalog for official Public Records tools on Apify. Call
@@ -3254,24 +3051,12 @@ projects:
       The repo holds client configs, a Gemini CLI extension, an agent plugin
       and docs (MIT).
     category: travel-and-transportation
-  - github_id: jitbit/jitbit-helpdesk-mcp
-    description: >-
-      Official MCP server for Jitbit Helpdesk. Lets AI assistants search,
-      list and read support tickets on SaaS or on-premise Jitbit, as a stdio
-      proxy to the built-in Jitbit MCP endpoint.
-    category: support-and-service-management
   - github_id: kowalcg/inbox-switchboard
     description: >-
       A free local MCP server that connects Gmail, Outlook, Microsoft 365,
       iCloud, Yahoo and any IMAP mailbox. Search one inbox or all of them,
       read, file, attach and save files, draft, unsubscribe and send, with
       an optional drafts-only mode.
-    category: communication
-  - github_id: Albretsen/MCPEmails
-    description: >-
-      Hosted MCP server that connects Gmail, Outlook / Microsoft 365 or any
-      IMAP/SMTP mailbox to AI clients to read, search, send, draft and
-      organize email. Also self-hostable with Docker.
     category: communication
   - github_id: querytap/querytap.dev
     description: >-
@@ -3357,12 +3142,6 @@ projects:
       accounts, finds wasted spend and proposes changes that only run after you
       approve them.
     category: marketing
-  - github_id: CraftCamp1/mcp-config-guard
-    description: >-
-      Zero-dependency security linter CLI, GitHub Action (SARIF 2.1.0), and
-      VS Code/Cursor extension auditing MCP configs and AI agent rules
-      (AGENTS.md, .cursorrules) against 16 rules with --fix auto-remediation.
-    category: security
   - github_id: RYTIFY-ai/rytify-examples
     description: >-
       Remote MCP server (no key) that gives AI agents verified facts on
@@ -3492,12 +3271,6 @@ projects:
       or self-hosted; the agent gets each problem as a task with evidence, and
       fixes are re-checked on the live site.
     category: monitoring
-  - github_id: Sky-Enterprises/frostbyte-plugin
-    description: >-
-      Plugin for Frostbyte, a hosted project tracker for software built with
-      agents. Its remote MCP server lets the agent read the plan, start and
-      complete tasks, and log decisions and handoff notes back.
-    category: workplace-and-productivity
   - github_id: agentsvc/agentsvc
     description: >-
       Remote MCP server and docs for agentsvc.io: 133 pay-per-call tools for
