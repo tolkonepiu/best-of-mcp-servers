@@ -3652,3 +3652,9 @@ projects:
       402 (x402) Solana USDC micropayments for CoinGecko Pro long-tail token
       discovery, OHLCV analytics, and pre-trade price checks.
     category: finance-and-fintech
+  - github_id: tonydzi/lambda-cloud-mcp
+    description: >-
+      MCP server for the Lambda Cloud API that lists GPU instance types with
+      prices and live capacity and finds the cheapest available GPU; launch and
+      terminate are off by default and gated by an env flag and a price cap.
+    category: cloud-platforms
