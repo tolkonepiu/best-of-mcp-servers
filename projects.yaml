@@ -3445,3 +3445,82 @@ projects:
       BTC, ETH, BNB, and 24/7 Gold markets with creator-chosen 0-Fee or Low-Fee
       modes.
     category: finance-and-fintech
+  - github_id: google/mcp
+    description: >-
+      Collection of official MCP servers for Google services.
+    category: other-tools-and-integrations
+  - github_id: MicrosoftDocs/mcp
+    description: >-
+      Search Microsoft Learn documentation and fetch code samples.
+    category: search-data-extraction
+  - github_id: cloudflare/mcp
+    description: >-
+      MCP server for interacting with the Cloudflare API.
+    category: cloud-platforms
+  - github_id: laravel/mcp
+    description: >-
+      Build MCP servers in Laravel applications.
+    category: developer-tools
+  - github_id: oracle/mcp
+    description: >-
+      Collection of MCP tools and servers for Oracle products.
+    category: developer-tools
+  - github_id: ChromeDevTools/chrome-devtools-mcp
+    description: >-
+      Control Chrome and use DevTools to debug pages and measure
+      their performance.
+    category: browser-automation
+  - github_id: Dokploy/mcp
+    description: >-
+      Manage applications and deployments in Dokploy.
+    category: cloud-platforms
+  - github_id: phone-harness/mcp
+    description: >-
+      Interact with physical iOS and Android devices.
+    category: os-automation
+  - github_id: IBM/mcp
+    description: >-
+      Collection of IBM MCP servers, clients, and developer tools.
+    category: other-tools-and-integrations
+  - github_id: zapier/mcp
+    description: >-
+      Connect MCP clients to apps and actions through Zapier.
+    category: workplace-and-productivity
+  - github_id: CoplayDev/unity-mcp
+    description: >-
+      Connect to the Unity Editor to work with scenes, game objects, assets,
+      and scripts.
+    category: gaming
+  - github_id: czlonkowski/n8n-mcp
+    description: >-
+      Look up n8n nodes and their settings, then build, validate, and manage
+      workflows.
+    category: workplace-and-productivity
+  - github_id: MariaDB/mcp
+    description: >-
+      MCP server for querying and inspecting MariaDB databases.
+    category: databases
+  - github_id: mcp-use/mcp-use
+    description: >-
+      Framework for building MCP applications, servers, and clients.
+    category: developer-tools
+  - github_id: CursorTouch/Windows-MCP
+    description: >-
+      Inspect and interact with the Windows desktop through MCP.
+    category: os-automation
+  - github_id: lharries/whatsapp-mcp
+    description: >-
+      Search WhatsApp chats and contacts, and send messages.
+    category: communication
+  - github_id: neo4j/mcp
+    description: >-
+      Official MCP server for querying Neo4j and inspecting schemas.
+    category: databases
+  - github_id: hangwin/mcp-chrome
+    description: >-
+      Connect an existing Chrome browser to MCP clients.
+    category: browser-automation
+  - github_id: baidu-maps/mcp
+    description: >-
+      Use Baidu Maps for geocoding, place search, and directions.
+    category: location-services
