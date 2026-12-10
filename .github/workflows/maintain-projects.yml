@@ -3,7 +3,7 @@ name: maintain-projects
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 3 1 * *" # First day of each month at 03:00 UTC
+    - cron: "0 0 * * 5" # Every Friday at 00:00 UTC
 
 permissions:
   contents: read
