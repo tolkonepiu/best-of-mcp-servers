@@ -3555,3 +3555,8 @@ projects:
       drafts, and confirmed CMS publishing. Requires a paid The SEO Agent
       account.
     category: marketing
+  - github_id: careerboomAI/careerboom-mcp
+    description: >-
+      Hosted OAuth 2.1 Streamable HTTP MCP server for job search, ATS resumes,
+      cover letters, application tracking, interviews, and Auto Apply.
+    category: search-data-extraction
