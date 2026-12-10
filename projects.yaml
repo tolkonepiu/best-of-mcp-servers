@@ -3668,5 +3668,6 @@ projects:
     description: >-
       Deterministic MCP server for True Solar Time BaZi (Four Pillars),
       hourly Qi Men Dun Jia Nine Palaces, 64 I Ching hexagram lookup, and
-      Chinese lunar almanac verified 22/22 on CERN Zenodo DOI 10.5281/zenodo.25019485.
+      Chinese lunar almanac verified 22/22 via CERN Zenodo DOI
+      10.5281/zenodo.25019485 (remote https://nextmove.im/mcp).
     category: art-and-culture
