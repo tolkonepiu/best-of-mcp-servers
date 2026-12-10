@@ -32,7 +32,7 @@ jobs:
           persist-credentials: false
       - name: 🚀 Run Prettier
         run: |
-          npm exec --yes --package prettier@3.10.1 -- prettier --config .prettierrc.yaml --no-editorconfig --ignore-path /dev/null --write projects.yaml
+          npm exec --yes --package prettier -- prettier --config .prettierrc.yaml --no-editorconfig --ignore-path /dev/null --write projects.yaml
       - name: 💬 Suggest Prettier fixes
         uses: reviewdog/action-suggester@fd22a83b1ebc13fd8aee5d57b06793fce6f20fb9 # v1.27.1
         with:
