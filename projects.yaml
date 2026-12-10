@@ -1651,6 +1651,14 @@ projects:
       a storefront and listing audit, and supplement listing copy compliance
       checks work with no key. A brand key adds read-only profit and lift data.
     category: marketing
+  - github_id: ApogeeGIT/apogee-mcp
+    description: >-
+      Official remote MCP server of Apogee to bulk-launch and manage Meta,
+      TikTok and Snapchat ads across many ad accounts, and read Pinterest
+      results. Every launch or change is shown as a recap and runs only after
+      the user's explicit yes; ads are created paused. OAuth or API key; needs a
+      paid Apogee Pro plan.
+    category: marketing
   - github_id: stape-io/google-tag-manager-mcp-server
     description: >-
       This server supports remote MCP connections, includes built-in Google
