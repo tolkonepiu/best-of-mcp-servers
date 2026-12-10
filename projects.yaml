@@ -3557,11 +3557,7 @@ projects:
     category: marketing
   - github_id: Marouane2005/AgentTaint
     description: >-
-      Provenance-aware firewall for MCP tool calls. A stdio proxy that traces where each
-      call's sensitive arguments came from and allows, confirms or blocks it with a readable reason.
+      Provenance-aware firewall for MCP tool calls. A stdio proxy that traces
+      where each call's sensitive arguments came from and allows, confirms or
+      blocks it with a readable reason.
     category: security
-
-
-
-
-
