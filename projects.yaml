@@ -3664,3 +3664,11 @@ projects:
       micropayments for Jupiter Perps funding-rate monitoring, JLP on-chain
       pool health decoding, and prediction-market depth auditing.
     category: finance-and-fintech
+  - github_id: muranwirebaugh-cmyk/ours-mcp
+    description: >-
+      Hosted Streamable HTTP MCP server and MIT Node.js stdio bridge for
+      OursMeme perpetual futures on BNB Chain Testnet. Gives agents live Pyth
+      quotes, funding rates, open interest, and unsigned EVM calldata across
+      BTC, ETH, BNB, and 24/7 Gold markets with creator-chosen 0-Fee or Low-Fee
+      modes.
+    category: finance-and-fintech
