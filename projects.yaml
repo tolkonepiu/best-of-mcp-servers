@@ -3547,3 +3547,11 @@ projects:
       infrastructure — search API endpoints and query videos, images, feeds,
       analytics, and project resources.
     category: cloud-platforms
+  - github_id: jeremy665/theseoagent-mcp
+    description: >-
+      Remote OAuth 2.1 SEO and AEO MCP server with 23 read and write tools (0
+      delete tools) for Google Search Console quick wins, technical SEO and AI
+      visibility audits, real-volume keyword research, article briefs, workspace
+      drafts, and confirmed CMS publishing. Requires a paid The SEO Agent
+      account.
+    category: marketing
