@@ -3541,3 +3541,6 @@ projects:
       audit, PostgreSQL RLS, static malware, GDPR and AI Act compliance, and
       loopback firewall and Android bridge tools.
     category: security
+  - github_id: imagine-art/cli
+    description: CLI and hosted MCP server for ImagineArt that generates images, video, music and speech from MCP clients, with OAuth sign-in.
+    category: multimedia-process
