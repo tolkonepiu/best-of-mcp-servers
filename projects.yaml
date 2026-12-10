@@ -3531,3 +3531,10 @@ projects:
       (fine art, antiques, jewelry, collectibles) on fairappraisers.org
       and Official MCP Registry org.fairappraisers/mcp.
     category: art-and-culture
+  - github_id: Dexmond-Technologies/dexmond-sdk
+    description: >-
+      Zero-dependency Node.js MCP server exposing 34 EU-hosted security,
+      DLP secret and PII redaction, OWASP LLM01 prompt guard, MCP tool
+      poisoning audit, PostgreSQL RLS, static malware, GDPR and AI Act
+      compliance, and loopback firewall and Android bridge tools.
+    category: security
