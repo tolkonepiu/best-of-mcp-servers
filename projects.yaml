@@ -3568,3 +3568,10 @@ projects:
       Hosted OAuth 2.1 Streamable HTTP MCP server for job search, ATS resumes,
       cover letters, application tracking, interviews, and Auto Apply.
     category: search-data-extraction
+  - github_id: aidrivelab/ai-news-mcp
+    description: >-
+      Hosted AI news and hot-topics MCP server (Streamable HTTP, zero-auth)
+      with 8 tools for latest items, search, hot topic clusters,
+      daily/weekly/monthly reports and picture galleries.
+      Runs at ainews.pcfox.cn.
+    category: search-data-extraction
