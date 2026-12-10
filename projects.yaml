@@ -3658,3 +3658,9 @@ projects:
       prices and live capacity and finds the cheapest available GPU; launch and
       terminate are off by default and gated by an env flag and a price cap.
     category: cloud-platforms
+  - github_id: xgbtxy/solana-perps-pred-sentinel
+    description: >-
+      Hosted Cloudflare Workers MCP server with HTTP 402 (x402) Solana USDC
+      micropayments for Jupiter Perps funding-rate monitoring, JLP on-chain
+      pool health decoding, and prediction-market depth auditing.
+    category: finance-and-fintech
