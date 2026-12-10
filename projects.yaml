@@ -124,6 +124,14 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: wenboteng/xrechnung-validator
+    description: >-
+      Validates German XRechnung (UBL and CII) and ZUGFeRD / Factur-X
+      e-invoices with the official KoSIT validator (XRechnung 3.0.2,
+      EN 16931). Returns rule IDs, locations and fix hints, and extracts the
+      embedded XML from ZUGFeRD PDFs. Hosted at checkxrechnung.com or via
+      npx, no account needed.
+    category: finance-and-fintech
   - github_id: ultramcp/ultra-plugins
     description: >-
       Team knowledge base, shared skills and work cards for AI assistants.
