@@ -3524,3 +3524,10 @@ projects:
     description: >-
       Use Baidu Maps for geocoding, place search, and directions.
     category: location-services
+  - github_id: Appraisily/fair-appraisers-mcp
+    description: >-
+      Read-only remote Streamable HTTP MCP server and CC BY 4.0 appraisal
+      fee dataset covering 6,400+ U.S. personal-property appraiser profiles
+      (fine art, antiques, jewelry, collectibles) on fairappraisers.org
+      and Official MCP Registry org.fairappraisers/mcp.
+    category: art-and-culture
