@@ -3541,3 +3541,9 @@ projects:
       audit, PostgreSQL RLS, static malware, GDPR and AI Act compliance, and
       loopback firewall and Android bridge tools.
     category: security
+  - github_id: rixlhq/skills
+    description: >-
+      Official read-only MCP server and AI agent skills for Rixl media
+      infrastructure — search API endpoints and query videos, images, feeds,
+      analytics, and project resources.
+    category: cloud-platforms
