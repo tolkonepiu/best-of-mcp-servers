@@ -3560,3 +3560,10 @@ projects:
       Hosted OAuth 2.1 Streamable HTTP MCP server for job search, ATS resumes,
       cover letters, application tracking, interviews, and Auto Apply.
     category: search-data-extraction
+  - github_id: wenboteng/sepa-validator
+    description: >-
+      Validates SEPA pain.001 and pain.008 payment files and camt.053 and
+      camt.054 bank statements against the ISO 20022 XML Schema plus EPC
+      rules, and converts camt statements to JSON or CSV. Hosted at
+      checksepa.com or via npx, no account needed.
+    category: finance-and-fintech
