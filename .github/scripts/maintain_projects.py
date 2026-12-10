@@ -2,7 +2,7 @@
 
 import argparse
 import csv
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
 import re
 import sys
@@ -24,16 +24,14 @@ def latest_history(history):
     return max(candidates)[1]
 
 
-def history_rows(path, require_updates=False):
+def history_rows(path, *extra_columns):
     rows = []
     with path.open(encoding="utf-8-sig", newline="") as source:
         reader = csv.reader(source, strict=True)
         header = next(reader, [])
         if len(header) != len(set(header)):
             raise ValueError("Duplicate CSV columns")
-        required = {"github_id", "show"}
-        if require_updates:
-            required.add("updated_github_id")
+        required = {"github_id", "show", *extra_columns}
         if not required <= set(header):
             raise ValueError(f"CSV requires columns: {', '.join(sorted(required))}")
         for row in reader:
@@ -49,8 +47,21 @@ def history_rows(path, require_updates=False):
 
 
 def hidden_ids(path):
-    return {row["github_id"].strip().casefold() for row in history_rows(path)
-            if row["github_id"].strip() and row["show"] == "false"}
+    snapshot = date.fromisoformat(path.name[:10])
+    hidden = set()
+    for row in history_rows(path, "created_at"):
+        github_id = row["github_id"].strip().casefold()
+        created_at = row["created_at"].strip()
+        if not github_id or row["show"] != "false" or not created_at:
+            continue
+        created = datetime.fromisoformat(created_at)
+        if created.tzinfo is not None:
+            created = created.astimezone(timezone.utc)
+        # Use the list generator's UTC calendar-month calculation at the snapshot date.
+        months = (snapshot.year - created.year) * 12 + snapshot.month - created.month
+        if months > 6:
+            hidden.add(github_id)
+    return hidden
 
 
 def cleaned_yaml(original, hidden):
@@ -106,7 +117,7 @@ def updated_identities(original, rows):
 
 def update_github_ids(projects, history, dry_run=False):
     latest = latest_history(history)
-    rows = history_rows(latest, require_updates=True)
+    rows = history_rows(latest, "updated_github_id")
     original = projects.read_bytes()
     updated, count = updated_identities(original, rows)
     if not dry_run and updated != original:
