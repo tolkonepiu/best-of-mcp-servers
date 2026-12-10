@@ -3574,3 +3574,8 @@ projects:
       8 tools for latest items, search, hot topic clusters, daily/weekly/monthly
       reports and picture galleries. Runs at ainews.pcfox.cn.
     category: search-data-extraction
+
+- github_id: jamesdamonstone/dark-money-mcp
+  description: >-
+    MCP server for Dark Money, a cashback web app, with tools to list and search cashback programs, get program details, generate cashback links, and track stores.
+  category: finance-and-fintech
