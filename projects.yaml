@@ -3600,3 +3600,12 @@ projects:
       with 25 tools to read logged sets and plan workouts onto dates, using
       OAuth 2.1 or scoped API keys. This repo holds the public docs.
     category: sports
+  - github_id: postgale/postgale-mcp
+    description: >-
+      Hosted MCP server and REST API for AI agents to publish and schedule
+      posts to Instagram, Facebook Pages, Threads, TikTok, LinkedIn, Bluesky,
+      Mastodon, Telegram, Discord and WhatsApp Business, with optional human
+      approval. Runs at postgale.com (Streamable HTTP) with OAuth 2.1 or an
+      API key. This repo holds the public docs, the MCP registry manifest and
+      an Agent Skill.
+    category: social-media
