@@ -1539,10 +1539,11 @@ projects:
       permissioning for safe AI operations, a robust validation architecture,
       versioning, and a public collection of shareable content.
     category: knowledge-and-memory
-  - github_id: solderwright/solderwright-mcp
+  - github_id: circuitrecall/circuitrecall-mcp
     description: >-
-      Hosted MCP for circuit design: describe a circuit, then review, simulate
-      and export KiCad and fab files. You remain responsible. No authentication.
+      Hosted MCP for circuit design (formerly Solderwright): describe a circuit,
+      then review, simulate and export KiCad and fab files. You remain
+      responsible. No authentication.
     category: embedded-system
   - github_id: lostintangent/gistpad-mcp
     description: >-
