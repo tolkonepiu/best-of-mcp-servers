@@ -3655,3 +3655,9 @@ projects:
       rounds, a twin per side, an exact sign test), then shows where the two
       sides differ.
     category: developer-tools
+  - github_id: epistemedeus/x402-url-extractor
+    description: >-
+      Reads public web pages into structured text and Markdown over Streamable
+      HTTP, with a keyless trial read. Paid calls settle USDC on Base through
+      x402.
+    category: search-data-extraction
