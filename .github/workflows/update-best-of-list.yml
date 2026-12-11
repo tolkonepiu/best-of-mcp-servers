@@ -1,4 +1,3 @@
-# Based on https://github.com/best-of-lists/best-of-update-action/blob/v0.8.5/workflows/update-best-of-list.yml
 name: update-best-of-list
 
 on:
@@ -7,6 +6,10 @@ on:
       version:
         description: "Version to use for this update"
         required: false
+      automerge:
+        description: "Enable auto-merge for the update PR"
+        type: boolean
+        default: true
   schedule:
     - cron: "0 0 * * 3" # Runs at 00:00 on Wednesday UTC
 
@@ -43,9 +46,8 @@ jobs:
           git fetch --tags --force
           git show-ref --tags --verify --quiet -- "refs/tags/$VERSION" && echo "VERSION=$(date '+%Y.%m.%d-%H.%M')" >> "$GITHUB_ENV" || exit 0
       - name: update-best-of-list
-        uses: best-of-lists/best-of-update-action@ee4e7b88df0e3538d496eab82fe5b4e613c999ef # v0.8.5
+        uses: tolkonepiu/best-of-update-action@78f87acb495acd2b662640bd03b7c67295492af5 # v4.1.1
         with:
-          libraries_key: ${{ secrets.LIBRARIES_KEY }}
           github_key: ${{ secrets.GH_API_TOKEN }}
       - name: create-app-token
         id: app
@@ -60,6 +62,8 @@ jobs:
         uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
           token: ${{ steps.app.outputs.token }}
+          author: chchndr[bot] <353824183+chchndr[bot]@users.noreply.github.com>
+          committer: chchndr[bot] <353824183+chchndr[bot]@users.noreply.github.com>
           branch: automation/update-best-of-list
           base: ${{ env.DEFAULT_BRANCH }}
           delete-branch: true
@@ -71,6 +75,7 @@ jobs:
           title: Update best-of list for version ${{ env.VERSION }}
       - name: enable-auto-merge
         if: >-
+          (github.event_name != 'workflow_dispatch' || inputs.automerge) &&
           steps.update-pr.outputs.pull-request-number != '' &&
           (steps.update-pr.outputs.pull-request-operation == 'created' ||
            steps.update-pr.outputs.pull-request-operation == 'updated')

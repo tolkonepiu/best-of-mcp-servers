@@ -3,7 +3,7 @@ name: maintain-projects
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 3 1 * *" # First day of each month at 03:00 UTC
+    - cron: "0 0 * * 5" # Every Friday at 00:00 UTC
 
 permissions:
   contents: read
@@ -26,8 +26,8 @@ jobs:
         run: python .github/scripts/maintain_projects.py cleanup
       - name: update-repository-identities
         run: python .github/scripts/maintain_projects.py update-github-ids
-      - name: remove-duplicate-names
-        run: python .github/scripts/maintain_projects.py remove-duplicate-names
+      - name: remove-duplicate-github-ids
+        run: python .github/scripts/maintain_projects.py remove-duplicate-github-ids
       - name: create-app-token
         id: app
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
@@ -41,6 +41,8 @@ jobs:
         uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
           token: ${{ steps.app.outputs.token }}
+          author: chchndr[bot] <353824183+chchndr[bot]@users.noreply.github.com>
+          committer: chchndr[bot] <353824183+chchndr[bot]@users.noreply.github.com>
           branch: automation/maintain-projects
           base: ${{ github.event.repository.default_branch }}
           delete-branch: true

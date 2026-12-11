@@ -2,12 +2,14 @@
 
 import argparse
 import csv
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
 import re
 import sys
 
 import yaml
+
+from project_yaml import project_document, removed_entries
 
 
 def latest_history(history):
@@ -22,16 +24,14 @@ def latest_history(history):
     return max(candidates)[1]
 
 
-def history_rows(path, require_updates=False):
+def history_rows(path, *extra_columns):
     rows = []
     with path.open(encoding="utf-8-sig", newline="") as source:
         reader = csv.reader(source, strict=True)
         header = next(reader, [])
         if len(header) != len(set(header)):
             raise ValueError("Duplicate CSV columns")
-        required = {"github_id", "show"}
-        if require_updates:
-            required.add("updated_github_id")
+        required = {"github_id", "show", *extra_columns}
         if not required <= set(header):
             raise ValueError(f"CSV requires columns: {', '.join(sorted(required))}")
         for row in reader:
@@ -47,60 +47,21 @@ def history_rows(path, require_updates=False):
 
 
 def hidden_ids(path):
-    return {row["github_id"].strip().casefold() for row in history_rows(path)
-            if row["github_id"].strip() and row["show"] == "false"}
-
-
-def validate_node(node):
-    if isinstance(node, yaml.MappingNode):
-        keys = set()
-        for key, value in node.value:
-            if not isinstance(key, yaml.ScalarNode) or key.tag != "tag:yaml.org,2002:str":
-                raise ValueError("YAML mapping keys must be strings")
-            if key.value in keys:
-                raise ValueError(f"Duplicate YAML key: {key.value}")
-            keys.add(key.value)
-            validate_node(value)
-    elif isinstance(node, yaml.SequenceNode):
-        for value in node.value:
-            validate_node(value)
-
-
-def content_end(node):
-    """Mapping end marks include following comments; use the last scalar instead."""
-    if isinstance(node, yaml.MappingNode):
-        return max(content_end(child) for pair in node.value for child in pair)
-    if isinstance(node, yaml.SequenceNode) and node.value:
-        return max(content_end(child) for child in node.value)
-    return node.end_mark.index
-
-
-def project_document(original):
-    text = original.decode("utf-8")
-    if any(isinstance(token, (yaml.tokens.AnchorToken, yaml.tokens.AliasToken))
-           for token in yaml.scan(text)):
-        raise ValueError("YAML anchors and aliases are not supported")
-    root = yaml.compose(text, Loader=yaml.SafeLoader)
-    if not isinstance(root, yaml.MappingNode):
-        raise ValueError("YAML root must be a mapping")
-    validate_node(root)
-    data = yaml.safe_load(text)
-    projects = dict((key.value, value) for key, value in root.value).get("projects")
-    if not isinstance(projects, yaml.SequenceNode):
-        raise ValueError("YAML projects must be a list")
-    if projects.flow_style and projects.value:
-        raise ValueError("YAML projects must use a block list")
-
-    for index, node in enumerate(projects.value):
-        if not isinstance(node, yaml.MappingNode) or node.flow_style:
-            raise ValueError("YAML projects must contain block mappings")
-        project = data["projects"][index]
-        for field in ("github_id", "name"):
-            if field in project and (
-                not isinstance(project[field], str) or not project[field].strip()
-            ):
-                raise ValueError(f"YAML {field} must be a nonempty string")
-    return text, data, projects
+    snapshot = date.fromisoformat(path.name[:10])
+    hidden = set()
+    for row in history_rows(path, "created_at"):
+        github_id = row["github_id"].strip().casefold()
+        created_at = row["created_at"].strip()
+        if not github_id or row["show"] != "false" or not created_at:
+            continue
+        created = datetime.fromisoformat(created_at)
+        if created.tzinfo is not None:
+            created = created.astimezone(timezone.utc)
+        # Use the list generator's UTC calendar-month calculation at the snapshot date.
+        months = (snapshot.year - created.year) * 12 + snapshot.month - created.month
+        if months > 6:
+            hidden.add(github_id)
+    return hidden
 
 
 def cleaned_yaml(original, hidden):
@@ -108,36 +69,6 @@ def cleaned_yaml(original, hidden):
     removed = {index for index, project in enumerate(data["projects"])
                if project.get("github_id", "").strip().casefold() in hidden}
     return removed_entries(text, data, projects, removed)
-
-
-def removed_entries(text, data, projects, removed):
-    spans = []
-    for index, node in enumerate(projects.value):
-        if index not in removed:
-            continue
-        start = text.rfind("\n", 0, node.start_mark.index) + 1
-        if not re.fullmatch(r" *- +", text[start:node.start_mark.index]):
-            raise ValueError("Project list item must start on its own line")
-        end = content_end(node)
-        if end and text[end - 1] != "\n":
-            newline = text.find("\n", end)
-            end = len(text) if newline == -1 else newline + 1
-        spans.append((start, end))
-
-    updated = text
-    for start, end in reversed(spans):
-        updated = updated[:start] + updated[end:]
-    if spans and len(spans) == len(projects.value):
-        start = spans[0][0]
-        indent = projects.start_mark.column
-        newline = "\r\n" if "\r\n" in text else "\n"
-        updated = updated[:start] + " " * indent + "[]" + newline + updated[start:]
-    expected = [project for index, project in enumerate(data["projects"])
-                if index not in removed]
-    expected_data = dict(data, projects=expected)
-    if yaml.safe_load(updated) != expected_data:
-        raise ValueError("YAML range removal changed retained data")
-    return updated.encode("utf-8"), len(spans)
 
 
 def valid_repository(identity):
@@ -163,22 +94,19 @@ def updated_identities(original, rows):
             raise ValueError(f"Invalid repository rename: {old!r} -> {updated!r}")
         for project in expected:
             if project.get("github_id", "").strip().casefold() == old.casefold():
-                project["name"] = project["github_id"] = updated
+                project["github_id"] = updated
     edits = []
     count = 0
     for project, renamed, node in zip(data["projects"], expected, projects.value):
         if project != renamed:
-            if "name" not in project:
-                raise ValueError("Renamed YAML project must have a name")
             fields = {key.value: value for key, value in node.value}
-            for field in ("name", "github_id"):
-                scalar = fields[field]
-                if scalar.style not in (None, "'", '"'):
-                    raise ValueError(f"Renamed YAML {field} must use a single-line scalar")
-                replacement = renamed[field]
-                if scalar.style:
-                    replacement = scalar.style + replacement + scalar.style
-                edits.append((scalar.start_mark.index, scalar.end_mark.index, replacement))
+            scalar = fields["github_id"]
+            if scalar.style not in (None, "'", '"'):
+                raise ValueError("Renamed YAML github_id must use a single-line scalar")
+            replacement = renamed["github_id"]
+            if scalar.style:
+                replacement = scalar.style + replacement + scalar.style
+            edits.append((scalar.start_mark.index, scalar.end_mark.index, replacement))
             count += 1
     for start, end, replacement in sorted(edits, reverse=True):
         text = text[:start] + replacement + text[end:]
@@ -189,7 +117,7 @@ def updated_identities(original, rows):
 
 def update_github_ids(projects, history, dry_run=False):
     latest = latest_history(history)
-    rows = history_rows(latest, require_updates=True)
+    rows = history_rows(latest, "updated_github_id")
     original = projects.read_bytes()
     updated, count = updated_identities(original, rows)
     if not dry_run and updated != original:
@@ -198,18 +126,16 @@ def update_github_ids(projects, history, dry_run=False):
     return count
 
 
-def remove_duplicate_names(projects, dry_run=False):
+def remove_duplicate_github_ids(projects, dry_run=False):
     original = projects.read_bytes()
     text, data, nodes = project_document(original)
-    names = set()
+    seen = set()
     removed = set()
     for index, project in enumerate(data["projects"]):
-        if "name" not in project:
-            raise ValueError("YAML project must have a name for duplicate removal")
-        name = project["name"].strip().casefold()
-        if name in names:
+        github_id = project["github_id"].strip().casefold()
+        if github_id in seen:
             removed.add(index)
-        names.add(name)
+        seen.add(github_id)
     updated, count = removed_entries(text, data, nodes, removed)
     if not dry_run and updated != original:
         projects.write_bytes(updated)
@@ -231,14 +157,14 @@ def cleanup(projects, history, dry_run=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action",
-                        choices=("cleanup", "update-github-ids", "remove-duplicate-names"))
+                        choices=("cleanup", "update-github-ids", "remove-duplicate-github-ids"))
     parser.add_argument("--projects", type=Path, default=Path("projects.yaml"))
     parser.add_argument("--history", type=Path, default=Path("history"))
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
     try:
-        if args.action == "remove-duplicate-names":
-            remove_duplicate_names(args.projects, args.dry_run)
+        if args.action == "remove-duplicate-github-ids":
+            remove_duplicate_github_ids(args.projects, args.dry_run)
         elif args.action == "update-github-ids":
             update_github_ids(args.projects, args.history, args.dry_run)
         else:
