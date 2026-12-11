@@ -3613,3 +3613,9 @@ projects:
       OSV.dev, Shodan and more. Runs locally over stdio, and every API key is
       optional.
     category: security
+  - name: lincyang720/type-chart-calculator
+    github_id: lincyang720/type-chart-calculator
+    description: >-
+      TypeMatchup provides five read-only tools for Pokémon lookups and
+      single- or dual-type damage calculations.
+    category: gaming
