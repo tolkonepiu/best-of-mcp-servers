@@ -3647,3 +3647,11 @@ projects:
       macOS to iPhone over AES-256-GCM (Bonjour LAN, Tailscale, self-hosted
       Cloudflare relay, or private iCloud).
     category: coding-agents
+  - github_id: eugo-inc/pairbench
+    description: >-
+      Tool server, command-line tool and Python package that benchmarks and
+      profiles two sides (container images, Python environments or commands),
+      says whether one is really faster or the difference is noise (paired
+      rounds, a twin per side, an exact sign test), then shows where the two
+      sides differ.
+    category: developer-tools
