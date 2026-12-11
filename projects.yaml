@@ -3640,3 +3640,10 @@ projects:
       copy-paste fixes. Read-only hosted Streamable HTTP endpoint, no key or
       account needed. Disclosure: maintained by the Rootscan team.
     category: security
+  - github_id: bogdanvelesca/bridgebell-protocol
+    description: >-
+      Zero-server MCP bridge and open MIT wire protocol routing structured
+      questions, checklists, HTML evidence, and Face ID tool approvals from
+      macOS to iPhone over AES-256-GCM (Bonjour LAN, Tailscale, self-hosted
+      Cloudflare relay, or private iCloud).
+    category: coding-agents
