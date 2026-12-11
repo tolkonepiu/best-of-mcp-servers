@@ -3811,5 +3811,7 @@ projects:
     category: security
   - name: lincyang720/type-chart-calculator
     github_id: lincyang720/type-chart-calculator
-    description: TypeMatchup provides five read-only tools for Pokémon lookups and single- or dual-type damage calculations.
+    description: >-
+      TypeMatchup provides five read-only tools for Pokémon lookups and
+      single- or dual-type damage calculations.
     category: gaming
