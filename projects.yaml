@@ -3647,3 +3647,10 @@ projects:
       macOS to iPhone over AES-256-GCM (Bonjour LAN, Tailscale, self-hosted
       Cloudflare relay, or private iCloud).
     category: coding-agents
+  - github_id: linhkinh4-hub/neonforge-x402-node
+    description: >-
+      Hosted Streamable HTTP MCP, x402 v2 (Solana & Base USDC via PayAI), and
+      Google A2A v1.0 server exposing 18 Solana token-risk, whale, Jupiter V6,
+      Polymarket CLOB spread, DeFi TVL, EVM gas, and web/SSL/DNS audit tools.
+      Endpoint: https://neonforge-x402-node.onrender.com/mcp.
+    category: finance-and-fintech
