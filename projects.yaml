@@ -3661,3 +3661,6 @@ projects:
       HTTP, with a keyless trial read. Paid calls settle USDC on Base through
       x402.
     category: search-data-extraction
+  - github_id: tayseer-dev/airgapped-rag-mcp
+    description: Air-gapped PDF library for Claude. Indexes 1,000+ page PDFs on a separate offline device and returns search results with document and page citations.
+    category: knowledge-and-memory
