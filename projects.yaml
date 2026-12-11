@@ -3583,5 +3583,5 @@ projects:
   - github_id: hamaguti0000/myjoyu-mcp
     description: >-
       Japanese adult video database (18+): performers, works, price history.
-      Remote MCP at https://myjoyu.com/mcp, no authentication, free.
+      Remote MCP server, no authentication, free.
     category: art-and-culture
