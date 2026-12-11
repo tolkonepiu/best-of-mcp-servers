@@ -3661,3 +3661,9 @@ projects:
       HTTP, with a keyless trial read. Paid calls settle USDC on Base through
       x402.
     category: search-data-extraction
+  - github_id: CancelYourSaas/hookcut-mcp
+    description: >-
+      Turn long videos (podcasts, interviews, talks, streams) into branded,
+      captioned vertical shorts. The agent reads the word-timed transcript,
+      picks and scores the moments, and the clips render on your own computer.
+    category: multimedia-process
