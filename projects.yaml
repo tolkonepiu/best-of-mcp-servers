@@ -3580,14 +3580,8 @@ projects:
       8 tools for latest items, search, hot topic clusters, daily/weekly/monthly
       reports and picture galleries. Runs at ainews.pcfox.cn.
     category: search-data-extraction
-
-- github_id: hamaguti0000/myjoyu-mcp
-  description: >-
-    Japanese adult video database (18+): performers, works, price history.
-    Remote MCP at https://myjoyu.com/mcp, no authentication, free.
-  category: art-and-culture
-
-
-
-
-
+  - github_id: hamaguti0000/myjoyu-mcp
+    description: >-
+      Japanese adult video database (18+): performers, works, price history.
+      Remote MCP at https://myjoyu.com/mcp, no authentication, free.
+    category: art-and-culture
