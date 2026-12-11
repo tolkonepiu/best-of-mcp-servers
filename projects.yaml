@@ -3593,3 +3593,10 @@ projects:
       locally from PyPI or as a hosted endpoint at mcp.ip2location.io, with an
       IP2Location.io API key.
     category: location-services
+  - github_id: westvegh/tally-workout-mcp
+    description: >-
+      Hosted remote MCP server for Tally Workout, a strength-training log with
+      an iPhone and Android app. Runs at mcp.tallyworkout.app (Streamable HTTP)
+      with 25 tools to read logged sets and plan workouts onto dates, using
+      OAuth 2.1 or scoped API keys. This repo holds the public docs.
+    category: sports
