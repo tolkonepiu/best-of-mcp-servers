@@ -3620,3 +3620,9 @@ projects:
       OSV.dev, Shodan and more. Runs locally over stdio, and every API key is
       optional.
     category: security
+  - github_id: pinnfeed/pinnfeed-mcp
+    description: >-
+      Hosted remote MCP server for PinnFeed, a real-time Pinnacle odds API (REST
+      + WebSocket, 13 sports, no-vig fair odds, closing lines), over Streamable
+      HTTP. This repo holds the public docs.
+    category: sports
