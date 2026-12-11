@@ -124,6 +124,13 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: wenboteng/xrechnung-validator
+    description: >-
+      Validates German XRechnung (UBL and CII) and ZUGFeRD / Factur-X e-invoices
+      with the official KoSIT validator (XRechnung 3.0.2, EN 16931). Returns
+      rule IDs, locations and fix hints, and extracts the embedded XML from
+      ZUGFeRD PDFs. Hosted at checkxrechnung.com or via npx, no account needed.
+    category: finance-and-fintech
   - github_id: ultramcp/ultra-plugins
     description: >-
       Team knowledge base, shared skills and work cards for AI assistants.
@@ -1651,6 +1658,14 @@ projects:
       a storefront and listing audit, and supplement listing copy compliance
       checks work with no key. A brand key adds read-only profit and lift data.
     category: marketing
+  - github_id: ApogeeGIT/apogee-mcp
+    description: >-
+      Official remote MCP server of Apogee to bulk-launch and manage Meta,
+      TikTok and Snapchat ads across many ad accounts, and read Pinterest
+      results. Every launch or change is shown as a recap and runs only after
+      the user's explicit yes; ads are created paused. OAuth or API key; needs a
+      paid Apogee Pro plan.
+    category: marketing
   - github_id: stape-io/google-tag-manager-mcp-server
     description: >-
       This server supports remote MCP connections, includes built-in Google
@@ -1677,6 +1692,12 @@ projects:
     description: >-
       Zabbix integration for hosts, items, triggers, templates, problems, data
       and more.
+    category: monitoring
+  - github_id: initMAX/zabbix-mcp-server
+    description: >-
+      Self-hosted server for the complete Zabbix API (Zabbix 5.0 to 8.0): hosts,
+      triggers, problems, graphs, capacity forecasts and PDF reports, with OAuth
+      2.1 and read-only controls.
     category: monitoring
   - github_id: pydantic/logfire-mcp
     description:
@@ -3567,3 +3588,42 @@ projects:
       and converts camt statements to JSON or CSV. Hosted at checksepa.com or
       via npx, no account needed.
     category: finance-and-fintech
+  - github_id: aidrivelab/ai-news-mcp
+    description: >-
+      Hosted AI news and hot-topics MCP server (Streamable HTTP, zero-auth) with
+      8 tools for latest items, search, hot topic clusters, daily/weekly/monthly
+      reports and picture galleries. Runs at ainews.pcfox.cn.
+    category: search-data-extraction
+  - github_id: hamaguti0000/myjoyu-mcp
+    description: >-
+      Japanese adult video database (18+): performers, works, price history.
+      Remote MCP server, no authentication, free.
+    category: art-and-culture
+  - github_id: ip2location/mcp-ip2location-io
+    description: >-
+      Official IP2Location.io MCP server for IPv4 and IPv6 geolocation (country,
+      region, city, coordinates, postal code, time zone) and network data (ASN,
+      ISP, usage type), with proxy and VPN fields on eligible plans. Runs
+      locally from PyPI or as a hosted endpoint at mcp.ip2location.io, with an
+      IP2Location.io API key.
+    category: location-services
+  - github_id: westvegh/tally-workout-mcp
+    description: >-
+      Hosted remote MCP server for Tally Workout, a strength-training log with
+      an iPhone and Android app. Runs at mcp.tallyworkout.app (Streamable HTTP)
+      with 25 tools to read logged sets and plan workouts onto dates, using
+      OAuth 2.1 or scoped API keys. This repo holds the public docs.
+    category: sports
+  - github_id: intuico/calorie-cub-mcp
+    description:
+      Hosted remote MCP server for Calorie Cub, a calorie and macro food diary
+      with USDA and restaurant menu data, over Streamable HTTP with OAuth. This
+      repo holds the public docs.
+    category: sports
+  - github_id: MRFrazer25/Vulnerability-Exposure-MCP
+    description: >-
+      Checks public IPs, domains, CVEs, software versions, lockfiles and SBOMs
+      for confirmed vulnerabilities and exposure using NVD, CISA KEV, EPSS,
+      OSV.dev, Shodan and more. Runs locally over stdio, and every API key is
+      optional.
+    category: security
