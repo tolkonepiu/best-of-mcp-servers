@@ -3585,3 +3585,11 @@ projects:
       Japanese adult video database (18+): performers, works, price history.
       Remote MCP server, no authentication, free.
     category: art-and-culture
+  - github_id: ip2location/mcp-ip2location-io
+    description: >-
+      Official IP2Location.io MCP server for IPv4 and IPv6 geolocation (country,
+      region, city, coordinates, postal code, time zone) and network data (ASN,
+      ISP, usage type), with proxy and VPN fields on eligible plans. Runs
+      locally from PyPI or as a hosted endpoint at mcp.ip2location.io, with an
+      IP2Location.io API key.
+    category: location-services
