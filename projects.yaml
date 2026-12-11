@@ -3601,5 +3601,8 @@ projects:
       OAuth 2.1 or scoped API keys. This repo holds the public docs.
     category: sports
   - github_id: intuico/calorie-cub-mcp
-    description: Hosted remote MCP server for Calorie Cub, a calorie and macro food diary with USDA and restaurant menu data, over Streamable HTTP with OAuth. This repo holds the public docs.
+    description:
+      Hosted remote MCP server for Calorie Cub, a calorie and macro food diary
+      with USDA and restaurant menu data, over Streamable HTTP with OAuth. This
+      repo holds the public docs.
     category: sports
