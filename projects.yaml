@@ -3606,3 +3606,10 @@ projects:
       with USDA and restaurant menu data, over Streamable HTTP with OAuth. This
       repo holds the public docs.
     category: sports
+  - github_id: MRFrazer25/Vulnerability-Exposure-MCP
+    description: >-
+      Checks public IPs, domains, CVEs, software versions, lockfiles and SBOMs
+      for confirmed vulnerabilities and exposure using NVD, CISA KEV, EPSS,
+      OSV.dev, Shodan and more. Runs locally over stdio, and every API key is
+      optional.
+    category: security
