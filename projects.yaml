@@ -3633,3 +3633,10 @@ projects:
       + WebSocket, 13 sports, no-vig fair odds, closing lines), over Streamable
       HTTP. This repo holds the public docs.
     category: sports
+  - github_id: saahilgoel/rootscan-mcp
+    description: >-
+      Free pentest MCP server: a passive website security scan for Claude Code,
+      Cursor and ChatGPT that returns an A-F grade, prioritized findings and
+      copy-paste fixes. Read-only hosted Streamable HTTP endpoint, no key or
+      account needed. Disclosure: maintained by the Rootscan team.
+    category: security
