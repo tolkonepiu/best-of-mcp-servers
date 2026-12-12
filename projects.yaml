@@ -397,6 +397,13 @@ projects:
       library, smart prompt enhancement, and multi-provider routing (local
       ComfyUI, MeiGen Cloud, OpenAI-compatible APIs).
     category: art-and-culture
+  - github_id: burmanharry/cleaningredients-mcp
+    description: >-
+      Remote MCP server for botanical extract sourcing in dietary supplements.
+      Search 16 China-origin botanical markets, read public supplier research
+      and evidence coverage, calculate landed cost and cost per active gram,
+      and draft RFQ briefs with no API key.
+    category: data-platforms
   - github_id: genomoncology/biomcp
     description: >-
       Biomedical research MCP server providing access to PubMed,
