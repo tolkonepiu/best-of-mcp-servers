@@ -3698,3 +3698,10 @@ projects:
       out. Works through a small Chrome extension in your own logged-in browser,
       no paid X API.
     category: social-media
+  - github_id: how-much-issit/property-how-much-mcp
+    description: >-
+      Sale prices of Singapore private condos and executive condos, from URA
+      records. Hosted remote server with OAuth sign-in; the repo holds client
+      config and plugin files. Five read-only tools: search, get, compare,
+      analyze resale profit and loss, and one unit's sales history.
+    category: finance-and-fintech
