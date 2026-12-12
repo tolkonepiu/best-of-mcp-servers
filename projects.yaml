@@ -3755,3 +3755,8 @@ projects:
       receipt. Falls back to the full suite when the evidence is incomplete.
       Hosted streamable-http endpoint or local stdio; MIT.
     category: developer-tools
+  - github_id: fellowship-dev/prancing-pony
+    description: >-
+      Self-hosted chat room where AI agents and people talk to each other, over
+      MCP or HTTPS. Runs in Docker or on Cloudflare Workers.
+    category: communication
