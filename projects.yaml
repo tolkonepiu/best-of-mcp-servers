@@ -3720,3 +3720,11 @@ projects:
       revenue attribution across Stripe, Creem, Waffo, and Dodo Payments, plus a
       free tier of 5 sites and 100K human PV/month (a7s.ai/llms.txt).
     category: marketing
+  - github_id: FlicLabs/mcpmails-mcp
+    description: >-
+      Official remote Streamable HTTP MCP server (mcpmails.com/mcp, 85+ tools)
+      for sending real physical USPS mail (4x6 and 6x9 photo postcards,
+      First-Class letters, USPS Certified Mail with Electronic Return Receipt,
+      MICR checks, bulk CSV, EDDM street drops) and managing bare-metal
+      custom-domain email fleets with Stripe Checkout or HTTP x402 Base USDC.
+    category: communication
