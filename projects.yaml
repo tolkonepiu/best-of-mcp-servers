@@ -3667,3 +3667,9 @@ projects:
       captioned vertical shorts. The agent reads the word-timed transcript,
       picks and scores the moments, and the clips render on your own computer.
     category: multimedia-process
+  - github_id: CancelYourSaas/slidecut-mcp
+    description: >-
+      Make TikTok and Instagram photo slideshows: the agent writes the slides,
+      finds photos on Unsplash (free API key, optional), and slidecut renders
+      one JPEG per slide (optionally an MP4).
+    category: social-media
