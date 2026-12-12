@@ -3728,3 +3728,11 @@ projects:
       MICR checks, bulk CSV, EDDM street drops) and managing bare-metal
       custom-domain email fleets with Stripe Checkout or HTTP x402 Base USDC.
     category: communication
+  - github_id: TalkPix-AI/talkpix-mcp
+    description: >-
+      Official hosted remote MCP server (talkpix.ai/api/mcp, OAuth 2.1) for
+      TalkPix: turn one photo plus a script or audio into a lip-synced talking
+      video, product video ad, or AI video clip from Claude or ChatGPT. Uses
+      one-time prepaid credit packs from $5 (no subscription) with quote-first
+      cost checks and per-video or daily budget caps.
+    category: multimedia-process
