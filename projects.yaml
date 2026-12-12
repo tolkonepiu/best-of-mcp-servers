@@ -3705,3 +3705,10 @@ projects:
       config and plugin files. Five read-only tools: search, get, compare,
       analyze resale profit and loss, and one unit's sales history.
     category: finance-and-fintech
+  - github_id: arvindrk/us-gov-public-data
+    description: >-
+      Free hosted MCP server for 40+ U.S. government data APIs at
+      mcp.us-public-data.org, with no install or API keys: Treasury, FRED, BLS,
+      BEA, Census, Congress, FEC, SEC, FDA, CDC and more. Also a typed
+      TypeScript SDK and self-hostable.
+    category: data-platforms
