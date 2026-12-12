@@ -3755,3 +3755,10 @@ projects:
       receipt. Falls back to the full suite when the evidence is incomplete.
       Hosted streamable-http endpoint or local stdio; MIT.
     category: developer-tools
+  - github_id: FlicLabs/humanoids-mcp
+    description: >-
+      Zero-auth remote Streamable HTTP MCP server (humanoids.org/api/mcp, 36
+      live tools) for humanoid robotics engineering and market intelligence:
+      1,640 global robotics companies, 66 humanoid dossiers, 1,619 verified
+      hardware SKUs, actuator/battery/bus sizing, BOM auditing, and fleet TCO.
+    category: embedded-system
