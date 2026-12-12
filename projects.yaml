@@ -3773,3 +3773,8 @@ projects:
       profile against visa routes, get visa details, compare options, country
       overviews and programme status. Also hosted at transita.app.
     category: travel-and-transportation
+  - github_id: Kopachelli/socrata-mcp
+    description:
+      "MCP server for discovering public Socrata datasets, inspecting their
+      schemas, and running SoQL queries without an API key."
+    category: data-platforms
