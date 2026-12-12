@@ -3743,3 +3743,8 @@ projects:
       Court Judgments, High Court winding-up petitions, directors and beneficial
       owners via hosted Streamable HTTP or local stdio.
     category: finance-and-fintech
+  - github_id: f-o-x11/deed-page-skill
+    description: >-
+      Hosted MCP server that publishes websites and files from ChatGPT and other
+      agents to a permanent public link, with no account.
+    category: cloud-platforms
