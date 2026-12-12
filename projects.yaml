@@ -3748,3 +3748,10 @@ projects:
       Hosted MCP server that publishes websites and files from ChatGPT and other
       agents to a permanent public link, with no account.
     category: cloud-platforms
+  - github_id: DiffCI/core
+    description: >-
+      Verification for AI coding agents: MCP server and CLI that work out which
+      tests and checks a change affects, run them before push, and leave a
+      receipt. Falls back to the full suite when the evidence is incomplete.
+      Hosted streamable-http endpoint or local stdio; MIT.
+    category: developer-tools
