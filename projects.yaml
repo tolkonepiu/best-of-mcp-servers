@@ -3577,5 +3577,5 @@ projects:
 
 - github_id: jamesdamonstone/dark-money-mcp
   description: >-
-    MCP server for Dark Money, a cashback web app, with tools to list and search cashback programs, get program details, generate cashback links, and track stores.
+    MCP server for Dark Money, a cashback web app, with three tools: list_programs (list cashback programs, optionally by country), get_cashback_link (build a tracked cashback link from a member's public tracking code), and join_dark_money (create a free membership; sends the member's name and email to the Dark Money API).
   category: finance-and-fintech
