@@ -3685,3 +3685,9 @@ projects:
       Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility
       checks for ChatGPT, Claude and Perplexity.
     category: marketing
+  - github_id: CancelYourSaas/ai-detector
+    description: >-
+      Flag AI-sounding copy in drafts, repos and live sites with explainable
+      tell rules plus a local open-weights classifier. Also ships as a CLI and a
+      git-push gate.
+    category: developer-tools
