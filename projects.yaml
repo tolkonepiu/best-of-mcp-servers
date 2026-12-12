@@ -3673,3 +3673,9 @@ projects:
       finds photos on Unsplash (free API key, optional), and slidecut renders
       one JPEG per slide (optionally an MP4).
     category: social-media
+  - github_id: CancelYourSaas/publishr-mcp
+    description: >-
+      Write, score and publish SEO articles: on-page SEO scoring and an AI-copy
+      check, then saves drafts to WordPress, Ghost, Notion, Shopify, HubSpot or
+      a webhook. No LLM API key needed.
+    category: marketing
