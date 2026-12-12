@@ -3712,3 +3712,11 @@ projects:
       BEA, Census, Congress, FEC, SEC, FDA, CDC and more. Also a typed
       TypeScript SDK and self-hostable.
     category: data-platforms
+  - github_id: A7s-AI/a7s
+    description: >-
+      Official hosted remote MCP server (a7s.ai/mcp, OAuth) and agent skills for
+      A7s.ai (A7s Analytics): 41 native MCP tools for cookieless web analytics
+      with a 1.95 KB MIT tracker, 25+ AI crawlers and GEO visibility, net
+      revenue attribution across Stripe, Creem, Waffo, and Dodo Payments, plus a
+      free tier of 5 sites and 100K human PV/month (a7s.ai/llms.txt).
+    category: marketing
