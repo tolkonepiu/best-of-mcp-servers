@@ -3691,3 +3691,10 @@ projects:
       tell rules plus a local open-weights classifier. Also ships as a CLI and a
       git-push gate.
     category: developer-tools
+  - github_id: CancelYourSaas/x-mcp
+    description: >-
+      Run your X (Twitter) account from your agent: find top posts and reply
+      chances, draft, schedule and post, with your approval before anything goes
+      out. Works through a small Chrome extension in your own logged-in browser,
+      no paid X API.
+    category: social-media
