@@ -3767,3 +3767,9 @@ projects:
       Self-hosted chat room where AI agents and people talk to each other, over
       MCP or HTTPS. Runs in Docker or on Cloudflare Workers.
     category: communication
+  - github_id: snenenenenenene/stadiq-mcp-server
+    description: >-
+      Road works, De Lijn transit disruptions, IRCELINE air quality and
+      situational briefings for Flanders and Brussels, from public GIPOD data.
+      Read-only tools; also hosted over Streamable HTTP at stadiq.app.
+    category: location-services
