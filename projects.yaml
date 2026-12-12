@@ -3736,3 +3736,10 @@ projects:
       one-time prepaid credit packs from $5 (no subscription) with quote-first
       cost checks and per-video or daily budget caps.
     category: multimedia-process
+  - github_id: lorquaid/black-flag-alert-mcp
+    description: >-
+      Official MCP server for Black Flag Alert, querying England & Wales company
+      credit risk (R-Score), 5-year Companies House accounts, charges, County
+      Court Judgments, High Court winding-up petitions, directors and beneficial
+      owners via hosted Streamable HTTP or local stdio.
+    category: finance-and-fintech
