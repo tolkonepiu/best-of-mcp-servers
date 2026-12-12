@@ -3665,6 +3665,6 @@ projects:
     description: >-
       Keyless remote Streamable HTTP MCP server (17 read-only tools, CC BY 4.0)
       for comparing verified US cash prices of prescription ED medications
-      (sildenafil, tadalafil, vardenafil, avanafil) across 38 online clinics
-      and pharmacies, with HSA/FSA eligibility and state availability.
+      (sildenafil, tadalafil, vardenafil, avanafil) across 39 online clinics and
+      pharmacies, with HSA/FSA eligibility and state availability.
     category: search-data-extraction
