@@ -124,6 +124,13 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: staccDOTsol/holosol-iaas
+    description: >-
+      Remote Streamable HTTP MCP server at holosol.xyz (12 tools, zero API keys
+      to start) for 14-chain Solana and EVM JSON-RPC, dynamic x402 v2 pricing
+      quotes, zero-SDK session claims, cross-chain bridge quotes, and live fleet
+      telemetry.
+    category: developer-tools
   - github_id: FlicLabs/mylastwill-mcp
     description: >-
       Free 501(c)(3) nonprofit remote MCP server and Agent Skill (15 tools,
