@@ -2257,6 +2257,7 @@ _MCP servers for search and data extraction_
 
 ## Security
 
+- [ClawGuard](https://github.com/ApatheticMioz/clawguard) (zero-dependency security scanner for AI agent infrastructure: configs, MCP servers, skills; 26 rules)
 <a href="#contents"><img align="right" width="15" height="15" src="https://raw.githubusercontent.com/primer/octicons/main/icons/arrow-up-16.svg" alt="Back to top"></a>
 
 _MCP servers for security analysis and vulnerability scanning_
