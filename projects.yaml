@@ -397,6 +397,14 @@ projects:
       library, smart prompt enhancement, and multi-provider routing (local
       ComfyUI, MeiGen Cloud, OpenAI-compatible APIs).
     category: art-and-culture
+  - github_id: founden-bot/us-peptide-prices
+    name: PeptideCompare.co US Peptide & NAD+ Price MCP
+    homepage: https://peptidecompare.co/developers
+    description: >-
+      No-auth remote MCP server (https://peptidecompare.co/mcp) and CC BY 4.0
+      open dataset covering verified cash prices across 455 US prescribing
+      peptide & NAD+ telehealth clinics and FDA 503A compounding status.
+    category: bio
   - github_id: genomoncology/biomcp
     description: >-
       Biomedical research MCP server providing access to PubMed,
