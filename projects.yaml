@@ -124,6 +124,12 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: rudraswami/thewavly-open
+    description: >-
+      Checks an AI agent's purchase against what the user approved (item,
+      amount, seller, payee) before it pays, and answers proceed, ask the user
+      or stop. Runs as a local sandbox with no key via npx.
+    category: finance-and-fintech
   - github_id: wenboteng/xrechnung-validator
     description: >-
       Validates German XRechnung (UBL and CII) and ZUGFeRD / Factur-X e-invoices
