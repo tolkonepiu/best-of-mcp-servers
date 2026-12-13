@@ -3824,3 +3824,8 @@ projects:
       where each call's sensitive arguments came from and allows, confirms or
       blocks it with a readable reason.
     category: security
+  - github_id: WeJob-IT/WeJob-MCP
+    description: >-
+      Public, read-only MCP server to search IT jobs, trainings and companies
+      in Switzerland. No authentication.
+    category: search-data-extraction
