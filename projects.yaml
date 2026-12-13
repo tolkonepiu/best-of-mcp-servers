@@ -3860,3 +3860,6 @@ projects:
       Child custody laws for US states and Canadian provinces with statutes and
       official sources, plus custody schedule math. Free remote server, no key.
     category: search-data-extraction
+  - github_id: m123k-2/marble-supply-mcp
+    description: Compare Portuguese marble and limestone finishes and estimate stone quantities and weight.
+    category: architecture-and-design
