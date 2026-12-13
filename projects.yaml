@@ -124,6 +124,13 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: FlicLabs/mylastwill-mcp
+    description: >-
+      Free 501(c)(3) nonprofit remote MCP server and Agent Skill (15 tools,
+      zero-auth) for U.S. will and codicil drafting, 50-state signing, probate,
+      and intestacy rules, IRS charity EIN lookup, shadow-estate audits, and IRA
+      charitable tax-alpha calculations at mylastwill.org.
+    category: finance-and-fintech
   - github_id: rudraswami/thewavly-open
     description: >-
       Checks an AI agent's purchase against what the user approved (item,
