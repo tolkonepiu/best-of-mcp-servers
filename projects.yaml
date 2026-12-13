@@ -3824,3 +3824,7 @@ projects:
       where each call's sensitive arguments came from and allows, confirms or
       blocks it with a readable reason.
     category: security
+  - name: open-medical-reasoning
+    github_id: neurosymbolic-ai/open-medical-reasoning
+    category: bio
+    description: Open CC-BY-4.0 clinical reasoning & WHO ATC drug-interaction KnowledgeModules (34,658 RDF triples, OTC mg decomposition, PHPT/NHPT rules) with MCP at https://ypipe.com/mcp.
