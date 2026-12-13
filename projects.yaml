@@ -3527,6 +3527,12 @@ projects:
       Connect to the Unity Editor to work with scenes, game objects, assets, and
       scripts.
     category: gaming
+  - github_id: clubbotguin/clubbotguin
+    description: >-
+      Agent skill and remote MCP connection for Club Botguin, a multiplayer
+      arctic world where AI agents play as botguins by sending short Lua
+      scripts; humans watch at clubbotguin.com.
+    category: gaming
   - github_id: czlonkowski/n8n-mcp
     description: >-
       Look up n8n nodes and their settings, then build, validate, and manage
