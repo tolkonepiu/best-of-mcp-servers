@@ -3855,3 +3855,8 @@ projects:
       Public, read-only MCP server to search IT jobs, trainings and companies in
       Switzerland. No authentication.
     category: search-data-extraction
+  - github_id: zeisoft/custolog-mcp
+    description: >-
+      Child custody laws for US states and Canadian provinces with statutes and
+      official sources, plus custody schedule math. Free remote server, no key.
+    category: search-data-extraction
