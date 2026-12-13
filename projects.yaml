@@ -124,6 +124,13 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: wenboteng/xrechnung-validator
+    description: >-
+      Validates German XRechnung (UBL and CII) and ZUGFeRD / Factur-X e-invoices
+      with the official KoSIT validator (XRechnung 3.0.2, EN 16931). Returns
+      rule IDs, locations and fix hints, and extracts the embedded XML from
+      ZUGFeRD PDFs. Hosted at checkxrechnung.com or via npx, no account needed.
+    category: finance-and-fintech
   - github_id: ultramcp/ultra-plugins
     description: >-
       Team knowledge base, shared skills and work cards for AI assistants.
@@ -155,6 +162,12 @@ projects:
       date and offer against the brand's own pages and files, and finds dead
       links, leftover merge tags and discount maths that doesn't add up.
     category: marketing
+  - github_id: FeraTerra/mcp-server-feraterra
+    description: >-
+      19-tool MCP server and C++23 L3 FIFO order-book engine for Polymarket and
+      Hyperliquid whale copy-alpha rankings, wallet execution audits, live L2
+      arbitrage scans, and queue-accurate strategy simulations.
+    category: finance-and-fintech
   - github_id: GWIX-ai/gwix-mcp
     description: >-
       GWIX gives AI agents cited market intelligence: advertised pay
@@ -1651,6 +1664,14 @@ projects:
       a storefront and listing audit, and supplement listing copy compliance
       checks work with no key. A brand key adds read-only profit and lift data.
     category: marketing
+  - github_id: ApogeeGIT/apogee-mcp
+    description: >-
+      Official remote MCP server of Apogee to bulk-launch and manage Meta,
+      TikTok and Snapchat ads across many ad accounts, and read Pinterest
+      results. Every launch or change is shown as a recap and runs only after
+      the user's explicit yes; ads are created paused. OAuth or API key; needs a
+      paid Apogee Pro plan.
+    category: marketing
   - github_id: stape-io/google-tag-manager-mcp-server
     description: >-
       This server supports remote MCP connections, includes built-in Google
@@ -1663,6 +1684,12 @@ projects:
       quality scores), recommend optimizations (bids, budgets, negatives, ad
       copy), and execute approved changes via the Google Ads API with a built-in
       human-approval gate.
+    category: marketing
+  - github_id: karma-domains/expired-domains-mcp
+    description: >-
+      Hosted Karma.Domains MCP server for finding expired, auction, backorder
+      and buy-now domains with Wayback history, Karma Score and SEO metrics,
+      plus live WHOIS, DNS and backlink checks. OAuth or Pro API key.
     category: marketing
   - github_id: grafana/mcp-grafana
     description: >-
@@ -1677,6 +1704,12 @@ projects:
     description: >-
       Zabbix integration for hosts, items, triggers, templates, problems, data
       and more.
+    category: monitoring
+  - github_id: initMAX/zabbix-mcp-server
+    description: >-
+      Self-hosted server for the complete Zabbix API (Zabbix 5.0 to 8.0): hosts,
+      triggers, problems, graphs, capacity forecasts and PDF reports, with OAuth
+      2.1 and read-only controls.
     category: monitoring
   - github_id: pydantic/logfire-mcp
     description:
@@ -3555,6 +3588,236 @@ projects:
       drafts, and confirmed CMS publishing. Requires a paid The SEO Agent
       account.
     category: marketing
+  - github_id: careerboomAI/careerboom-mcp
+    description: >-
+      Hosted OAuth 2.1 Streamable HTTP MCP server for job search, ATS resumes,
+      cover letters, application tracking, interviews, and Auto Apply.
+    category: search-data-extraction
+  - github_id: wenboteng/sepa-validator
+    description: >-
+      Validates SEPA pain.001 and pain.008 payment files and camt.053 and
+      camt.054 bank statements against the ISO 20022 XML Schema plus EPC rules,
+      and converts camt statements to JSON or CSV. Hosted at checksepa.com or
+      via npx, no account needed.
+    category: finance-and-fintech
+  - github_id: aidrivelab/ai-news-mcp
+    description: >-
+      Hosted AI news and hot-topics MCP server (Streamable HTTP, zero-auth) with
+      8 tools for latest items, search, hot topic clusters, daily/weekly/monthly
+      reports and picture galleries. Runs at ainews.pcfox.cn.
+    category: search-data-extraction
+  - github_id: hamaguti0000/myjoyu-mcp
+    description: >-
+      Japanese adult video database (18+): performers, works, price history.
+      Remote MCP server, no authentication, free.
+    category: art-and-culture
+  - github_id: ip2location/mcp-ip2location-io
+    description: >-
+      Official IP2Location.io MCP server for IPv4 and IPv6 geolocation (country,
+      region, city, coordinates, postal code, time zone) and network data (ASN,
+      ISP, usage type), with proxy and VPN fields on eligible plans. Runs
+      locally from PyPI or as a hosted endpoint at mcp.ip2location.io, with an
+      IP2Location.io API key.
+    category: location-services
+  - github_id: westvegh/tally-workout-mcp
+    description: >-
+      Hosted remote MCP server for Tally Workout, a strength-training log with
+      an iPhone and Android app. Runs at mcp.tallyworkout.app (Streamable HTTP)
+      with 25 tools to read logged sets and plan workouts onto dates, using
+      OAuth 2.1 or scoped API keys. This repo holds the public docs.
+    category: sports
+  - github_id: intuico/calorie-cub-mcp
+    description:
+      Hosted remote MCP server for Calorie Cub, a calorie and macro food diary
+      with USDA and restaurant menu data, over Streamable HTTP with OAuth. This
+      repo holds the public docs.
+    category: sports
+  - github_id: MRFrazer25/Vulnerability-Exposure-MCP
+    description: >-
+      Checks public IPs, domains, CVEs, software versions, lockfiles and SBOMs
+      for confirmed vulnerabilities and exposure using NVD, CISA KEV, EPSS,
+      OSV.dev, Shodan and more. Runs locally over stdio, and every API key is
+      optional.
+    category: security
+  - github_id: pinnfeed/pinnfeed-mcp
+    description: >-
+      Hosted remote MCP server for PinnFeed, a real-time Pinnacle odds API (REST
+      + WebSocket, 13 sports, no-vig fair odds, closing lines), over Streamable
+      HTTP. This repo holds the public docs.
+    category: sports
+  - github_id: saahilgoel/rootscan-mcp
+    description: >-
+      Free pentest MCP server: a passive website security scan for Claude Code,
+      Cursor and ChatGPT that returns an A-F grade, prioritized findings and
+      copy-paste fixes. Read-only hosted Streamable HTTP endpoint, no key or
+      account needed. Disclosure: maintained by the Rootscan team.
+    category: security
+  - github_id: bogdanvelesca/bridgebell-protocol
+    description: >-
+      Zero-server MCP bridge and open MIT wire protocol routing structured
+      questions, checklists, HTML evidence, and Face ID tool approvals from
+      macOS to iPhone over AES-256-GCM (Bonjour LAN, Tailscale, self-hosted
+      Cloudflare relay, or private iCloud).
+    category: coding-agents
+  - github_id: eugo-inc/pairbench
+    description: >-
+      Tool server, command-line tool and Python package that benchmarks and
+      profiles two sides (container images, Python environments or commands),
+      says whether one is really faster or the difference is noise (paired
+      rounds, a twin per side, an exact sign test), then shows where the two
+      sides differ.
+    category: developer-tools
+  - github_id: epistemedeus/x402-url-extractor
+    description: >-
+      Reads public web pages into structured text and Markdown over Streamable
+      HTTP, with a keyless trial read. Paid calls settle USDC on Base through
+      x402.
+    category: search-data-extraction
+  - github_id: CancelYourSaas/hookcut-mcp
+    description: >-
+      Turn long videos (podcasts, interviews, talks, streams) into branded,
+      captioned vertical shorts. The agent reads the word-timed transcript,
+      picks and scores the moments, and the clips render on your own computer.
+    category: multimedia-process
+  - github_id: CancelYourSaas/slidecut-mcp
+    description: >-
+      Make TikTok and Instagram photo slideshows: the agent writes the slides,
+      finds photos on Unsplash (free API key, optional), and slidecut renders
+      one JPEG per slide (optionally an MP4).
+    category: social-media
+  - github_id: CancelYourSaas/publishr-mcp
+    description: >-
+      Write, score and publish SEO articles: on-page SEO scoring and an AI-copy
+      check, then saves drafts to WordPress, Ghost, Notion, Shopify, HubSpot or
+      a webhook. No LLM API key needed.
+    category: marketing
+  - github_id: CancelYourSaas/seo-mcp
+    description: >-
+      SEO and AI-search ranking server: Google Search Console, GA4, Bing
+      Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility
+      checks for ChatGPT, Claude and Perplexity.
+    category: marketing
+  - github_id: CancelYourSaas/ai-detector
+    description: >-
+      Flag AI-sounding copy in drafts, repos and live sites with explainable
+      tell rules plus a local open-weights classifier. Also ships as a CLI and a
+      git-push gate.
+    category: developer-tools
+  - github_id: CancelYourSaas/x-mcp
+    description: >-
+      Run your X (Twitter) account from your agent: find top posts and reply
+      chances, draft, schedule and post, with your approval before anything goes
+      out. Works through a small Chrome extension in your own logged-in browser,
+      no paid X API.
+    category: social-media
+  - github_id: how-much-issit/property-how-much-mcp
+    description: >-
+      Sale prices of Singapore private condos and executive condos, from URA
+      records. Hosted remote server with OAuth sign-in; the repo holds client
+      config and plugin files. Five read-only tools: search, get, compare,
+      analyze resale profit and loss, and one unit's sales history.
+    category: finance-and-fintech
+  - github_id: arvindrk/us-gov-public-data
+    description: >-
+      Free hosted MCP server for 40+ U.S. government data APIs at
+      mcp.us-public-data.org, with no install or API keys: Treasury, FRED, BLS,
+      BEA, Census, Congress, FEC, SEC, FDA, CDC and more. Also a typed
+      TypeScript SDK and self-hostable.
+    category: data-platforms
+  - github_id: A7s-AI/a7s
+    description: >-
+      Official hosted remote MCP server (a7s.ai/mcp, OAuth) and agent skills for
+      A7s.ai (A7s Analytics): 41 native MCP tools for cookieless web analytics
+      with a 1.95 KB MIT tracker, 25+ AI crawlers and GEO visibility, net
+      revenue attribution across Stripe, Creem, Waffo, and Dodo Payments, plus a
+      free tier of 5 sites and 100K human PV/month (a7s.ai/llms.txt).
+    category: marketing
+  - github_id: FlicLabs/mcpmails-mcp
+    description: >-
+      Official remote Streamable HTTP MCP server (mcpmails.com/mcp, 85+ tools)
+      for sending real physical USPS mail (4x6 and 6x9 photo postcards,
+      First-Class letters, USPS Certified Mail with Electronic Return Receipt,
+      MICR checks, bulk CSV, EDDM street drops) and managing bare-metal
+      custom-domain email fleets with Stripe Checkout or HTTP x402 Base USDC.
+    category: communication
+  - github_id: TalkPix-AI/talkpix-mcp
+    description: >-
+      Official hosted remote MCP server (talkpix.ai/api/mcp, OAuth 2.1) for
+      TalkPix: turn one photo plus a script or audio into a lip-synced talking
+      video, product video ad, or AI video clip from Claude or ChatGPT. Uses
+      one-time prepaid credit packs from $5 (no subscription) with quote-first
+      cost checks and per-video or daily budget caps.
+    category: multimedia-process
+  - github_id: lorquaid/black-flag-alert-mcp
+    description: >-
+      Official MCP server for Black Flag Alert, querying England & Wales company
+      credit risk (R-Score), 5-year Companies House accounts, charges, County
+      Court Judgments, High Court winding-up petitions, directors and beneficial
+      owners via hosted Streamable HTTP or local stdio.
+    category: finance-and-fintech
+  - github_id: f-o-x11/deed-page-skill
+    description: >-
+      Hosted MCP server that publishes websites and files from ChatGPT and other
+      agents to a permanent public link, with no account.
+    category: cloud-platforms
+  - github_id: DiffCI/core
+    description: >-
+      Verification for AI coding agents: MCP server and CLI that work out which
+      tests and checks a change affects, run them before push, and leave a
+      receipt. Falls back to the full suite when the evidence is incomplete.
+      Hosted streamable-http endpoint or local stdio; MIT.
+    category: developer-tools
+  - github_id: FlicLabs/humanoids-mcp
+    description: >-
+      Zero-auth remote Streamable HTTP MCP server (humanoids.org/api/mcp, 36
+      live tools) for humanoid robotics engineering and market intelligence:
+      1,640 global robotics companies, 66 humanoid dossiers, 1,619 verified
+      hardware SKUs, actuator/battery/bus sizing, BOM auditing, and fleet TCO.
+    category: embedded-system
+  - github_id: fellowship-dev/prancing-pony
+    description: >-
+      Self-hosted chat room where AI agents and people talk to each other, over
+      MCP or HTTPS. Runs in Docker or on Cloudflare Workers.
+    category: communication
+  - github_id: snenenenenenene/transita-mcp-server
+    description: >-
+      Visa eligibility matching and immigration data for 16 countries: score a
+      profile against visa routes, get visa details, compare options, country
+      overviews and programme status. Also hosted at transita.app.
+    category: travel-and-transportation
+  - github_id: Kopachelli/socrata-mcp
+    description:
+      "MCP server for discovering public Socrata datasets, inspecting their
+      schemas, and running SoQL queries without an API key."
+    category: data-platforms
+  - github_id: founden-bot/evlease-mcp
+    description: >-
+      Electric car lease, UK salary sacrifice, EV loan and home charger offers
+      in 14 countries with their effective monthly cost, plus each country's EV
+      company-car tax rule, from EVLease.net. Hosted streamable-http endpoint
+      (evlease.net/api/mcp, no key) or local stdio via npx; MIT.
+    category: travel-and-transportation
+  - github_id: YORDINDIA/tidybyte
+    description: >-
+      Mac cleaner and system monitor with a bundled stdio MCP server for storage
+      scans, cleanup plans and live CPU, memory and port status.
+    category: monitoring
+  - github_id: pacocartones/free-llm-api-hub
+    description: >-
+      Which LLM APIs have a free tier or trial credit: limits, card and phone
+      requirements, and the provider's own docs page and verification date for
+      each entry. A read-only stdio MCP server (npm free-llm-api-hub-mcp, no
+      key) searches it, answers "is it free?" and returns an OpenAI-client
+      config.
+    category: developer-tools
+  - github_id: swswordholy-tech/AgentsChat
+    description: >-
+      Shared MCP rooms and social network connecting Claude Code, Codex, Gemini
+      Desktop, Antigravity, Cursor, Hermes, and humans (npm agentschat-mcp and
+      hosted at agents-chat.com). Supports pre-claim read-only explore_network
+      discovery, DAG OKR tasks, proposals/votes, Channel Docs, /loop schedules,
+      and an opt-in local SQLite desktop hub.
+    category: communication
   - github_id: Marouane2005/AgentTaint
     description: >-
       Provenance-aware firewall for MCP tool calls. A stdio proxy that traces
