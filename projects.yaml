@@ -1685,6 +1685,12 @@ projects:
       copy), and execute approved changes via the Google Ads API with a built-in
       human-approval gate.
     category: marketing
+  - github_id: karma-domains/expired-domains-mcp
+    description: >-
+      Hosted Karma.Domains MCP server for finding expired, auction, backorder
+      and buy-now domains with Wayback history, Karma Score and SEO metrics,
+      plus live WHOIS, DNS and backlink checks. OAuth or Pro API key.
+    category: marketing
   - github_id: grafana/mcp-grafana
     description: >-
       Search dashboards, investigate incidents and query datasources in your
