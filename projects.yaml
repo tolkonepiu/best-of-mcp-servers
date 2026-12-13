@@ -3861,5 +3861,5 @@ projects:
       official sources, plus custody schedule math. Free remote server, no key.
     category: search-data-extraction
   - github_id: m123k-2/marble-supply-mcp
-    description: Compare Portuguese marble and limestone finishes and estimate stone quantities and weight.
+    description: Compare Portuguese marble and estimate stone quantities.
     category: architecture-and-design
