@@ -1,0 +1,41 @@
+name: Close stale issues and pull requests
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *"
+
+permissions: {}
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - name: create-app-token
+        id: app
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.APP_CLIENT_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+          permission-actions: write
+          permission-issues: write
+          permission-pull-requests: write
+      - uses: actions/stale@4391f3da665fdf50b6810c1a66712fb9ba21aa93 # v11.0.0
+        with:
+          repo-token: ${{ steps.app.outputs.token }}
+          operations-per-run: 50
+          days-before-stale: 3
+          days-before-pr-stale: 2
+          days-before-close: 1
+          stale-issue-label: stale
+          stale-pr-label: stale
+          stale-pr-message: |-
+            This pull request has been inactive for 2 days and will be closed
+            after 1 more day without activity.
+
+            To keep this PR open:
+
+            1. Review [CONTRIBUTING.md](https://github.com/tolkonepiu/best-of-mcp-servers/blob/main/CONTRIBUTING.md) and make sure your PR follows the guidelines.
+            2. Merge the latest changes from this repository's `main` branch into your PR branch.
+            3. Resolve any merge conflicts and push the updated branch.
+            4. Make sure all CI checks pass.

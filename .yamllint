@@ -1,6 +1,7 @@
 extends: default
-
 rules:
+  empty-lines:
+    max: 0
   line-length:
     max: 80
   document-start: disable
