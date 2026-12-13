@@ -162,6 +162,12 @@ projects:
       date and offer against the brand's own pages and files, and finds dead
       links, leftover merge tags and discount maths that doesn't add up.
     category: marketing
+  - github_id: FeraTerra/mcp-server-feraterra
+    description: >-
+      19-tool MCP server and C++23 L3 FIFO order-book engine for Polymarket and
+      Hyperliquid whale copy-alpha rankings, wallet execution audits, live L2
+      arbitrage scans, and queue-accurate strategy simulations.
+    category: finance-and-fintech
   - github_id: GWIX-ai/gwix-mcp
     description: >-
       GWIX gives AI agents cited market intelligence: advertised pay
