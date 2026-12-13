@@ -3785,3 +3785,8 @@ projects:
       company-car tax rule, from EVLease.net. Hosted streamable-http endpoint
       (evlease.net/api/mcp, no key) or local stdio via npx; MIT.
     category: travel-and-transportation
+  - github_id: YORDINDIA/tidybyte
+    description: >-
+      Mac cleaner and system monitor with a bundled stdio MCP server for storage
+      scans, cleanup plans and live CPU, memory and port status.
+    category: monitoring
