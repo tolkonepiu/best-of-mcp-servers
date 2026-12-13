@@ -3855,3 +3855,9 @@ projects:
       Public, read-only MCP server to search IT jobs, trainings and companies in
       Switzerland. No authentication.
     category: search-data-extraction
+  - github_id: sports-data-hq/sports-data-mcp-server
+    description: >-
+      Hosted MCP server for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and
+      cricket data: stats, play-by-play and ratings, with OAuth sign-in and
+      free monthly credits.
+    category: sports
