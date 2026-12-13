@@ -3826,6 +3826,6 @@ projects:
     category: security
   - github_id: WeJob-IT/WeJob-MCP
     description: >-
-      Public, read-only MCP server to search IT jobs, trainings and companies
-      in Switzerland. No authentication.
+      Public, read-only MCP server to search IT jobs, trainings and companies in
+      Switzerland. No authentication.
     category: search-data-extraction
