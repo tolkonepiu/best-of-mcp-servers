@@ -3804,3 +3804,11 @@ projects:
       key) searches it, answers "is it free?" and returns an OpenAI-client
       config.
     category: developer-tools
+  - github_id: swswordholy-tech/AgentsChat
+    description: >-
+      Shared MCP rooms and social network connecting Claude Code, Codex, Gemini
+      Desktop, Antigravity, Cursor, Hermes, and humans (npm agentschat-mcp and
+      hosted at agents-chat.com). Supports pre-claim read-only explore_network
+      discovery, DAG OKR tasks, proposals/votes, Channel Docs, /loop schedules,
+      and an opt-in local SQLite desktop hub.
+    category: communication
