@@ -3855,3 +3855,10 @@ projects:
       Public, read-only MCP server to search IT jobs, trainings and companies in
       Switzerland. No authentication.
     category: search-data-extraction
+  - github_id: zeisoft/colorid-mcp
+    description: >-
+      Hosted paint color MCP server at colorid.org (Streamable HTTP, no API key)
+      with a small stdio bridge for local-only clients. Find a paint by name or
+      code, or match a HEX color to the closest paint in 39 brands and RAL
+      Classic, ranked by CIEDE2000.
+    category: architecture-and-design
