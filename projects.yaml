@@ -124,6 +124,14 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: FlicLabs/songgpt-mcp
+    description: >-
+      Remote Streamable HTTP MCP server (be.songgpt.com/mcp, 12 tools) for
+      SongGPT AI music: audio forensics on any track (LUFS and true peak, BPM
+      and key, high-frequency sizzle, muddiness, abrupt cutoffs), late-section
+      repair, provenance archives, and song generation. Analysis tools work
+      without auth; generation and library tools need a SongGPT API key.
+    category: multimedia-process
   - github_id: staccDOTsol/holosol-iaas
     description: >-
       Remote Streamable HTTP MCP server at holosol.xyz (12 tools, zero API keys
