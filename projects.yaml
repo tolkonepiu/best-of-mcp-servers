@@ -3921,3 +3921,10 @@ projects:
       a PQBlocks post-quantum cryptography package for a task and returns its
       install line and quickstart.
     category: security
+  - github_id: healthvietnam/healthvietnam.com
+    description: >-
+      Zero-auth remote Streamable HTTP MCP server (5 read-only tools, 37
+      stateless clinical calculators) with 5 installable clinical/nutrition
+      SKILL.md skills, WHO Asia-Pacific thresholds, SI lab conversions, and
+      15-language evidence-based health reference guides.
+    category: bio
