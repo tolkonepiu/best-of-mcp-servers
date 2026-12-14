@@ -124,6 +124,13 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: FlicLabs/domainsense-mcp
+    description: >-
+      Zero-auth remote Streamable HTTP MCP server (domainsense.org/mcp, 8 tools)
+      for domain intelligence: live IANA RDAP and DNS-over-HTTPS lookups, domain
+      comparison, a 1,435+ delegated TLD atlas, and Verisign DNIB domain market
+      statistics.
+    category: search-data-extraction
   - github_id: FlicLabs/songgpt-mcp
     description: >-
       Remote Streamable HTTP MCP server (be.songgpt.com/mcp, 12 tools) for
