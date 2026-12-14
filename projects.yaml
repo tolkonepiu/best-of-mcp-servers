@@ -3891,5 +3891,7 @@ projects:
       U.S. Congress trades, and SPX options stress indicators at unhidea.com.
     category: finance-and-fintech
   - github_id: srpadmanabhuni/agentest
-    description: MCP server that lets a coding agent check recorded AI agent traces offline with deterministic rules, with no LLM judge.
+    description: >-
+      MCP server that lets a coding agent check recorded AI agent traces offline
+      with deterministic rules, with no LLM judge.
     category: developer-tools
