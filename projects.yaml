@@ -3945,3 +3945,9 @@ projects:
       IMAP accounts: full-text search, triage, follow-ups and drafts, with
       sending off by default and gated by a confirmation code.
     category: communication
+  - github_id: AndrewAvery7/promptspend
+    description: >-
+      Look up LLM API prices, estimate a workload's monthly bill and find cheaper
+      models. Every price carries its vendor page and the date it was last
+      confirmed. Free, no API key. MIT.
+    category: developer-tools
