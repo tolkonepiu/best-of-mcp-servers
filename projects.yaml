@@ -3890,3 +3890,10 @@ projects:
       research commentary, multi-bank briefings, live market flash/calendars,
       U.S. Congress trades, and SPX options stress indicators at unhidea.com.
     category: finance-and-fintech
+  - github_id: abrahimceylan/kreatix-mcp
+    description: >-
+      Remote MCP server for Kreatix, a social media scheduler for people who run
+      many accounts. Schedule, move and cancel posts on Instagram, TikTok,
+      YouTube, Facebook, X, LinkedIn and Pinterest and read stats. The hosted
+      endpoint uses OAuth; a demo endpoint works with no key.
+    category: social-media
