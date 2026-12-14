@@ -3929,5 +3929,8 @@ projects:
       15-language evidence-based health reference guides.
     category: bio
   - github_id: 5himq/base-mcp-jp
-    description: Japanese MCP server for BASE shops: items, stock, orders, sales summaries and reports. All 37 official BASE API endpoints, 138 tools, read-only by default with personal data masked.
+    description: >-
+      Japanese MCP server for BASE shops: items, stock, orders, sales summaries
+      and reports. All 37 official BASE API endpoints, 138 tools, read-only by
+      default with personal data masked.
     category: other-tools-and-integrations
