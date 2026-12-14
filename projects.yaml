@@ -3945,3 +3945,10 @@ projects:
       IMAP accounts: full-text search, triage, follow-ups and drafts, with
       sending off by default and gated by a confirmation code.
     category: communication
+  - github_id: openclips/skills
+    description: >-
+      Official MCP server and Agent Skills for OpenClips, an AI video, image and
+      ad studio. Generate product ads, UGC clips, cinematic spots, Reels, product
+      images and static ads from an AI assistant, with the exact credit cost
+      shown before each render.
+    category: multimedia-process
