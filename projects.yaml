@@ -124,6 +124,13 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: ij8055563-wq/Autocat-mec
+    description: >-
+      Read-only Solana token risk MCP server for Claude Desktop, Cursor and
+      Windsurf: price, market cap, liquidity, mint and freeze authority and the
+      RugCheck score read from chain, with no API key, signup or wallet
+      connection.
+    category: finance-and-fintech
   - github_id: FlicLabs/domainsense-mcp
     description: >-
       Zero-auth remote Streamable HTTP MCP server (domainsense.org/mcp, 8 tools)
