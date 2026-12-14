@@ -124,6 +124,9 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: awehq/awe-mcp
+    description: Personal assistant MCP for memory, calendar, mail, files, and browser errands via hosted Streamable HTTP.
+    category: knowledge-and-memory
   - github_id: FlicLabs/domainsense-mcp
     description: >-
       Zero-auth remote Streamable HTTP MCP server (domainsense.org/mcp, 8 tools)
