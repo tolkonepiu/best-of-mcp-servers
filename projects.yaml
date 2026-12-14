@@ -3896,12 +3896,6 @@ projects:
       with the people in it painted from your photos, and ordering it as a
       printed hardcover.
     category: art-and-culture
-  - github_id: lijiumixin/unhidea-research-mcp
-    description: >-
-      Strictly read-only remote Streamable HTTP MCP server for institutional
-      research commentary, multi-bank briefings, live market flash/calendars,
-      U.S. Congress trades, and SPX options stress indicators at unhidea.com.
-    category: finance-and-fintech
   - github_id: ghostreports/ghost-reports
     description: >-
       Fact-Check API for AI Agents by Ghost Reports: remote Streamable HTTP MCP
@@ -3910,6 +3904,12 @@ projects:
       federal law citations, companies and OFAC-listed crypto addresses, with a
       receipt of source URLs, timestamps and SHA-256 hashes for every answer.
     category: security
+  - github_id: lijiumixin/unhidea-research-mcp
+    description: >-
+      Strictly read-only remote Streamable HTTP MCP server for institutional
+      research commentary, multi-bank briefings, live market flash/calendars,
+      U.S. Congress trades, and SPX options stress indicators at unhidea.com.
+    category: finance-and-fintech
   - github_id: srpadmanabhuni/agentest
     description: >-
       MCP server that lets a coding agent check recorded AI agent traces offline
