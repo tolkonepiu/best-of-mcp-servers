@@ -3878,3 +3878,9 @@ projects:
   - github_id: m123k-2/marble-supply-mcp
     description: Compare Portuguese marble and estimate stone quantities.
     category: architecture-and-design
+  - github_id: ocluf/papergarden-mcp
+    description: >-
+      Hosted MCP server for making a personalized illustrated book in a chat,
+      with the people in it painted from your photos, and ordering it as a
+      printed hardcover.
+    category: art-and-culture
