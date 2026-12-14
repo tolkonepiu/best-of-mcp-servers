@@ -989,6 +989,7 @@ _MCP servers for data platforms_
 - <b><a href="https://github.com/wilsonbright/clema-mcp">wilsonbright/clema-mcp</a></b> (🥉2 · 🐣) - Official hosted MCP server from Clema for higher-ed institutional research teams: work the IR data request queue.. <code><a href="https://github.com/wilsonbright/clema-mcp/blob/main/LICENSE">MIT</a></code>
 </details>
 <br>
+- [Bond Clean Brisbane](https://bondcleanbrisbane.com/api/v1/mcp) - Public zero-auth remote MCP server exposing 2026 Brisbane bond cleaning AUD pricing bands, QLD RTA Form 14a exit checklist items, and empirical Queensland tenancy datasets.
 
 ## Data Science Tools
 
