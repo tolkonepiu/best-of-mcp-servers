@@ -3884,3 +3884,9 @@ projects:
       with the people in it painted from your photos, and ordering it as a
       printed hardcover.
     category: art-and-culture
+  - github_id: lijiumixin/unhidea-research-mcp
+    description: >-
+      Strictly read-only remote Streamable HTTP MCP server for institutional
+      research commentary, multi-bank briefings, live market flash/calendars,
+      U.S. Congress trades, and SPX options stress indicators at unhidea.com.
+    category: finance-and-fintech
