@@ -1700,6 +1700,11 @@ projects:
       analyze performance, test creatives, optimize spend, and scale results —
       simply and reliably.
     category: marketing
+  - github_id: Synter-Media-AI/mcp-server
+    description: >-
+      Open-source MCP for 43+ ad platforms. Run campaigns from Claude, ChatGPT,
+      Cursor or Codex. Free, MIT
+    category: marketing
   - github_id: burmanharry/spillmark-mcp
     description: >-
       Remote MCP server for Amazon brands. Free Amazon and Meta ads calculators,
