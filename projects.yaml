@@ -3908,3 +3908,10 @@ projects:
       across Claude Code, Codex and OpenCode, verifies the artifacts each line
       declares, resumes only unfinished lines and merges one report.
     category: coding-agents
+  - github_id: founden-bot/edmedprices-mcp
+    description: >-
+      Keyless remote Streamable HTTP MCP server (17 read-only tools, CC BY 4.0)
+      for comparing verified US cash prices of prescription ED medications
+      (sildenafil, tadalafil, vardenafil, avanafil) across 46 online clinics and
+      cash pharmacies, with HSA/FSA eligibility and state availability.
+    category: search-data-extraction
