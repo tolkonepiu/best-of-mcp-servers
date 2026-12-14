@@ -3890,3 +3890,8 @@ projects:
       research commentary, multi-bank briefings, live market flash/calendars,
       U.S. Congress trades, and SPX options stress indicators at unhidea.com.
     category: finance-and-fintech
+  - github_id: awehq/awe-mcp
+    description: >-
+      Personal assistant MCP with memory, calendar, mail, files, reminders, and
+      browser errands on your computer. Remote Streamable HTTP with OAuth.
+    category: workplace-and-productivity
