@@ -124,6 +124,13 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: ij8055563-wq/Autocat-mec
+    description: >-
+      Read-only Solana token risk MCP server for Claude Desktop, Cursor and
+      Windsurf: price, market cap, liquidity, mint and freeze authority and the
+      RugCheck score read from chain, with no API key, signup or wallet
+      connection.
+    category: finance-and-fintech
   - github_id: FlicLabs/domainsense-mcp
     description: >-
       Zero-auth remote Streamable HTTP MCP server (domainsense.org/mcp, 8 tools)
@@ -1692,6 +1699,11 @@ projects:
       Meta Ads automation that just works. Trusted by 10,000+ businesses to
       analyze performance, test creatives, optimize spend, and scale results —
       simply and reliably.
+    category: marketing
+  - github_id: Synter-Media-AI/mcp-server
+    description: >-
+      Open-source MCP for 43+ ad platforms. Run campaigns from Claude, ChatGPT,
+      Cursor or Codex. Free, MIT
     category: marketing
   - github_id: burmanharry/spillmark-mcp
     description: >-
@@ -3890,6 +3902,49 @@ projects:
       research commentary, multi-bank briefings, live market flash/calendars,
       U.S. Congress trades, and SPX options stress indicators at unhidea.com.
     category: finance-and-fintech
+  - github_id: srpadmanabhuni/agentest
+    description: >-
+      MCP server that lets a coding agent check recorded AI agent traces offline
+      with deterministic rules, with no LLM judge.
+    category: developer-tools
+  - github_id: LittleChenLiya/teamlead
+    description: >-
+      MCP server that turns one goal into dependency-aware parallel task lines
+      across Claude Code, Codex and OpenCode, verifies the artifacts each line
+      declares, resumes only unfinished lines and merges one report.
+    category: coding-agents
+  - github_id: founden-bot/edmedprices-mcp
+    description: >-
+      Keyless remote Streamable HTTP MCP server (17 read-only tools, CC BY 4.0)
+      for comparing verified US cash prices of prescription ED medications
+      (sildenafil, tadalafil, vardenafil, avanafil) across 46 online clinics and
+      cash pharmacies, with HSA/FSA eligibility and state availability.
+    category: search-data-extraction
+  - github_id: PQBlocks/pqblocks-mcp
+    description: >-
+      Read-only MCP server (stdio, no API key, no network calls) that recommends
+      a PQBlocks post-quantum cryptography package for a task and returns its
+      install line and quickstart.
+    category: security
+  - github_id: healthvietnam/healthvietnam.com
+    description: >-
+      Zero-auth remote Streamable HTTP MCP server (5 read-only tools, 37
+      stateless clinical calculators) with 5 installable clinical/nutrition
+      SKILL.md skills, WHO Asia-Pacific thresholds, SI lab conversions, and
+      15-language evidence-based health reference guides.
+    category: bio
+  - github_id: 5himq/base-mcp-jp
+    description: >-
+      Japanese MCP server for BASE shops: items, stock, orders, sales summaries
+      and reports. All 37 official BASE API endpoints, 138 tools, read-only by
+      default with personal data masked.
+    category: other-tools-and-integrations
+  - github_id: GeneralTradingSarl/OmniMail-mcp
+    description: >-
+      Local MCP server that gives AI agents one encrypted inbox across Gmail and
+      IMAP accounts: full-text search, triage, follow-ups and drafts, with
+      sending off by default and gated by a confirmation code.
+    category: communication
   - github_id: ghostreports/drug-patent-cliffs
     description: >-
       Drug Patent Expiration Tracker by Ghost Reports: remote Streamable HTTP
