@@ -3892,7 +3892,7 @@ projects:
     category: finance-and-fintech
   - github_id: ghostreports/ghost-reports
     description: >-
-      Remote Streamable HTTP MCP server and API that verifies facts for AI agents, checking
+      Fact-Check API for AI Agents by Ghost Reports: remote Streamable HTTP MCP server and API that verifies facts for AI agents, checking
       npm and PyPI packages, known vulnerabilities, research papers and DOIs, US case and
       federal law citations, companies and OFAC-listed crypto addresses, with a receipt of
       source URLs, timestamps and SHA-256 hashes for every answer.
