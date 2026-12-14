@@ -3902,7 +3902,6 @@ projects:
       MCP server that lets a coding agent check recorded AI agent traces offline
       with deterministic rules, with no LLM judge.
     category: developer-tools
-
   - github_id: LittleChenLiya/teamlead
     description: >-
       MCP server that turns one goal into dependency-aware parallel task lines
