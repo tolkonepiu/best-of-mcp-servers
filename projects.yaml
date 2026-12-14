@@ -3915,3 +3915,9 @@ projects:
       (sildenafil, tadalafil, vardenafil, avanafil) across 46 online clinics and
       cash pharmacies, with HSA/FSA eligibility and state availability.
     category: search-data-extraction
+  - github_id: PQBlocks/pqblocks-mcp
+    description: >-
+      Read-only MCP server (stdio, no API key, no network calls) that recommends
+      a PQBlocks post-quantum cryptography package for a task and returns its
+      install line and quickstart.
+    category: security
