@@ -3902,6 +3902,14 @@ projects:
       research commentary, multi-bank briefings, live market flash/calendars,
       U.S. Congress trades, and SPX options stress indicators at unhidea.com.
     category: finance-and-fintech
+  - github_id: ghostreports/drug-patent-cliffs
+    description: >-
+      Drug Patent Expiration Tracker by Ghost Reports: remote Streamable HTTP
+      MCP server and JSON API for US drug and biologic patent and exclusivity
+      expiry dates, Paragraph IV certifications and a computed cliff date per
+      FDA application, built from FDA Orange Book, Purple Book and Paragraph IV
+      files.
+    category: bio
   - github_id: srpadmanabhuni/agentest
     description: >-
       MCP server that lets a coding agent check recorded AI agent traces offline
@@ -3945,11 +3953,3 @@ projects:
       IMAP accounts: full-text search, triage, follow-ups and drafts, with
       sending off by default and gated by a confirmation code.
     category: communication
-  - github_id: ghostreports/drug-patent-cliffs
-    description: >-
-      Drug Patent Expiration Tracker by Ghost Reports: remote Streamable HTTP
-      MCP server and JSON API for US drug and biologic patent and exclusivity
-      expiry dates, Paragraph IV certifications and a computed cliff date per
-      FDA application, built from FDA Orange Book, Purple Book and Paragraph IV
-      files.
-    category: bio
