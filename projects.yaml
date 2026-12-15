@@ -3993,3 +3993,8 @@ projects:
       paired with a free remote Streamable HTTP MCP server exposing 8
       deterministic verification tools.
     category: security
+  - github_id: apidly-ltd/apidly-mcp
+    description: >-
+      MCP server for managing GPU servers and serverless endpoints, with spend
+      caps, max runtime and idle rules.
+    category: cloud-platforms
