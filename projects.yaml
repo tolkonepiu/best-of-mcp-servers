@@ -3967,7 +3967,9 @@ projects:
       or API key). Access AI inference, image, video, audio, 3D, web search,
       embeddings, reranking, and NVIDIA GPU Cloud instances from MCP clients.
     category: cloud-platforms
-
   - github_id: joenayer/computer-use-mini
-    description: Fast open-source Rust MCP server and Chrome extension giving AI agents background control of your real signed-in Chrome browser, desktop apps, terminal PTYs, and filesystem without stealing your mouse.
+    description:
+      Fast open-source Rust MCP server and Chrome extension giving AI agents
+      background control of your real signed-in Chrome browser, desktop apps,
+      terminal PTYs, and filesystem without stealing your mouse.
     category: browser-automation
