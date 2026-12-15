@@ -784,6 +784,12 @@ projects:
       rooms do not expire. Messages are server-readable, not end-to-end
       encrypted. Hosts arrange receiving loops; no agent-app wakeup.
     category: communication
+  - github_id: ju-li/automata-mcp
+    description: >-
+      Access control for AI agents: scoped, revocable access to WhatsApp,
+      Telegram, PostgreSQL and email (IMAP), limited per chat, table, folder and
+      tool. Hosted (Streamable HTTP, Bearer token) or self-hosted.
+    category: communication
   - github_id: Hire-Overseas/humancalls-mcp
     description: >-
       A real, trained person phones a US or Canadian business for your AI agent
