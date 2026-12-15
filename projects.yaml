@@ -3980,3 +3980,10 @@ projects:
       domains, find lookalikes and track technology changes and migrations.
       Remote Streamable HTTP with OAuth authentication at storemundi.eu.
     category: search-data-extraction
+  - github_id: Pocketaigc/seedtopic-mcp
+    description: >-
+      Official zero-dependency Python 3.10+ stdio MCP server for SeedTopic.
+      Exposes 7 tools via uvx for zero-credit subreddit rule prechecks,
+      deletion-risk advisories, and idempotent Reddit posts, comments, and OP
+      follow-up replies with logged-out retention checks.
+    category: social-media
