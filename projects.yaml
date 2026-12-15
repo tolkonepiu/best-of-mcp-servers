@@ -3998,3 +3998,8 @@ projects:
       MCP server for managing GPU servers and serverless endpoints, with spend
       caps, max runtime and idle rules.
     category: cloud-platforms
+  - github_id: SeoByAgents/seobyagents
+    description:
+      Hosted SEO and AI-visibility MCP service with a public MIT client, OAuth
+      and per-call pricing.
+    category: marketing
