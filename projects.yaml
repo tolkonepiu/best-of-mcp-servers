@@ -3980,3 +3980,9 @@ projects:
       domains, find lookalikes and track technology changes and migrations.
       Remote Streamable HTTP with OAuth authentication at storemundi.eu.
     category: search-data-extraction
+  - github_id: rz-apiflow-studio/doc-to-llm-parser
+    description: >-
+      Fast, memory-safe PDF and Office (DOCX, PPTX, XLSX, CSV, HTML) parser
+      converting documents to clean LLM-ready Markdown, JSON tables, and RAG
+      chunks. Supports Batch runs and hosted Streamable HTTP MCP via Apify OAuth.
+    category: file-systems
