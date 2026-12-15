@@ -1237,6 +1237,16 @@ projects:
       MCP servers to coexist independently with unique namespaces and
       configurations.
     category: developer-tools
+  - github_id: kinti/achander
+    description: >-
+      The accessibility layer for AI coding agents: WCAG 2.2 static and rendered
+      audits measured against the official W3C ACT corpus (37 of 37 approved
+      rules complete with sealed oracle records and a zero-false-positive gate
+      in CI), accessible names validated on the WPT AccName corpus, HTML-AAM and
+      Core-AAM role mappings, PDF and DOCX checks, verifiable conformance
+      evidence packs, SARIF and EARL exports, and real-browser keyboard
+      journeys. MCP server with 38 tools, CLI and GitHub Action.
+    category: developer-tools
   - github_id: robotmcp/ros-mcp-server
     description: >-
       The ROS MCP Server supports robot control by converting user-issued
@@ -1943,6 +1953,12 @@ projects:
       and more with real-time weather data, stock market information, and
       flexible JSON response modes.
     category: search-data-extraction
+  - github_id: spacesOS-com/spaces-mcp
+    description: >-
+      Remote MCP server (Streamable HTTP, OAuth 2.1 sign-in) to read and answer
+      Instagram, WhatsApp, LinkedIn and Messenger chats, with pacing and
+      recommended daily and hourly limits. Docs at spacesos.com.
+    category: communication
   - github_id: mvanhorn/last30days-skill
     description: >-
       Local MCP server and agent skill that researches a topic across Reddit, X,
@@ -3945,6 +3961,25 @@ projects:
       IMAP accounts: full-text search, triage, follow-ups and drafts, with
       sending off by default and gated by a confirmation code.
     category: communication
+  - github_id: EmpirioLabs-AI/mcp
+    description: >-
+      Official remote Streamable HTTP MCP server for EmpirioLabs AI (OAuth 2.1
+      or API key). Access AI inference, image, video, audio, 3D, web search,
+      embeddings, reranking, and NVIDIA GPU Cloud instances from MCP clients.
+    category: cloud-platforms
+  - github_id: joenayer/computer-use-mini
+    description:
+      Fast open-source Rust MCP server and Chrome extension giving AI agents
+      background control of your real signed-in Chrome browser, desktop apps,
+      terminal PTYs, and filesystem without stealing your mouse.
+    category: browser-automation
+  - github_id: storemundi/storemundi-mcp
+    description: >-
+      Hosted European ecommerce intelligence MCP server for AI agents. Search
+      webshops by country, platform and installed technologies, enrich company
+      domains, find lookalikes and track technology changes and migrations.
+      Remote Streamable HTTP with OAuth authentication at storemundi.eu.
+    category: search-data-extraction
   - github_id: AndrewAvery7/promptspend
     description: >-
       Look up LLM API prices, estimate a workload's monthly bill and find cheaper
