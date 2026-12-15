@@ -3930,3 +3930,9 @@ projects:
       browser for JavaScript-rendered pages, with optional residential proxy
       exits by country. Runs locally via npx.
     category: search-data-extraction
+  - github_id: oxylabs/web-api-mcp
+    description: >-
+      Official Oxylabs Web API MCP server, remote or self-hosted. Gives agents
+      live web search, any page as Markdown or JSON, and dedicated scrapers for
+      e-commerce and search engines.
+    category: search-data-extraction
