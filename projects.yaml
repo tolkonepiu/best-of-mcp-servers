@@ -3980,3 +3980,9 @@ projects:
       domains, find lookalikes and track technology changes and migrations.
       Remote Streamable HTTP with OAuth authentication at storemundi.eu.
     category: search-data-extraction
+  - github_id: rz-apiflow-studio/image-ocr-mcp
+    description: >-
+      Image OCR (Tesseract 5, 10 languages), QR/barcode decoding, and structured
+      receipt/invoice extraction MCP server with optional Gemini AI JSON mode.
+      Supports Batch runs and hosted Streamable HTTP MCP via Apify OAuth.
+    category: multimedia-process
