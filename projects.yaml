@@ -1953,6 +1953,12 @@ projects:
       and more with real-time weather data, stock market information, and
       flexible JSON response modes.
     category: search-data-extraction
+  - github_id: spacesOS-com/spaces-mcp
+    description: >-
+      Remote MCP server (Streamable HTTP, OAuth 2.1 sign-in) to read and answer
+      Instagram, WhatsApp, LinkedIn and Messenger chats, with pacing and
+      recommended daily and hourly limits. Docs at spacesos.com.
+    category: communication
   - github_id: mvanhorn/last30days-skill
     description: >-
       Local MCP server and agent skill that researches a topic across Reddit, X,
