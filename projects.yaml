@@ -3987,3 +3987,9 @@ projects:
       deletion-risk advisories, and idempotent Reddit posts, comments, and OP
       follow-up replies with logged-out retention checks.
     category: social-media
+  - github_id: Quorum-Proof/quorumproof-verify
+    description: >-
+      MIT Python offline SHA-256 and Ed25519 evidence verifier and rounding CLI
+      paired with a free remote Streamable HTTP MCP server exposing 8
+      deterministic verification tools.
+    category: security
