@@ -3989,8 +3989,7 @@ projects:
     category: social-media
   - github_id: Quorum-Proof/quorumproof-verify
     description: >-
-      MIT Python 3.10+ offline SHA-256/Ed25519 evidence-bundle and .NET vs SQL
-      rounding verifier CLI paired with QuorumProof's free, no-signup remote
-      Streamable HTTP MCP server (https://quorumproof.com/mcp,
-      com.quorumproof/quorumproof-mcp) exposing 8 deterministic verification tools.
+      MIT Python offline SHA-256 and Ed25519 evidence verifier and rounding
+      CLI paired with a free remote Streamable HTTP MCP server exposing 8
+      deterministic verification tools.
     category: security
