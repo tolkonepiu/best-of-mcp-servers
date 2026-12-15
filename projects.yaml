@@ -124,6 +124,12 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: crcurrency/crcurrency-mcp
+    description: >-
+      Free, read-only remote Streamable HTTP MCP server with live prices, market
+      data and conversions for thousands of cryptocurrencies, with no API key,
+      account or wallet access (crcurrency.com/mcp, 11 tools).
+    category: finance-and-fintech
   - github_id: ij8055563-wq/Autocat-mec
     description: >-
       Read-only Solana token risk MCP server for Claude Desktop, Cursor and
