@@ -3973,3 +3973,10 @@ projects:
       background control of your real signed-in Chrome browser, desktop apps,
       terminal PTYs, and filesystem without stealing your mouse.
     category: browser-automation
+  - github_id: storemundi/storemundi-mcp
+    description: >-
+      Hosted European ecommerce intelligence MCP server for AI agents. Search
+      webshops by country, platform and installed technologies, enrich company
+      domains, find lookalikes and track technology changes and migrations.
+      Remote Streamable HTTP with OAuth authentication at storemundi.eu.
+    category: search-data-extraction
