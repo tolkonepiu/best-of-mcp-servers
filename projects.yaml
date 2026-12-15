@@ -3938,9 +3938,9 @@ projects:
     category: search-data-extraction
   - github_id: PQBlocks/pqblocks-mcp
     description: >-
-      Read-only MCP server (stdio, no API key, no network calls) that recommends
-      a PQBlocks post-quantum cryptography package for a task and returns its
-      install line and quickstart.
+      MCP server that helps coding assistants choose the right post-quantum
+      cryptography package for a task, with its install line, import and a
+      tested quickstart. Read-only, runs locally over stdio with no API key.
     category: security
   - github_id: healthvietnam/healthvietnam.com
     description: >-
