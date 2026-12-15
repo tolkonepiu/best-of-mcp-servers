@@ -3961,3 +3961,9 @@ projects:
       IMAP accounts: full-text search, triage, follow-ups and drafts, with
       sending off by default and gated by a confirmation code.
     category: communication
+  - github_id: EmpirioLabs-AI/mcp
+    description: >-
+      Official remote Streamable HTTP MCP server for EmpirioLabs AI (OAuth 2.1
+      or API key). Access AI inference, image, video, audio, 3D, web search,
+      embeddings, reranking, and NVIDIA GPU Cloud instances from MCP clients.
+    category: cloud-platforms
