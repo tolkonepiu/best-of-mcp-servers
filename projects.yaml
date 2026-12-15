@@ -3980,3 +3980,9 @@ projects:
       domains, find lookalikes and track technology changes and migrations.
       Remote Streamable HTTP with OAuth authentication at storemundi.eu.
     category: search-data-extraction
+  - github_id: rz-apiflow-studio/domain-intel-mcp
+    description: >-
+      Protocol-native domain intelligence MCP server for DNS, SPF, Top-15 DKIM,
+      DMARC, BIMI, MTA-STS, ESP fingerprinting, IP-pinned SSL/TLS certificates,
+      and IANA RDAP lookups with security grades (A-F). Zero website scraping.
+    category: security
