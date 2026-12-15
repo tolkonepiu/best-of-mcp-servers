@@ -3973,3 +3973,9 @@ projects:
       background control of your real signed-in Chrome browser, desktop apps,
       terminal PTYs, and filesystem without stealing your mouse.
     category: browser-automation
+  - github_id: silklinedata/silkline-mcp
+    description:
+      Hosted MCP server for live public data from 35 Chinese and global
+      platforms (Xiaohongshu, Douyin, Weibo, WeChat, Taobao, Bilibili, TikTok)
+      through 300+ endpoints, priced per record.
+    category: social-media
