@@ -3790,3 +3790,10 @@ projects:
       postcards ($1.99), and EDDM carrier-route drops via 1-click Stripe
       Checkout or HTTP x402 Base USDC.
     category: communication
+  - github_id: RyanCardin15/milk-and-minutes-mcp
+    description: >-
+      Free zero-auth remote MCP server (milkandminutes.com/api/mcp) for CDC milk
+      storage windows, AAP baby feeding amounts, freezer stash runway,
+      illustrative pumping timetables, and wake-window planning estimates, with
+      an MIT stdio bridge and an OAuth 2.1 family feeding log connector.
+    category: other-tools-and-integrations
