@@ -4027,3 +4027,6 @@ projects:
       random draws, daily UTC card, and public-domain 1909 Rider-Waite-Smith
       card images (CC BY 4.0).
     category: art-and-culture
+  - github_id: onefeedapi/onefeedapi-mcp
+    description: Discover and query public social media posts and comments through MCP.
+    category: social-media
