@@ -4035,3 +4035,10 @@ projects:
       random draws, daily UTC card, and public-domain 1909 Rider-Waite-Smith
       card images (CC BY 4.0).
     category: art-and-culture
+  - github_id: founden-bot/ai-receptionist-pricing
+    description: >-
+      Read-only Streamable HTTP MCP server and CC BY 4.0 dataset comparing 152
+      AI receptionists on real monthly bills, 2am emergency transfers, HIPAA
+      BAA terms, and ServiceTitan, Housecall Pro, Jobber, Dentrix and Clio
+      booking.
+    category: communication
