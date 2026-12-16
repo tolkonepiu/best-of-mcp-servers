@@ -3775,3 +3775,9 @@ projects:
       (GEO/AEO), Search Console, GA4, site audits, and reviewable page-fix
       drafts.
     category: marketing
+  - github_id: everyinfra/everyinfra-agent-plugins
+    description: >-
+      Hosted remote MCP server and agent plugin for structured public web data
+      across 121 platforms (871 endpoints), 17 web search tools, and 52 CAPTCHA
+      types via EveryInfra hosted endpoint.
+    category: search-data-extraction
