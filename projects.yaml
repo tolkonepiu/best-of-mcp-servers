@@ -3973,6 +3973,14 @@ projects:
       IMAP accounts: full-text search, triage, follow-ups and drafts, with
       sending off by default and gated by a confirmation code.
     category: communication
+  - github_id: alkeke45-cpu/lens-extract-x402
+    description: >-
+      Remote MCP server with 64 pay-per-call x402 APIs (57 services and 7
+      bundles) for AI agents: web extraction, translation, OCR, transcription,
+      text-to-speech, weather, crypto and DeFi, geo, FX, stocks and utilities,
+      paid in USDC on Base at $0.001-$0.10 per call with no signup or API keys.
+      Also serves an A2A agent card and OpenAPI.
+    category: aggregators
   - github_id: EmpirioLabs-AI/mcp
     description: >-
       Official remote Streamable HTTP MCP server for EmpirioLabs AI (OAuth 2.1
