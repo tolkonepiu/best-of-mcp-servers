@@ -3947,9 +3947,9 @@ projects:
     category: communication
   - github_id: alkeke45-cpu/lens-extract-x402
     description: >-
-      Remote MCP server with 63 pay-per-call x402 APIs (56 services and 7
-      bundles) for AI agents: web extraction, translation, OCR,
-      transcription, weather, crypto and DeFi, geo, FX, stocks and
-      utilities, paid in USDC on Base at $0.001-$0.10 per call with no
-      signup or API keys. Also serves an A2A agent card and OpenAPI.
+      Remote MCP server with 64 pay-per-call x402 APIs (57 services and 7
+      bundles) for AI agents: web extraction, translation, OCR, transcription,
+      text-to-speech, weather, crypto and DeFi, geo, FX, stocks and utilities,
+      paid in USDC on Base at $0.001-$0.10 per call with no signup or API keys.
+      Also serves an A2A agent card and OpenAPI.
     category: aggregators
