@@ -3781,3 +3781,12 @@ projects:
       across 121 platforms (871 endpoints), 17 web search tools, and 52 CAPTCHA
       types via EveryInfra hosted endpoint.
     category: search-data-extraction
+  - github_id: FlicLabs/usps-mail-mcp
+    description: >-
+      Zero-API-key MCP server (mcpmails.com/mcp/physical, 17 tools) and
+      zero-dependency stdio CLI for sending real USPS First-Class letters
+      ($2.49), Handwritten Letters in windowless envelopes with Forever stamps
+      ($5.99), Certified Mail with Electronic Return Receipt ($12.99), photo
+      postcards ($1.99), and EDDM carrier-route drops via 1-click Stripe
+      Checkout or HTTP x402 Base USDC.
+    category: communication
