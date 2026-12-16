@@ -124,6 +124,15 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: na77tech-creator/aikstockdata
+    description: >-
+      Free remote Streamable HTTP MCP server for Korean listed companies
+      (KOSPI, KOSDAQ, KONEX — 2,773 stocks): Financial Services Commission
+      settled closing prices, DART regulatory filings with receipt timestamps,
+      periodic earnings, and daily price history with no sign-up or API key
+      (mcp.aikstockdata.com/mcp, 12 tools). Non-commercial use with attribution;
+      commercial redistribution is not permitted.
+    category: finance-and-fintech
   - github_id: crcurrency/crcurrency-mcp
     description: >-
       Free, read-only remote Streamable HTTP MCP server with live prices, market
