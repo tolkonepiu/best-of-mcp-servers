@@ -4015,3 +4015,8 @@ projects:
       Hosted SEO and AI-visibility MCP service with a public MIT client, OAuth
       and per-call pricing.
     category: marketing
+  - github_id: wrong-nebula/sculta
+    description: >-
+      Rust MCP server for headless 3D modeling, geometry inspection and CAD
+      export.
+    category: architecture-and-design
