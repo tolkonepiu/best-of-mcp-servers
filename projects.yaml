@@ -3805,3 +3805,11 @@ projects:
       facial statistics from 2M+ analyses with no authentication or photo
       uploads.
     category: other-tools-and-integrations
+  - github_id: calcbasis/calcbasis
+    description: >-
+      Engineering calculations for AI agents: bolts, welds and piping to named
+      standards (VDI 2230, EN 1993-1-8, AISC 360, ASME B31.3). Every result
+      carries units, formulas, sources and verification cases. Open source
+      Python engine with a free hosted Streamable HTTP MCP server, no account
+      needed.
+    category: other-tools-and-integrations
