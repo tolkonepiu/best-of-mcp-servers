@@ -3770,6 +3770,6 @@ projects:
   - github_id: snenenenenenene/stadiq-mcp-server
     description: >-
       Road works, De Lijn transit disruptions, IRCELINE air quality and
-      situational briefings for Flanders and Brussels, from public GIPOD data.
+      situational briefings in Flanders.
       Read-only tools; also hosted over Streamable HTTP at stadiq.app.
     category: location-services
