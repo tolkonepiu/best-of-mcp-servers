@@ -3805,3 +3805,11 @@ projects:
       facial statistics from 2M+ analyses with no authentication or photo
       uploads.
     category: other-tools-and-integrations
+  - github_id: proteuscrypto/wapliss
+    description: >-
+      Hosted WhatsApp MCP server (Streamable HTTP, OAuth 2.1), nothing to
+      install: read, search and summarize your own WhatsApp chats and groups,
+      transcribe voice notes, and send messages, files, locations and polls
+      with confirmation from Claude, ChatGPT, Gemini, Cursor or any MCP client.
+      Free plan at wapliss.com.
+    category: communication
