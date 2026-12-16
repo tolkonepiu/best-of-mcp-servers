@@ -2380,6 +2380,12 @@ projects:
       OCR, wallet-keyed memory), plus a router that finds the cheapest healthy
       tool.
     category: aggregators
+  - github_id: ryder777777/darwin-omega-wealth-swarm
+    description: >-
+      x402 pay-per-call intel MCP with 17 tools gated by HTTP 402 micropayments
+      in USDC on Base: EVM risk digests, known-drainer signature checks, scam
+      text screening and daily agent briefs, no API keys.
+    category: finance-and-fintech
   - github_id: MikkoParkkola/mcp-gateway
     description: >-
       MCP gateway with single-port multiplexing and meta-tools that replace
