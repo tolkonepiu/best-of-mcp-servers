@@ -3769,3 +3769,9 @@ projects:
       Simulator, macOS VM or Linux desktop for an AI agent to see, tap, type and
       run commands on. Hosted over Streamable HTTP with OAuth.
     category: os-automation
+  - github_id: vitelnk/vitelnk-mcp
+    description: >-
+      Remote MCP server for vitelnk, private video hosting with one tracked link per viewer.
+      Make share links, see who watched and how far, read viewer messages and manage the
+      end-of-video button. Hosted over Streamable HTTP at vitelnk.com with an API key.
+    category: multimedia-process
