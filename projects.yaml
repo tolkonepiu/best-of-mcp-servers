@@ -4047,3 +4047,9 @@ projects:
       AI receptionists on monthly bills, 2am transfers, HIPAA BAAs, and trade
       CRM booking.
     category: communication
+  - github_id: deviationlab/deviantly-mcp
+    description: >-
+      Hosted MCP server for finding rising TikTok Shop, dropshipping and
+      print-on-demand products with trend, niche saturation, video and
+      creator data.
+    category: marketing
