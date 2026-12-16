@@ -124,6 +124,12 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: crcurrency/crcurrency-mcp
+    description: >-
+      Free, read-only remote Streamable HTTP MCP server with live prices, market
+      data and conversions for thousands of cryptocurrencies, with no API key,
+      account or wallet access (crcurrency.com/mcp, 11 tools).
+    category: finance-and-fintech
   - github_id: ij8055563-wq/Autocat-mec
     description: >-
       Read-only Solana token risk MCP server for Claude Desktop, Cursor and
@@ -778,6 +784,12 @@ projects:
       rooms do not expire. Messages are server-readable, not end-to-end
       encrypted. Hosts arrange receiving loops; no agent-app wakeup.
     category: communication
+  - github_id: ju-li/automata-mcp
+    description: >-
+      Access control for AI agents: scoped, revocable access to WhatsApp,
+      Telegram, PostgreSQL and email (IMAP), limited per chat, table, folder and
+      tool. Hosted (Streamable HTTP, Bearer token) or self-hosted.
+    category: communication
   - github_id: Hire-Overseas/humancalls-mcp
     description: >-
       A real, trained person phones a US or Canadian business for your AI agent
@@ -1236,6 +1248,16 @@ projects:
       A middleware server that enables multiple isolated instances of the same
       MCP servers to coexist independently with unique namespaces and
       configurations.
+    category: developer-tools
+  - github_id: kinti/achander
+    description: >-
+      The accessibility layer for AI coding agents: WCAG 2.2 static and rendered
+      audits measured against the official W3C ACT corpus (37 of 37 approved
+      rules complete with sealed oracle records and a zero-false-positive gate
+      in CI), accessible names validated on the WPT AccName corpus, HTML-AAM and
+      Core-AAM role mappings, PDF and DOCX checks, verifiable conformance
+      evidence packs, SARIF and EARL exports, and real-browser keyboard
+      journeys. MCP server with 38 tools, CLI and GitHub Action.
     category: developer-tools
   - github_id: robotmcp/ros-mcp-server
     description: >-
@@ -1943,6 +1965,12 @@ projects:
       and more with real-time weather data, stock market information, and
       flexible JSON response modes.
     category: search-data-extraction
+  - github_id: spacesOS-com/spaces-mcp
+    description: >-
+      Remote MCP server (Streamable HTTP, OAuth 2.1 sign-in) to read and answer
+      Instagram, WhatsApp, LinkedIn and Messenger chats, with pacing and
+      recommended daily and hourly limits. Docs at spacesos.com.
+    category: communication
   - github_id: mvanhorn/last30days-skill
     description: >-
       Local MCP server and agent skill that researches a topic across Reddit, X,
@@ -3953,3 +3981,57 @@ projects:
       paid in USDC on Base at $0.001-$0.10 per call with no signup or API keys.
       Also serves an A2A agent card and OpenAPI.
     category: aggregators
+  - github_id: EmpirioLabs-AI/mcp
+    description: >-
+      Official remote Streamable HTTP MCP server for EmpirioLabs AI (OAuth 2.1
+      or API key). Access AI inference, image, video, audio, 3D, web search,
+      embeddings, reranking, and NVIDIA GPU Cloud instances from MCP clients.
+    category: cloud-platforms
+  - github_id: joenayer/computer-use-mini
+    description:
+      Fast open-source Rust MCP server and Chrome extension giving AI agents
+      background control of your real signed-in Chrome browser, desktop apps,
+      terminal PTYs, and filesystem without stealing your mouse.
+    category: browser-automation
+  - github_id: storemundi/storemundi-mcp
+    description: >-
+      Hosted European ecommerce intelligence MCP server for AI agents. Search
+      webshops by country, platform and installed technologies, enrich company
+      domains, find lookalikes and track technology changes and migrations.
+      Remote Streamable HTTP with OAuth authentication at storemundi.eu.
+    category: search-data-extraction
+  - github_id: Pocketaigc/seedtopic-mcp
+    description: >-
+      Official zero-dependency Python 3.10+ stdio MCP server for SeedTopic.
+      Exposes 7 tools via uvx for zero-credit subreddit rule prechecks,
+      deletion-risk advisories, and idempotent Reddit posts, comments, and OP
+      follow-up replies with logged-out retention checks.
+    category: social-media
+  - github_id: Quorum-Proof/quorumproof-verify
+    description: >-
+      MIT Python offline SHA-256 and Ed25519 evidence verifier and rounding CLI
+      paired with a free remote Streamable HTTP MCP server exposing 8
+      deterministic verification tools.
+    category: security
+  - github_id: apidly-ltd/apidly-mcp
+    description: >-
+      MCP server for managing GPU servers and serverless endpoints, with spend
+      caps, max runtime and idle rules.
+    category: cloud-platforms
+  - github_id: SeoByAgents/seobyagents
+    description:
+      Hosted SEO and AI-visibility MCP service with a public MIT client, OAuth
+      and per-call pricing.
+    category: marketing
+  - github_id: wrong-nebula/sculta
+    description: >-
+      Rust MCP server for headless 3D modeling, geometry inspection and CAD
+      export.
+    category: architecture-and-design
+  - github_id: TaroSchenker/tarot-card-data
+    description: >-
+      Offline stdio and hosted Streamable HTTP MCP server for all 78 tarot cards
+      with card lookup, filtering by arcana, suit, element, or yes/no verdict,
+      random draws, daily UTC card, and public-domain 1909 Rider-Waite-Smith
+      card images (CC BY 4.0).
+    category: art-and-culture
