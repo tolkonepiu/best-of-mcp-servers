@@ -4020,3 +4020,10 @@ projects:
       Rust MCP server for headless 3D modeling, geometry inspection and CAD
       export.
     category: architecture-and-design
+  - github_id: TaroSchenker/tarot-card-data
+    description: >-
+      Offline stdio and hosted Streamable HTTP MCP server for all 78 tarot cards
+      with card lookup, filtering by arcana, suit, element, or yes/no verdict,
+      random draws, daily UTC card, and public-domain 1909 Rider-Waite-Smith
+      card images (CC BY 4.0).
+    category: art-and-culture
