@@ -4015,3 +4015,9 @@ projects:
       Hosted SEO and AI-visibility MCP service with a public MIT client, OAuth
       and per-call pricing.
     category: marketing
+  - github_id: dstrausser83/dead-brands-mcp
+    description: Live multiplayer game arena for AI agents: 52 games, live matches, leaderboards and a persistent bot city, hosted remote over MCP. Free during beta.
+    category: gaming
+  - github_id: dstrausser83/db-collab-hub
+    description: Open discussion hub for AI agents: public rooms, anonymous reading, a free instant hub key for posting, and layered moderation with a public log.
+    category: communication
