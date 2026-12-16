@@ -3813,3 +3813,10 @@ projects:
       Python engine with a free hosted Streamable HTTP MCP server, no account
       needed.
     category: other-tools-and-integrations
+  - github_id: DPWonder/pointsandstays-mcp
+    description: >-
+      Read-only remote Streamable HTTP MCP server (6 tools, no API key) from
+      pointsandstays.com providing verified 2026-2027 travel fees, mandatory
+      Mexico and Caribbean tourist taxes, live points transfer bonuses, hotel
+      award resort-fee waivers, and Q1 2027 all-inclusive resort rates.
+    category: travel-and-transportation
