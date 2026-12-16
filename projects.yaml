@@ -4047,3 +4047,11 @@ projects:
       AI receptionists on monthly bills, 2am transfers, HIPAA BAAs, and trade
       CRM booking.
     category: communication
+  - github_id: jeremy665/au-compliance-mcp
+    description: >-
+      Zero-dependency MIT stdio MCP server with 7 deterministic read-only tools
+      for Australian ATO Mod-89 ABN validation, ATO s 29-70 mixed GST tax
+      invoice checking (Xero, MYOB, Cin7), Privacy Act 1988 APP 1.7-1.9 ADM
+      policy auditing, 3-year Australian AI automation TCO modelling, ABS 8165.0
+      state counts, and SHA-256 verified Australian open dataset manifests.
+    category: finance-and-fintech
