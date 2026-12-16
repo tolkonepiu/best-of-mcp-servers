@@ -3769,3 +3769,9 @@ projects:
       Simulator, macOS VM or Linux desktop for an AI agent to see, tap, type and
       run commands on. Hosted over Streamable HTTP with OAuth.
     category: os-automation
+  - github_id: ludditenoti-maker/nameio-plugin
+    description: >-
+      Hosted OAuth 2.1 MCP server (78 tools) and 15 MIT skills for AI visibility
+      (GEO/AEO), Search Console, GA4, site audits, and reviewable page-fix
+      drafts.
+    category: marketing
