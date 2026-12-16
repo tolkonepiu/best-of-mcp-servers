@@ -124,6 +124,14 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: cheetah-trade/orla-cli
+    description: >-
+      Orla Finance is a back-office and payments automation platform. This MCP
+      server gives an assistant the books, not the payments: bank statements
+      booked after you check the rows, transactions, invoices, month close. It
+      has no payment, transfer or card tool. Remote Streamable HTTP with OAuth
+      or local stdio via npx.
+    category: finance-and-fintech
   - github_id: crcurrency/crcurrency-mcp
     description: >-
       Free, read-only remote Streamable HTTP MCP server with live prices, market
