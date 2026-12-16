@@ -3799,7 +3799,7 @@ projects:
     category: other-tools-and-integrations
   - github_id: bittee/packopt-mcp
     description: >-
-      Official pure-Rust remote MCP server (https://packopt.xyz/mcp, 8 tools)
+      Official pure-Rust remote MCP server (packopt.xyz/mcp, 8 tools)
       for deterministic 3D cartonization, 2027 UPS 50-lb AHS-Dim / FedEx / USPS
       Cubic / EU carrier DIM-weight quotes, GMA/EPAL Pallet Ti-Hi, mixed 3D
       pallet loading, and EU PPWR Art. 24 <=50% empty-space audits.
