@@ -3839,3 +3839,13 @@ projects:
       llms.txt AI-search readiness, and domain/USPTO trademark clearance auditor
       with stdio and remote Streamable HTTP MCP (api.shipbastion.com).
     category: security
+  - github_id: Radarbg/radar-mcp-server
+    description: >-
+      Hosted Streamable HTTP MCP server with 1,165 deterministic pay-per-call
+      tools for finance, EU compliance, KYB, e-invoicing and crypto safety: EU
+      VAT/VIES, IBAN and SEPA checks, EN 16931 e-invoice validation, HS tariff
+      codes, SEC EDGAR filings, clinical trials, OSV vulnerabilities, live web
+      search and website contact extraction. Free 100-call trial key, then x402
+      USDC pay-per-call on Base, Arbitrum, Polygon, Avalanche or Solana;
+      MIT-licensed source and zero-dependency stdio bridge.
+    category: finance-and-fintech
