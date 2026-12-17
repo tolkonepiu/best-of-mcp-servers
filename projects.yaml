@@ -2349,6 +2349,11 @@ projects:
       to your coding agent as exact changes, with a check that the code matches
       the design.
     category: architecture-and-design
+  - github_id: cristiangguasch/heyfonts-mcp
+    description: >-
+      Searches 25,000+ free fonts by style, language and license, and shows
+      whether each can be used in logos, products, ads or client work.
+    category: architecture-and-design
   - github_id: DayuanJiang/next-ai-draw-io
     description: >-
       Draw and edit draw.io diagrams from your project's files on a live browser
