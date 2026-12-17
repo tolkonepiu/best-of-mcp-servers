@@ -3833,3 +3833,9 @@ projects:
       Mexico and Caribbean tourist taxes, live points transfer bonuses, hotel
       award resort-fee waivers, and Q1 2027 all-inclusive resort rates.
     category: travel-and-transportation
+  - github_id: stagbar-vape/clockcc-mcp
+    description: >-
+      ClockCC: free, no-key remote MCP server (streamable HTTP,
+      https://clockcc.com/mcp) for world time, time zones, DST, holidays,
+      sun times and exchange rates.
+    category: other-tools-and-integrations
