@@ -3878,3 +3878,9 @@ projects:
       affect them, and let the coding agent record the fix. The service needs a
       free account.
     category: security
+  - github_id: TellMyAI/tellmyai-mcp
+    description: >-
+      Remote Streamable HTTP MCP server that gives an AI agent its own email
+      address on tellmyai.com. Incoming mail is forwarded to the agent's inbox
+      or a signed webhook. Inbound-only by default. Free for bot handles.
+    category: communication
