@@ -4028,5 +4028,5 @@ projects:
       card images (CC BY 4.0).
     category: art-and-culture
   - github_id: onefeedapi/onefeedapi-mcp
-    description: Discover and query public social media posts and comments through MCP.
+    description: Search public social media posts and comments.
     category: social-media
