@@ -3836,6 +3836,6 @@ projects:
   - github_id: zColdWater/mcp-launch-audit
     description: >-
       Read-only pre-launch web security, SPF/DKIM/DMARC email authentication,
-      llms.txt AI-search readiness, and domain/USPTO trademark clearance
-      auditor with stdio and remote Streamable HTTP MCP (api.shipbastion.com).
+      llms.txt AI-search readiness, and domain/USPTO trademark clearance auditor
+      with stdio and remote Streamable HTTP MCP (api.shipbastion.com).
     category: security
