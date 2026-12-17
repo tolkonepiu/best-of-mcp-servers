@@ -3878,3 +3878,10 @@ projects:
       affect them, and let the coding agent record the fix. The service needs a
       free account.
     category: security
+  - github_id: okdataapi/okdata
+    description: >-
+      Remote MCP server, with a local stdio package, that finds and fetches
+      public posts, comments, profiles, search results and trending lists from
+      TikTok, YouTube, X, Instagram, Reddit, RedNote, Douyin, WeChat and other
+      platforms. Endpoint lookup needs no key; data calls are paid per call.
+    category: social-media
