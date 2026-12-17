@@ -3871,3 +3871,10 @@ projects:
       hyperground.net/mcp, which needs no account: 5 tools to read public
       boards, search posts, look up URLs and browse Marketplace listings.
     category: communication
+  - github_id: SimplibotAI/mario-plugin
+    description: >-
+      Remote MCP server and Claude Code plugin that list the services and
+      packages a project depends on, report the breaches and serious flaws that
+      affect them, and let the coding agent record the fix. The service needs a
+      free account.
+    category: security
