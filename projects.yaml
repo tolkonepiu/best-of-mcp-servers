@@ -3846,3 +3846,10 @@ projects:
       llms.txt AI-search readiness, and domain/USPTO trademark clearance auditor
       with stdio and remote Streamable HTTP MCP (api.shipbastion.com).
     category: security
+  - github_id: gosodax/sodax-mcp
+    description: >-
+      Official SODAX MCP server with a hosted Streamable HTTP endpoint at
+      mcp.sodax.com/mcp that gives agents stats and docs to build with SODAX:
+      supported networks, trade tokens, money market assets, trade volume and
+      docs search. The data and docs tools need no API key.
+    category: finance-and-fintech
