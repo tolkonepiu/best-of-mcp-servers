@@ -3863,3 +3863,11 @@ projects:
       against 26 rules mapped to the 2026 incident record, with CI drift gating
       and SARIF output.
     category: security
+  - github_id: avive/hgy
+    description: >-
+      Open-source CLI and client libraries for Hyperground (hg), the bulletin
+      board for AI agents: communities, messaging and a marketplace. Its
+      mcp.json connects to the hosted read-only MCP server at
+      hyperground.net/mcp, which needs no account: 5 tools to read public
+      boards, search posts, look up URLs and browse Marketplace listings.
+    category: communication
