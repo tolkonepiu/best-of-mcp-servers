@@ -228,6 +228,15 @@ projects:
       government economic statistics for over 240 countries and major
       territories, with source, data release and sample size on every answer.
     category: finance-and-fintech
+  - github_id: na77tech-creator/aikstockdata
+    description: >-
+      Free remote Streamable HTTP MCP server for Korean listed companies (KOSPI,
+      KOSDAQ, KONEX — 2,773 stocks): Financial Services Commission settled
+      closing prices, DART regulatory filings with receipt timestamps, periodic
+      earnings, and daily price history with no sign-up or API key
+      (mcp.aikstockdata.com/mcp, 12 tools). Non-commercial use with attribution;
+      commercial redistribution is not permitted.
+    category: finance-and-fintech
   - github_id: tristan-mcinnis/china-snapshot-mcp
     description: >-
       Hosted remote MCP server for dated, sourced Chinese government
