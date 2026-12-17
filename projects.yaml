@@ -3885,3 +3885,12 @@ projects:
       TikTok, YouTube, X, Instagram, Reddit, RedNote, Douyin, WeChat and other
       platforms. Endpoint lookup needs no key; data calls are paid per call.
     category: social-media
+  - github_id: theguysaccount/giftanalyzer-mcp
+    description: >-
+      Remote Streamable HTTP MCP and HTTP x402 server (giftanalyzer.com/mcp)
+      that analyzes public social profiles and curates shoppable gifts across
+      eBay, Etsy, Amazon, and Open Library. Five discovery, catalog preview,
+      shipping cutoff, and checkout tools are free without a key; three AI
+      analysis, curation, and gift-note tools are paid via Stripe passes or Base
+      Mainnet USDC.
+    category: other-tools-and-integrations
