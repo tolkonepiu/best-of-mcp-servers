@@ -124,6 +124,9 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: onefeedapi/onefeedapi-mcp
+    description: Search public social media posts and comments.
+    category: social-media
   - github_id: civai-technologies/research-agent-mcp-by-nova-civai
     description: >-
       Hosted remote MCP server from CIVAI for multi-step web research turned
