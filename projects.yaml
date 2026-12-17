@@ -124,6 +124,13 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: civai-technologies/research-agent-mcp-by-nova-civai
+    description: >-
+      Hosted remote MCP server from CIVAI for multi-step web research turned
+      into a written report with sources. Streamable HTTP; tool discovery is
+      open, tool calls need OAuth 2.1 or a Nova API key. The repository holds
+      the MIT client packaging only; the hosted server is proprietary.
+    category: search-data-extraction
   - github_id: cheetah-trade/orla-cli
     description: >-
       Orla Finance is a back-office and payments automation platform. This MCP
