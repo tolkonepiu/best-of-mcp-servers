@@ -3900,3 +3900,10 @@ projects:
       Revised Romanization of Korean, with an HTTP API and an x402 pay-per-call
       endpoint, running on Cloudflare Pages. No key needed for the MCP tools.
     category: translation-services
+  - github_id: adamsebti/tenured-plugin
+    description: >-
+      Remote Streamable HTTP MCP server and agent skill (asktenured.com/mcp,
+      OAuth 2.1 or API key) giving coding agents ~800-token, dated,
+      quote-verified practitioner playbooks across engineering, design, product,
+      growth, sales, and video. Free tier with 288 public lessons.
+    category: knowledge-and-memory
