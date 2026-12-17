@@ -3856,3 +3856,6 @@ projects:
       supported networks, trade tokens, money market assets, trade volume and
       docs search. The data and docs tools need no API key.
     category: finance-and-fintech
+  - github_id: ApatheticMioz/clawguard
+    description: Zero-dependency security scanner that audits AI agent infrastructure on disk - harness configs, MCP server definitions, and SKILL.md skills - against 26 rules mapped to the 2026 incident record, with CI drift gating and SARIF output.
+    category: security
