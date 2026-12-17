@@ -3729,6 +3729,14 @@ projects:
       Hosted SEO and AI-visibility MCP service with a public MIT client, OAuth
       and per-call pricing.
     category: marketing
+  - github_id: jamesdamonstone/dark-money-mcp
+    description: >-
+      MCP server for Dark Money, a cashback web app, with three tools:
+      list_programs (list cashback programs, optionally by country),
+      get_cashback_link (build a tracked cashback link from a member's public
+      tracking code), and join_dark_money (create a free membership; sends the
+      member's name and email to the Dark Money API).
+    category: finance-and-fintech
   - github_id: wrong-nebula/sculta
     description: >-
       Rust MCP server for headless 3D modeling, geometry inspection and CAD
