@@ -3856,3 +3856,10 @@ projects:
       supported networks, trade tokens, money market assets, trade volume and
       docs search. The data and docs tools need no API key.
     category: finance-and-fintech
+
+  - github_id: xbt916-svg/autosxchange-mcp
+    description: >-
+      Official AutosXchange MCP server for 2M+ live US, UK, and France car and
+      motorcycle listings, VIN price-drop history, itemized OTD quotes, and
+      24,000+ local dealership AI agents.
+    category: travel-and-transportation
