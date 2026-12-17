@@ -3894,3 +3894,9 @@ projects:
       analysis, curation, and gift-note tools are paid via Stripe passes or Base
       Mainnet USDC.
     category: other-tools-and-integrations
+  - github_id: GeunwooH/korean-romanize
+    description: >-
+      Remote MCP server (Streamable HTTP) that converts Korean Hangul text to
+      Revised Romanization of Korean, with an HTTP API and an x402 pay-per-call
+      endpoint, running on Cloudflare Pages. No key needed for the MCP tools.
+    category: translation-services
