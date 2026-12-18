@@ -12,6 +12,9 @@ jobs:
     if: >-
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.event == 'pull_request'
+    concurrency:
+      group: ${{ github.workflow }}-${{ github.event.workflow_run.head_sha }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     permissions:
       actions: read
@@ -35,7 +38,7 @@ jobs:
           HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
         run: |
           numbers=$(gh api --paginate "repos/$GH_REPO/pulls?state=open&per_page=100" \
-            --jq ".[] | select(.state == \"open\" and .draft == false and
+            --jq ".[] | select(.state == \"open\" and .draft == false and .auto_merge == null and
               .head.sha == \"$HEAD_SHA\" and .base.repo.full_name == \"$GH_REPO\") | .number")
           for number in $numbers; do
             eligible=$(gh api --paginate "repos/$GH_REPO/pulls/$number/files?per_page=100" \
