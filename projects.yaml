@@ -3916,3 +3916,10 @@ projects:
       quote-verified practitioner playbooks across engineering, design, product,
       growth, sales, and video. Free tier with 288 public lessons.
     category: knowledge-and-memory
+  - github_id: x0doit/claude-codex-mcp
+    description: >-
+      Local stdio bridge from Claude Code, Claude Desktop or any MCP client to
+      the OpenAI Codex desktop app on Windows: image generation and edits with
+      verified transparency, GIF/APNG animations, second opinions and delegated
+      tasks through your ChatGPT account, no API key. Node.js, zero dependencies.
+    category: multimedia-process
