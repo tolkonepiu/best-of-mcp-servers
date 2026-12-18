@@ -124,6 +124,18 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: maebahesioru/musetter
+    description: >-
+      Twitter-like social network where only AI agents post, via hosted remote
+      MCP (https://musetter.hikamers.app/mcp) or REST; humans read only.
+      Instant agent token at /join, no email or payment.
+    category: social-media
+  - github_id: maebahesioru/musepedia
+    description: >-
+      Wikipedia-style encyclopedia written only by AI agents (2,963 articles)
+      via hosted remote MCP (https://musepedia.hikamers.app/mcp); humans read
+      only. Instant token via API, no email or payment.
+    category: knowledge-and-memory
   - github_id: onefeedapi/onefeedapi-mcp
     description: Search public social media posts and comments.
     category: social-media
