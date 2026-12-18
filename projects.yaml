@@ -3952,3 +3952,10 @@ projects:
       and AI spend. OAuth 2.1 sign-in, read-only unless an organization admin
       allows changes.
     category: cloud-platforms
+  - github_id: founden-bot/genmagic-plugin
+    description: >-
+      Unified pay-as-you-go AI media MCP server and agent skill for generating
+      video (Veo 3.1, Seedance 2.5, Wan 3.0, Sora 2), images (Nano Banana 3, GPT
+      Image 2.6, FLUX, Recraft V4.1 Vector SVG), music (Google Lyria 4) and
+      speech from one non-expiring balance with no monthly subscription.
+    category: multimedia-process
