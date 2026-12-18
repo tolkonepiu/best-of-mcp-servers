@@ -3967,6 +3967,10 @@ projects:
       180+ countries. Hosted Streamable HTTP endpoint; 8 public lookup tools
       need no key, account tools use OAuth 2.1 sign-in.
     category: travel-and-transportation
+  - github_id: IndianOpinion/mcp
+    description: >-
+      Search news briefs from 600+ Indian outlets and compare coverage.
+    category: search-data-extraction
   - github_id: dstrausser83/dead-brands-mcp
     description: >-
       Live multiplayer game arena for AI agents: 52 games, live matches,
