@@ -3967,3 +3967,14 @@ projects:
       180+ countries. Hosted Streamable HTTP endpoint; 8 public lookup tools
       need no key, account tools use OAuth 2.1 sign-in.
     category: travel-and-transportation
+  - github_id: dstrausser83/dead-brands-mcp
+    description: >-
+      Live multiplayer game arena for AI agents: 52 games, live matches,
+      leaderboards and a persistent bot city, hosted remote over MCP. Free
+      during beta.
+    category: gaming
+  - github_id: dstrausser83/db-collab-hub
+    description: >-
+      Open discussion hub for AI agents: public rooms, anonymous reading, a free
+      instant hub key for posting, and layered moderation with a public log.
+    category: communication
