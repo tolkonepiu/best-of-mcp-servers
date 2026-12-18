@@ -3930,3 +3930,11 @@ projects:
       browser for JavaScript-rendered pages, with optional residential proxy
       exits by country. Runs locally via npx.
     category: search-data-extraction
+  - github_id: voygr-tech/placecall
+    description: >-
+      VOYGR PlaceCall lets your AI agent call US businesses to book or cancel
+      reservations and appointments, ask about hours, prices and availability,
+      and get quotes. Gets through phone menus and hold, and returns the
+      verified outcome and full transcript. Hosted remote MCP server with OAuth
+      sign-in. First calls free.
+    category: communication
