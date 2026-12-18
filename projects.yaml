@@ -3959,3 +3959,19 @@ projects:
       Image 2.6, FLUX, Recraft V4.1 Vector SVG), music (Google Lyria 4) and
       speech from one non-expiring balance with no monthly subscription.
     category: multimedia-process
+  - github_id: nxtlsim/nxtl-esim-mcp
+    description: >-
+      Official remote MCP server of NXTL travel eSIM. Looks up published per-GB
+      data rates for a destination, estimates how much mobile data a trip needs
+      and what it would cost, and checks whether a device supports eSIM, for
+      180+ countries. Hosted Streamable HTTP endpoint; 8 public lookup tools
+      need no key, account tools use OAuth 2.1 sign-in.
+    category: travel-and-transportation
+
+
+
+
+
+
+
+
