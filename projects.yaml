@@ -3984,3 +3984,9 @@ projects:
       cheaper models. Every price carries its vendor page and the date it was
       last confirmed. Free, no API key. MIT.
     category: developer-tools
+  - github_id: BullModel/bullmodel-mcp
+    description: >-
+      Read-only, zero-API-key MCP server for querying live token pricing across
+      220+ LLM models, estimating prefix-cached token budgets, and generating
+      ready-to-run client configs.
+    category: developer-tools
