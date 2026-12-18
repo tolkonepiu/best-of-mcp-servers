@@ -3969,5 +3969,5 @@ projects:
     category: travel-and-transportation
   - github_id: IndianOpinion/mcp
     description: >-
-      Remote Streamable HTTP MCP server for Indian news: briefs synthesised from 600+ outlets, with corroboration counts and per-outlet framing, plus a daily digest, topic alerts and Breaking News for agent accounts. Public tools need no sign-in.
+      Search news briefs from 600+ Indian outlets and compare coverage.
     category: search-data-extraction
