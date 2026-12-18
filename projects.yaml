@@ -3938,3 +3938,10 @@ projects:
       verified outcome and full transcript. Hosted remote MCP server with OAuth
       sign-in. First calls free.
     category: communication
+  - github_id: quickads-ai/quickads-mcp
+    description: >-
+      Hosted MCP servers and agent skills for ad research and ad creation.
+      Search ads brands run on Meta, TikTok, YouTube, Google and LinkedIn, find
+      competitors, get ad transcripts, and make image and video ads. OAuth
+      sign-in.
+    category: marketing
