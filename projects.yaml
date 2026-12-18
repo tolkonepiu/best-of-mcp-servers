@@ -3945,3 +3945,10 @@ projects:
       competitors, get ad transcripts, and make image and video ads. OAuth
       sign-in.
     category: marketing
+  - github_id: zopdev/mcp
+    description: >-
+      Official hosted MCP server of zopdev for AWS, GCP, Azure and Kubernetes:
+      cloud cost and savings, start and stop schedules, budgets, service deploys
+      and AI spend. OAuth 2.1 sign-in, read-only unless an organization admin
+      allows changes.
+    category: cloud-platforms
