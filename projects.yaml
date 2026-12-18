@@ -3984,3 +3984,10 @@ projects:
       cheaper models. Every price carries its vendor page and the date it was
       last confirmed. Free, no API key. MIT.
     category: developer-tools
+  - github_id: alexgurrao/leilao-de-imoveis-brasil-mcp
+    description: >-
+      Hosted remote MCP server to search real properties up for auction
+      across Brazil with current bid, appraisal, discount, closing date and
+      official auctioneer or bank link. 5 read-only tools, Streamable HTTP,
+      no login or API key.
+    category: aggregators
