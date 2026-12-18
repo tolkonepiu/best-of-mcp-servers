@@ -3789,6 +3789,12 @@ projects:
       code, or match a HEX color to the closest paint in 39 brands and RAL
       Classic, ranked by CIEDE2000.
     category: architecture-and-design
+  - github_id: oim-media/mcp
+    description: >-
+      Design MCP server for OIM: agents build layered, interactive graphics
+      where text stays editable and every language lives in one file, with
+      previews and export as .oim.png.
+    category: architecture-and-design
   - github_id: snenenenenenene/stadiq-mcp-server
     description: >-
       Road works, De Lijn transit disruptions, IRCELINE air quality and
