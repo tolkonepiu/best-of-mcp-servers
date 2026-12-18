@@ -3930,3 +3930,11 @@ projects:
       browser for JavaScript-rendered pages, with optional residential proxy
       exits by country. Runs locally via npx.
     category: search-data-extraction
+  - github_id: Codehagen/mimon-agent
+    description: >-
+      Plugin and skill for Mimon's hosted MCP server (Streamable HTTP, OAuth
+      2.1, no API key) for coordinated Creator launches for software on X.
+      Brands follow their launches, results and Creators and set up launches;
+      Creators see their offers, posts and earnings. Never moves money, posts
+      to X or writes a Creator's post.
+    category: marketing
