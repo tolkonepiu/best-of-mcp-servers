@@ -3952,3 +3952,6 @@ projects:
       and AI spend. OAuth 2.1 sign-in, read-only unless an organization admin
       allows changes.
     category: cloud-platforms
+  - github_id: 402panel/402panel-mcp
+    description: Hosted MCP server for wholesale social media services on 9 platforms, paid per order in USDC on Base via x402.
+    category: social-media
