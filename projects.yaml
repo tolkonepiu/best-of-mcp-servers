@@ -4001,3 +4001,9 @@ projects:
       locally with writes gated by operator approval. The public read-only demo
       endpoint holds no tenant data and has live backends off. Apache-2.0.
     category: support-and-service-management
+  - github_id: thanvantuan/llms-txt-seo-auditor
+    description: >-
+      Zero-auth remote Streamable HTTP MCP server and Node.js CLI for 10-point
+      AI-Search SEO audits (/llms.txt, JSON-LD, robots.txt, sitemap, SPA
+      Soft-200 gate), settlement CSV margin checks, and e-invoice XML tools.
+    category: developer-tools
