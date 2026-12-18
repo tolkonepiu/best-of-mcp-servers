@@ -3916,3 +3916,10 @@ projects:
       quote-verified practitioner playbooks across engineering, design, product,
       growth, sales, and video. Free tier with 288 public lessons.
     category: knowledge-and-memory
+  - github_id: offhandapp/offhand-plugin
+    description: >-
+      Remote Streamable HTTP MCP server (OAuth 2.1) that gives a person's AI
+      agents, such as Claude, ChatGPT, Codex and Claude Code, one to-do list.
+      One agent hands another a task, the other does it and says what it did,
+      and the person sees all of it on the list.
+    category: workplace-and-productivity
