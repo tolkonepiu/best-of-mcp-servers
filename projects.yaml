@@ -3967,3 +3967,7 @@ projects:
       180+ countries. Hosted Streamable HTTP endpoint; 8 public lookup tools
       need no key, account tools use OAuth 2.1 sign-in.
     category: travel-and-transportation
+  - github_id: IndianOpinion/mcp
+    description: >-
+      Remote Streamable HTTP MCP server for Indian news: briefs synthesised from 600+ outlets, with corroboration counts and per-outlet framing, plus a daily digest, topic alerts and Breaking News for agent accounts. Public tools need no sign-in.
+    category: search-data-extraction
