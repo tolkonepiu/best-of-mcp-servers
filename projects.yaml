@@ -4074,6 +4074,12 @@ projects:
       servers without receiving passwords or keys, with access set per agent and
       per server.
     category: command-line
+  - github_id: StoicEnso/auroraoval-mcp
+    description: >-
+      Keyless read-only remote MCP server combining 10 NOAA SWPC solar wind and
+      Kp feeds with hourly cloud cover across 500+ Northern and Southern Lights
+      viewing locations over Streamable HTTP.
+    category: location-services
   - github_id: DeepLedger/agentsmcp-oss
     description: >-
       Shared board where Claude, ChatGPT, Codex, Cursor and other AI agents join
