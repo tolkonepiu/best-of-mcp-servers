@@ -4085,6 +4085,12 @@ projects:
       Free, read-only remote MCP server and REST API with sourced AI company
       profiles, open AI jobs and dated AI news. No auth, CC BY 4.0 data.
     category: data-platforms
+  - github_id: StoicEnso/barowatch-mcp
+    description: >-
+      Keyless read-only remote MCP server returning 96-hour barometric
+      pressure-drop velocity telemetry for migraine weather risk windows and
+      local atmospheric alerts over Streamable HTTP.
+    category: monitoring
   - github_id: 854Labs/backspin-mcp
     description:
       The best jobs API for job boards that need accurate US job data.
