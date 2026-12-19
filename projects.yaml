@@ -4050,3 +4050,38 @@ projects:
       Open-source ERP and CRM with an MCP server. Oryh records orders, stock,
       and shipments. Agents apply business rules written in plain language.
     category: workplace-and-productivity
+  - github_id: PeacekeeperMCP/cyberstory-ai-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for drafting, styling, revising, and
+      publishing interactive CyberStory AI fiction with OAuth 2.1.
+    category: art-and-culture
+  - github_id: PeacekeeperMCP/tunesizzle-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for AI song and music video generation
+      and catalog browsing on TuneSizzle with OAuth 2.1.
+    category: multimedia-process
+  - github_id: PeacekeeperMCP/rpg-ai-selfie-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for creating face-locked fantasy RPG
+      character portraits and managing selfie pools with OAuth 2.1.
+    category: art-and-culture
+  - github_id: PeacekeeperMCP/gridrocket-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for provisioning, inspecting, and
+      managing cloud AI agent servers on GridRocket with OAuth 2.1.
+    category: cloud-platforms
+  - github_id: PeacekeeperMCP/gridrocket-relay-mcp
+    description: >-
+      Remote Streamable HTTP MCP server bridging AI coding assistants to local
+      Delphi and Free Pascal compilers over a relay.
+    category: developer-tools
+  - github_id: PeacekeeperMCP/ion7-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for building, previewing, and publishing
+      Object Pascal and PHP web apps with ion7 and OAuth 2.1.
+    category: coding-agents
+  - github_id: PeacekeeperMCP/pulado-arcade-studio-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for building, modding, play-testing, and
+      publishing HTML5 arcade games on Pulado with OAuth 2.1.
+    category: gaming
