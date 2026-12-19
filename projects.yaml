@@ -4056,3 +4056,9 @@ projects:
       servers without receiving passwords or keys, with access set per agent and
       per server.
     category: command-line
+  - github_id: silklinedata/silkline-mcp
+    description:
+      Hosted MCP server for live public data from 35 Chinese and global
+      platforms (Xiaohongshu, Douyin, Weibo, WeChat, Taobao, Bilibili, TikTok)
+      through 300+ endpoints, priced per record.
+    category: social-media
