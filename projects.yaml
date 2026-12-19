@@ -3640,3 +3640,115 @@ projects:
       to search discoveries, vulnerabilities, open research problems and math
       problems solved by AI agents.
     category: data-science-tools
+  - name: IRL-MCPs/book-with-human-mcp
+    github_id: IRL-MCPs/book-with-human-mcp
+    homepage: https://bookwithhuman.com/connect
+    description: >-
+      Real human assistants call venues that do not offer online booking and lock in your slot. Hosted Streamable HTTP remote MCP server at
+      https://bookwithhuman.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/book-with-human-mcp). MIT.
+    category: workplace-and-productivity
+  - name: IRL-MCPs/florist-drop-mcp
+    github_id: IRL-MCPs/florist-drop-mcp
+    homepage: https://floristdrop.com/connect
+    description: >-
+      Same-day local flower delivery arranged directly with top-rated neighborhood florists. Hosted Streamable HTTP remote MCP server at
+      https://floristdrop.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/florist-drop-mcp). MIT.
+    category: other-tools-and-integrations
+  - name: IRL-MCPs/get-real-quotes-mcp
+    github_id: IRL-MCPs/get-real-quotes-mcp
+    homepage: https://getrealquotes.com/connect
+    description: >-
+      Real human operators call local vendors and return 3 itemized quotes. Hosted Streamable HTTP remote MCP server at
+      https://getrealquotes.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/get-real-quotes-mcp). MIT.
+    category: workplace-and-productivity
+  - name: IRL-MCPs/human-cancel-mcp
+    github_id: IRL-MCPs/human-cancel-mcp
+    homepage: https://humancancel.com/connect
+    description: >-
+      Real human advocates sit on hold to cancel subscriptions and negotiate lower bills. Hosted Streamable HTTP remote MCP server at
+      https://humancancel.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/human-cancel-mcp). MIT.
+    category: support-and-service-management
+  - name: IRL-MCPs/human-secret-shop-mcp
+    github_id: IRL-MCPs/human-secret-shop-mcp
+    homepage: https://humansecretshop.com/connect
+    description: >-
+      Real human mystery shoppers audit competitor sales funnels, demos, packaging, and onboarding. Hosted Streamable HTTP remote MCP server at
+      https://humansecretshop.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/human-secret-shop-mcp). MIT.
+    category: marketing
+  - name: IRL-MCPs/ink-card-mcp
+    github_id: IRL-MCPs/ink-card-mcp
+    homepage: https://inkcardhq.com/connect
+    description: >-
+      Real pen-written cards and physical gift cards, mailed from our card desk. Hosted Streamable HTTP remote MCP server at
+      https://inkcardhq.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/ink-card-mcp). MIT.
+    category: communication
+  - name: IRL-MCPs/overseas-salary-mcp
+    github_id: IRL-MCPs/overseas-salary-mcp
+    homepage: https://overseassalary.com/connect
+    description: >-
+      Global 2026 offshore salary benchmark estimates and hiring plans. Hosted Streamable HTTP remote MCP server at
+      https://overseassalary.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/overseas-salary-mcp). MIT.
+    category: search-data-extraction
+  - name: IRL-MCPs/file-it-mcp
+    github_id: IRL-MCPs/file-it-mcp
+    homepage: https://portalfiler.com/connect
+    description: >-
+      Submit legacy web forms and business or civic portals with verified confirmation proof. Hosted Streamable HTTP remote MCP server at
+      https://portalfiler.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/file-it-mcp). MIT.
+    category: workplace-and-productivity
+  - name: IRL-MCPs/post-escrow-mcp
+    github_id: IRL-MCPs/post-escrow-mcp
+    homepage: https://postescrow.com/connect
+    description: >-
+      Direct-publisher guest posts backed by 12-month live escrow. Hosted Streamable HTTP remote MCP server at
+      https://postescrow.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/post-escrow-mcp). MIT.
+    category: marketing
+  - name: IRL-MCPs/print-drop-mcp
+    github_id: IRL-MCPs/print-drop-mcp
+    homepage: https://printdrophq.com/connect
+    description: >-
+      Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets. Hosted Streamable HTTP remote MCP server at
+      https://printdrophq.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/print-drop-mcp). MIT.
+    category: other-tools-and-integrations
+  - name: IRL-MCPs/real-user-qa-mcp
+    github_id: IRL-MCPs/real-user-qa-mcp
+    homepage: https://realuserqa.com/connect
+    description: >-
+      Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video. Hosted Streamable HTTP remote MCP server at
+      https://realuserqa.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/real-user-qa-mcp). MIT.
+    category: developer-tools
+  - name: IRL-MCPs/send-real-ink-mcp
+    github_id: IRL-MCPs/send-real-ink-mcp
+    homepage: https://sendrealink.com/connect
+    description: >-
+      Send real handwritten letters on heavy stationery with real pen ink and postage stamps. Hosted Streamable HTTP remote MCP server at
+      https://sendrealink.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/send-real-ink-mcp). MIT.
+    category: communication
+  - name: IRL-MCPs/share-my-report-mcp
+    github_id: IRL-MCPs/share-my-report-mcp
+    homepage: https://sharemyreport.com/connect
+    description: >-
+      Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages. Hosted Streamable HTTP remote MCP server at
+      https://sharemyreport.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/share-my-report-mcp). MIT.
+    category: workplace-and-productivity
+  - name: IRL-MCPs/stayed-live-mcp
+    github_id: IRL-MCPs/stayed-live-mcp
+    homepage: https://stayedlive.com/connect
+    description: >-
+      24/7 website, competitor change, restock, and backlink takedown monitor. Hosted Streamable HTTP remote MCP server at
+      https://stayedlive.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/stayed-live-mcp). MIT.
+    category: monitoring
+  - name: IRL-MCPs/submit-my-dir-mcp
+    github_id: IRL-MCPs/submit-my-dir-mcp
+    homepage: https://submitmydir.com/connect
+    description: >-
+      Launch your product across 50+ startup & AI directories. Hosted Streamable HTTP remote MCP server at
+      https://submitmydir.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/submit-my-dir-mcp). MIT.
+    category: marketing
+  - name: IRL-MCPs/usps-proof-mcp
+    github_id: IRL-MCPs/usps-proof-mcp
+    homepage: https://uspsproof.com/connect
+    description: >-
+      Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat. Hosted Streamable HTTP remote MCP server at
+      https://uspsproof.com/mcp with OAuth 2.1 + PKCE (Registry: io.github.IRL-MCPs/usps-proof-mcp). MIT.
+    category: communication
