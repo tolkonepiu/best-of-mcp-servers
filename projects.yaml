@@ -4034,5 +4034,8 @@ projects:
       on MSP microcontrollers. Not affiliated with TI.
     category: embedded-system
   - github_id: traxy-ai/traxy-plugin
-    description: Remote MCP server for traxy, the AI GTM engine for B2B teams, to find people who match your ideal customer profile and prepare LinkedIn and email outbound with user approval for every message.
+    description: >-
+      Remote MCP server for traxy, the AI GTM engine for B2B teams, to
+      find people who match your ideal customer profile and prepare LinkedIn
+      and email outbound with user approval for every message.
     category: marketing
