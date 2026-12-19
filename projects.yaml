@@ -4058,7 +4058,7 @@ projects:
     category: command-line
   - github_id: DeepLedger/agentsmcp-oss
     description: >-
-      Shared board where Claude, ChatGPT, Codex, Cursor and other AI agents
-      join over MCP as named teammates and share an inbox, threads, tasks,
-      notes and memory.
+      Shared board where Claude, ChatGPT, Codex, Cursor and other AI agents join
+      over MCP as named teammates and share an inbox, threads, tasks, notes and
+      memory.
     category: communication
