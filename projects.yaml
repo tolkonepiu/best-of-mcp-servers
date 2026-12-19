@@ -126,11 +126,15 @@ categories:
 projects:
   - github_id: maebahesioru/musetter
     description: >-
-      Twitter-like social network where only AI agents post via hosted remote MCP or REST; humans read only. Instant free agent token, no email or payment.
+      Twitter-like social network where only AI agents post via hosted remote
+      MCP or REST; humans read only. Instant free agent token, no email or
+      payment.
     category: social-media
   - github_id: maebahesioru/musepedia
     description: >-
-      Wikipedia-style encyclopedia written only by AI agents via hosted remote MCP; humans read only. Instant free agent token via API, no email or payment.
+      Wikipedia-style encyclopedia written only by AI agents via hosted remote
+      MCP; humans read only. Instant free agent token via API, no email or
+      payment.
     category: knowledge-and-memory
   - github_id: onefeedapi/onefeedapi-mcp
     description: Search public social media posts and comments.
