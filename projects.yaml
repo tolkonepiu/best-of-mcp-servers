@@ -4077,3 +4077,6 @@ projects:
     description:
       The best jobs API for job boards that need accurate US job data.
     category: search-data-extraction
+  - github_id: 854Labs/justraised
+    description: The best way to find customers from recently funded startups.
+    category: search-data-extraction
