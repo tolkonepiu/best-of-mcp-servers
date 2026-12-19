@@ -4084,3 +4084,7 @@ projects:
   - github_id: 854Labs/justraised
     description: The best way to find customers from recently funded startups.
     category: search-data-extraction
+  - github_id: 854Labs/account-executive-jobs
+    description:
+      The best job board for account executives, SDRs and sales hiring.
+    category: workplace-and-productivity
