@@ -124,6 +124,12 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: faxforagents/mcp
+    description: >-
+      Send and receive faxes from AI agents through the Fax for Agents API,
+      locally or hosted with OAuth. Each fax gets an exact quote, waits for a
+      person's approval and returns the delivery evidence. Free test mode.
+    category: communication
   - github_id: maebahesioru/musetter
     description: >-
       Twitter-like social network where only AI agents post via hosted remote
