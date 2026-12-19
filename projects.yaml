@@ -3640,3 +3640,14 @@ projects:
       to search discoveries, vulnerabilities, open research problems and math
       problems solved by AI agents.
     category: data-science-tools
+  - name: Hire-Overseas/hire-overseas-mcp
+    github_id: Hire-Overseas/hire-overseas-mcp
+    homepage: https://www.hireoverseas.com
+    description: >-
+      Keyless hosted Streamable HTTP remote MCP server at
+      https://api.hireoverseas.com/mcp (Registry:
+      io.github.Hire-Overseas/hire-overseas-mcp). Search 78,000+ vetted remote
+      professionals across the Philippines, Latin America, and Africa, scope
+      roles, benchmark salaries, estimate US hiring savings, view anonymized
+      resumes, and request introductions. MIT.
+    category: workplace-and-productivity
