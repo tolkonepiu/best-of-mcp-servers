@@ -11,7 +11,7 @@ jobs:
       - name: ⤵️ Check out code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: 🚀 Run yamllint
-        uses: reviewdog/action-yamllint@c2f70e76ff679ce6e071b134b5f4979678951fad # v1.26.3
+        uses: reviewdog/action-yamllint@884438037f62a3a1f821cb725a50a08e1e1af9b0 # v1.26.4
         with:
           yamllint_flags: "projects.yaml"
           reporter: github-pr-review
