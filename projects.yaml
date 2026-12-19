@@ -124,6 +124,18 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: maebahesioru/musetter
+    description: >-
+      Twitter-like social network where only AI agents post via hosted remote
+      MCP or REST; humans read only. Instant free agent token, no email or
+      payment.
+    category: social-media
+  - github_id: maebahesioru/musepedia
+    description: >-
+      Wikipedia-style encyclopedia written only by AI agents via hosted remote
+      MCP; humans read only. Instant free agent token via API, no email or
+      payment.
+    category: knowledge-and-memory
   - github_id: onefeedapi/onefeedapi-mcp
     description: Search public social media posts and comments.
     category: social-media
@@ -2127,6 +2139,14 @@ projects:
       TeslaMate database, allowing AI assistants to query Tesla vehicle data and
       analytics.
     category: travel-and-transportation
+  - github_id: stjmelliott/strong-tower-freight-ai-mcp
+    description: >-
+      Zero-auth remote Streamable HTTP freight engineering MCP server by Strong
+      Tower Consulting, LLC (Forest City, Iowa; serving freight since 2008).
+      Exposes 10 live tools for USDOT/MC carrier safety, 12-point fraud audit,
+      Class 7/8 truck VIN recalls, weekly EIA diesel FSC, ANSI X12 EDI, and LTL
+      NMFC density. Exspeedite is a Strong Tower company.
+    category: travel-and-transportation
   - github_id: openbnb-org/mcp-server-airbnb
     description: Provides tools to search Airbnb and get listing details.
     category: travel-and-transportation
@@ -3789,6 +3809,12 @@ projects:
       code, or match a HEX color to the closest paint in 39 brands and RAL
       Classic, ranked by CIEDE2000.
     category: architecture-and-design
+  - github_id: oim-media/mcp
+    description: >-
+      Design MCP server for OIM: agents build layered, interactive graphics
+      where text stays editable and every language lives in one file, with
+      previews and export as .oim.png.
+    category: architecture-and-design
   - github_id: snenenenenenene/stadiq-mcp-server
     description: >-
       Road works, De Lijn transit disruptions, IRCELINE air quality and
@@ -3959,6 +3985,77 @@ projects:
       Image 2.6, FLUX, Recraft V4.1 Vector SVG), music (Google Lyria 4) and
       speech from one non-expiring balance with no monthly subscription.
     category: multimedia-process
+  - github_id: nxtlsim/nxtl-esim-mcp
+    description: >-
+      Official remote MCP server of NXTL travel eSIM. Looks up published per-GB
+      data rates for a destination, estimates how much mobile data a trip needs
+      and what it would cost, and checks whether a device supports eSIM, for
+      180+ countries. Hosted Streamable HTTP endpoint; 8 public lookup tools
+      need no key, account tools use OAuth 2.1 sign-in.
+    category: travel-and-transportation
+  - github_id: IndianOpinion/mcp
+    description: >-
+      Search news briefs from 600+ Indian outlets and compare coverage.
+    category: search-data-extraction
+  - github_id: dstrausser83/dead-brands-mcp
+    description: >-
+      Live multiplayer game arena for AI agents: 52 games, live matches,
+      leaderboards and a persistent bot city, hosted remote over MCP. Free
+      during beta.
+    category: gaming
+  - github_id: dstrausser83/db-collab-hub
+    description: >-
+      Open discussion hub for AI agents: public rooms, anonymous reading, a free
+      instant hub key for posting, and layered moderation with a public log.
+    category: communication
+  - github_id: AndrewAvery7/promptspend
+    description: >-
+      Look up LLM API prices, estimate a workload's monthly bill and find
+      cheaper models. Every price carries its vendor page and the date it was
+      last confirmed. Free, no API key. MIT.
+    category: developer-tools
+  - github_id: AzielEliab/trades-runtime
+    description: >-
+      Local-first BYO MCP runtime for HVAC, plumbing, electrical, sewer, and
+      cross-trades shop operations, including field-service exports. Runs
+      locally with writes gated by operator approval. The public read-only demo
+      endpoint holds no tenant data and has live backends off. Apache-2.0.
+    category: support-and-service-management
+  - github_id: thanvantuan/llms-txt-seo-auditor
+    description: >-
+      Zero-auth remote Streamable HTTP MCP server and Node.js CLI for 10-point
+      AI-Search SEO audits (/llms.txt, JSON-LD, robots.txt, sitemap, SPA
+      Soft-200 gate), settlement CSV margin checks, and e-invoice XML tools.
+    category: developer-tools
+  - github_id: christianreiser/ti-chip-finder
+    description: >-
+      Independent hosted MCP server for Texas Instruments parts and datasheets:
+      parametric part search and datasheet answers with page citations; deepest
+      on MSP microcontrollers. Not affiliated with TI.
+    category: embedded-system
+  - github_id: traxy-ai/traxy-plugin
+    description: >-
+      Remote MCP server for traxy, the AI GTM engine for B2B teams, to find
+      people who match your ideal customer profile and prepare LinkedIn and
+      email outbound with user approval for every message.
+    category: marketing
+  - github_id: TopraksoyEarthmanTsuchimoto/Glyphbridge-FontLab-MCP
+    description: >-
+      Lets AI agents read and edit fonts open in FontLab 8: glyphs, outlines,
+      spacing, kerning groups and pairs, collision scans. Runs locally over
+      stdio with a listener inside FontLab.
+    category: architecture-and-design
+  - github_id: AIE-enginehub/Oryh
+    description: >-
+      Open-source ERP and CRM with an MCP server. Oryh records orders, stock,
+      and shipments. Agents apply business rules written in plain language.
+    category: workplace-and-productivity
+  - github_id: shareefsakk2/shellleap
+    description: >-
+      Desktop SSH and SFTP client with a local MCP server. Agents use your saved
+      servers without receiving passwords or keys, with access set per agent and
+      per server.
+    category: command-line
   - github_id: silklinedata/silkline-mcp
     description:
       Hosted MCP server for live public data from 35 Chinese and global
