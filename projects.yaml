@@ -1931,6 +1931,12 @@ projects:
       output for prompt injection, and audits agent configs and MCP servers.
       MIT, runs on your machine, no account.
     category: security
+  - github_id: lazarus426666/toolshield-audit
+    description: >-
+      Free security scanner for MCP servers: audits MCP tool definitions and
+      descriptions for tool-poisoning and prompt-injection risk, and scans
+      GitHub repositories, GitHub Actions workflows and Dockerfiles.
+    category: security
   - github_id: akshay-bhanderi/trustedmcp.io-mcp
     description: >-
       Look up an A-D grade from public signals for any MCP server, check every
