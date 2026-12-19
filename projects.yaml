@@ -4045,3 +4045,8 @@ projects:
       spacing, kerning groups and pairs, collision scans. Runs locally over
       stdio with a listener inside FontLab.
     category: architecture-and-design
+  - github_id: AIE-enginehub/Oryh
+    description: >-
+      Open-source ERP and CRM with an MCP server. Oryh records orders, stock,
+      and shipments. Agents apply business rules written in plain language.
+    category: workplace-and-productivity
