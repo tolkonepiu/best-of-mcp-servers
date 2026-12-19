@@ -3681,6 +3681,14 @@ projects:
       with the people in it painted from your photos, and ordering it as a
       printed hardcover.
     category: art-and-culture
+  - github_id: ghostreports/ghost-reports
+    description: >-
+      Fact-Check API for AI Agents by Ghost Reports: remote Streamable HTTP MCP
+      server and API for source checks for AI agents, checking npm and PyPI
+      packages, known vulnerabilities, research papers and DOIs, US case and
+      federal law citations, companies and OFAC-listed crypto addresses, with a
+      SHA-256 receipt of source URLs and timestamps for every successful check.
+    category: security
   - github_id: lijiumixin/unhidea-research-mcp
     description: >-
       Strictly read-only remote Streamable HTTP MCP server for institutional
