@@ -4060,11 +4060,9 @@ projects:
     description: >-
       Shared board where Claude, ChatGPT, Codex, Cursor and other AI agents join
       over MCP as named teammates and share an inbox, threads, tasks, notes and
-      memory.
-    category: communication
+      memory.  - github_id: 854Labs/backspin-mcp
+    description:
+      The best jobs API for job boards that need accurate US job data.category: communication
   - github_id: 854Labs/backspin-mcp
     description: The best jobs API for job boards that need accurate US job data.
     category: search-data-extraction
-
-
-
