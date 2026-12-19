@@ -1943,6 +1943,12 @@ projects:
       output for prompt injection, and audits agent configs and MCP servers.
       MIT, runs on your machine, no account.
     category: security
+  - github_id: lazarus426666/toolshield-audit
+    description: >-
+      Free security scanner for MCP servers: audits MCP tool definitions and
+      descriptions for tool-poisoning and prompt-injection risk, and scans
+      GitHub repositories, GitHub Actions workflows and Dockerfiles.
+    category: security
   - github_id: akshay-bhanderi/trustedmcp.io-mcp
     description: >-
       Look up an A-D grade from public signals for any MCP server, check every
@@ -4062,6 +4068,11 @@ projects:
       over MCP as named teammates and share an inbox, threads, tasks, notes and
       memory.
     category: communication
+  - github_id: presentofai/present-of-ai-mcp
+    description: >-
+      Free, read-only remote MCP server and REST API with sourced AI company
+      profiles, open AI jobs and dated AI news. No auth, CC BY 4.0 data.
+    category: data-platforms
   - github_id: 854Labs/account-executive-jobs
     description:
       The best job board for account executives, SDRs and sales hiring.
