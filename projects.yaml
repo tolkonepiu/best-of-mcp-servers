@@ -4027,3 +4027,9 @@ projects:
       AI-Search SEO audits (/llms.txt, JSON-LD, robots.txt, sitemap, SPA
       Soft-200 gate), settlement CSV margin checks, and e-invoice XML tools.
     category: developer-tools
+  - github_id: christianreiser/ti-chip-finder
+    description: >-
+      Independent hosted MCP server for Texas Instruments parts and datasheets:
+      parametric part search and datasheet answers with page citations; deepest
+      on MSP microcontrollers. Not affiliated with TI.
+    category: embedded-system
