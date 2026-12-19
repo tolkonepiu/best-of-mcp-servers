@@ -2139,6 +2139,14 @@ projects:
       TeslaMate database, allowing AI assistants to query Tesla vehicle data and
       analytics.
     category: travel-and-transportation
+  - github_id: stjmelliott/strong-tower-freight-ai-mcp
+    description: >-
+      Zero-auth remote Streamable HTTP freight engineering MCP server by Strong
+      Tower Consulting, LLC (Forest City, Iowa; serving freight since 2008).
+      Exposes 10 live tools for USDOT/MC carrier safety, 12-point fraud audit,
+      Class 7/8 truck VIN recalls, weekly EIA diesel FSC, ANSI X12 EDI, and LTL
+      NMFC density. Exspeedite is a Strong Tower company.
+    category: travel-and-transportation
   - github_id: openbnb-org/mcp-server-airbnb
     description: Provides tools to search Airbnb and get listing details.
     category: travel-and-transportation
