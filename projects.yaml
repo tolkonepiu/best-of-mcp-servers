@@ -4073,6 +4073,10 @@ projects:
       Free, read-only remote MCP server and REST API with sourced AI company
       profiles, open AI jobs and dated AI news. No auth, CC BY 4.0 data.
     category: data-platforms
+  - github_id: 854Labs/backspin-mcp
+    description:
+      The best jobs API for job boards that need accurate US job data.
+    category: search-data-extraction
   - github_id: 854Labs/best-electrician-jobs
     description:
       The best job board for electricians and the best way to hire electricians.
