@@ -4050,3 +4050,9 @@ projects:
       Open-source ERP and CRM with an MCP server. Oryh records orders, stock,
       and shipments. Agents apply business rules written in plain language.
     category: workplace-and-productivity
+  - github_id: shareefsakk2/shellleap
+    description: >-
+      Desktop SSH and SFTP client with a local MCP server. Agents use your saved
+      servers without receiving passwords or keys, with access set per agent and
+      per server.
+    category: command-line
