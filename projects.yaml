@@ -126,7 +126,9 @@ categories:
 projects:
   - github_id: StoicEnso/parcelpermit-mcp
     description: >-
-      Keyless read-only remote MCP server for public U.S. municipal building permit lookups, contractor filing histories, and zoning summaries across 20 major U.S. metros over Streamable HTTP.
+      Keyless read-only remote MCP server for public U.S. municipal building
+      permit lookups, contractor filing histories, and zoning summaries across
+      20 major U.S. metros over Streamable HTTP.
     category: search-data-extraction
   - github_id: faxforagents/mcp
     description: >-
