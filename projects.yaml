@@ -4039,3 +4039,9 @@ projects:
       people who match your ideal customer profile and prepare LinkedIn and
       email outbound with user approval for every message.
     category: marketing
+  - github_id: TopraksoyEarthmanTsuchimoto/Glyphbridge-FontLab-MCP
+    description: >-
+      Lets AI agents read and edit fonts open in FontLab 8: glyphs, outlines,
+      spacing, kerning groups and pairs, collision scans. Runs locally over
+      stdio with a listener inside FontLab.
+    category: architecture-and-design
