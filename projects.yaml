@@ -4073,7 +4073,6 @@ projects:
       Free, read-only remote MCP server and REST API with sourced AI company
       profiles, open AI jobs and dated AI news. No auth, CC BY 4.0 data.
     category: data-platforms
-  - github_id: 854Labs/account-executive-jobs
-    description:
-      The best job board for account executives, SDRs and sales hiring.
-    category: workplace-and-productivity
+  - github_id: 854Labs/justraised
+    description: The best way to find customers from recently funded startups.
+    category: search-data-extraction
