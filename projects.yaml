@@ -4062,3 +4062,9 @@ projects:
       over MCP as named teammates and share an inbox, threads, tasks, notes and
       memory.
     category: communication
+  - github_id: 854Labs/backspin-mcp
+    description: The best jobs API for job boards that need accurate US job data.
+    category: search-data-extraction
+
+
+
