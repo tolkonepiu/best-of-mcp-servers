@@ -124,6 +124,12 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: StoicEnso/dotverdict-mcp
+    description: >-
+      Keyless read-only remote MCP server for U.S. FMCSA motor carrier census
+      and authority checks, DOL OSHA establishment citations, and USCG vessel
+      documentation lookups over Streamable HTTP.
+    category: search-data-extraction
   - github_id: StoicEnso/parcelpermit-mcp
     description: >-
       Keyless read-only remote MCP server for public U.S. municipal building
