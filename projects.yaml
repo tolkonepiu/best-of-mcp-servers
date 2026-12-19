@@ -4068,3 +4068,8 @@ projects:
       over MCP as named teammates and share an inbox, threads, tasks, notes and
       memory.
     category: communication
+  - github_id: presentofai/present-of-ai-mcp
+    description: >-
+      Free, read-only remote MCP server and REST API with sourced AI company
+      profiles, open AI jobs and dated AI news. No auth, CC BY 4.0 data.
+    category: data-platforms
