@@ -4151,3 +4151,11 @@ projects:
       Look up Longevity World Cup standings, compare athletes and flag teams,
       and preview a hypothetical rank over Streamable HTTP.
     category: sports
+  - github_id: x0doit/claude-codex-mcp
+    description: >-
+      Local stdio bridge from Claude Code, Claude Desktop or any MCP client to
+      OpenAI Codex (desktop app or CLI) on Windows, macOS and Linux: image
+      generation and edits with verified transparency, GIF/APNG animations,
+      second opinions and delegated tasks through your ChatGPT account, no API
+      key.
+    category: multimedia-process
