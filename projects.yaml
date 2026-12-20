@@ -3858,6 +3858,15 @@ projects:
       Simulator, macOS VM or Linux desktop for an AI agent to see, tap, type and
       run commands on. Hosted over Streamable HTTP with OAuth.
     category: os-automation
+  - github_id: sanhlaaung006-prog/arena-bridge-rust
+    description: >-
+      Arena Bridge is a token-scoped MCP server (Streamable HTTP, Rust, single
+      binary, ~4 MB RAM) that gives AI agents safe control of the host device
+      they run on: files, shell/background processes, git/patch, ffmpeg media,
+      web/DNS/WHOIS/SSL lookups, SKILL.md skills and plugins — 96 tools.
+      Admin/read-only token scopes, write-root confinement, reversible trash,
+      redacted audit log; Termux/Android-first with a one-paste installer.
+    category: os-automation
   - github_id: ludditenoti-maker/nameio-plugin
     description: >-
       Hosted OAuth 2.1 MCP server (78 tools) and 15 MIT skills for AI visibility
