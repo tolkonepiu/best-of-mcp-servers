@@ -4131,3 +4131,9 @@ projects:
       its principles, spec text and leaderboards over MCP. auth: none; no
       account or API key.
     category: developer-tools
+  - github_id: 0motionguy/pnl-trader-kit
+    description: >-
+      Read-only remote MCP server for crypto trader data: Hyperliquid perps and
+      Solana memecoin traders by name with PnL and positions, trending memecoins
+      and Hyperliquid market stats. Free tools need no key; docs at pnl.social.
+    category: finance-and-fintech
