@@ -4125,3 +4125,9 @@ projects:
     description:
       The best job board for account executives, SDRs and sales hiring.
     category: workplace-and-productivity
+  - github_id: brettdavies/agentnative-site
+    description: >-
+      Scores websites and CLI tools against the agent-native standard and serves
+      its principles, spec text and leaderboards over MCP. auth: none; no
+      account or API key.
+    category: developer-tools
