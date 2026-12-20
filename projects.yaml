@@ -2400,6 +2400,13 @@ projects:
       places, classical poetry sites, dynastic boundaries, city administrative
       genealogies, and historical figure trajectories.
     category: art-and-culture
+  - github_id: move37-com/remynd-mcp
+    description: >-
+      MCP stdio server in the ReMynd desktop app for macOS and Windows that
+      gives Claude Code, Codex, and any MCP client searchable local memory of
+      your screen and calls. Screen history is stored on your computer by
+      default.
+    category: knowledge-and-memory
   - github_id: awdr74100/figwright
     description: >-
       Bidirectional Figma bridge: turn selections into framework-aware code
