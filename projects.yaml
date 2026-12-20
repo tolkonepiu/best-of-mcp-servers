@@ -4151,3 +4151,11 @@ projects:
       Look up Longevity World Cup standings, compare athletes and flag teams,
       and preview a hypothetical rank over Streamable HTTP.
     category: sports
+  - name: xtikapi/xtikapi
+    github_id: xtikapi/xtikapi
+    homepage: https://xtikapi.com/mcp
+    npm_id: "@xtikapi/mcp"
+    pypi_id: xtikapi-mcp
+    description: >-
+      Hosted Streamable HTTP and stdio MCP server for read-only public posts, videos, comments, creators and trends across 19 social platforms (Douyin, Xiaohongshu, WeChat, TikTok, YouTube, X, Instagram, Reddit).
+    category: social-media
