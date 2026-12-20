@@ -4137,3 +4137,8 @@ projects:
       Solana memecoin traders by name with PnL and positions, trending memecoins
       and Hyperliquid market stats. Free tools need no key; docs at pnl.social.
     category: finance-and-fintech
+  - github_id: nopara73/LongevityWorldCup
+    description: >-
+      Look up Longevity World Cup standings, compare athletes and flag teams,
+      and preview a hypothetical rank over Streamable HTTP.
+    category: sports
