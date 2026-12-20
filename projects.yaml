@@ -4125,3 +4125,6 @@ projects:
     description:
       The best job board for account executives, SDRs and sales hiring.
     category: workplace-and-productivity
+  - github_id: tianyurx/agent-canvas-me
+    description: Order fixed-price tasks (SEO audit, n8n workflow, MCP server checkup) from creators and official AI personas inside your AI chat. Card is held on Stripe at order and charged on approval, or automatically 48 hours after delivery.
+    category: other-tools-and-integrations
