@@ -4159,3 +4159,10 @@ projects:
       second opinions and delegated tasks through your ChatGPT account, no API
       key.
     category: multimedia-process
+  - github_id: posttab/posttab-mcp
+    description: >-
+      Local-first social media MCP server and Agent Skills for 11 platforms
+      (X, LinkedIn, Reddit, Substack, Medium, Threads, Bluesky, YouTube Shorts,
+      TikTok, Instagram, Facebook) using real browser tabs. Zero API keys;
+      docs at posttab.app.
+    category: social-media
