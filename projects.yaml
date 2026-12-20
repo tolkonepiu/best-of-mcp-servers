@@ -4166,3 +4166,9 @@ projects:
       TikTok, Instagram, Facebook) using real browser tabs. Zero API keys; docs
       at posttab.app.
     category: social-media
+  - github_id: riceharvest/safeslice-mcp
+    description: >-
+      Hosted Streamable-HTTP MCP server and zero-dependency stdio bridge for
+      verbatim web and docs slicing, GitHub thread collapsing, CI log root-cause
+      extraction, and prompt-injection screening via vitalfew.dev.
+    category: developer-tools
