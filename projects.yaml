@@ -4172,3 +4172,6 @@ projects:
       verbatim web and docs slicing, GitHub thread collapsing, CI log root-cause
       extraction, and prompt-injection screening via vitalfew.dev.
     category: developer-tools
+  - github_id: Joaquincuevas/clarent
+    description: Classic decision methods (ACH, Kepner-Tregoe, TRIZ, control charts) as deterministic MCP tools that score evidence and can refuse it.
+    category: developer-tools
