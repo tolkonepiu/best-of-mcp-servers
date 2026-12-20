@@ -2598,6 +2598,13 @@ projects:
       humans and LLMs both read and write, with optional cloud sync and team
       workspaces.
     category: knowledge-and-memory
+  - github_id: alexgurrao/leilao-de-imoveis-brasil-mcp
+    description: >-
+      Hosted remote MCP server to search real properties up for auction across
+      Brazil with current bid, appraisal, discount, closing date and official
+      auctioneer or bank link. 5 read-only tools, Streamable HTTP, no login or
+      API key.
+    category: aggregators
   - github_id: cdeust/Cortex
     description: >-
       Neuroscience-inspired memory for Claude Code on PostgreSQL/pgvector:
