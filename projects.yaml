@@ -3001,6 +3001,13 @@ projects:
       Hosted MCP server with 217 logistics calculators (CFT, CBM, freight,
       customs duty), India pincode search and transport quote links.
     category: travel-and-transportation
+  - github_id: nagax-k/accounting-harness-plugin
+    description: >-
+      CPA Brain by DeepLedger, the living company brain for CPA firms: an
+      open-source Claude plugin and hosted portal MCP that give Claude the
+      firm's SOPs, client rules, month-end close and schedules on official
+      QuickBooks, Stripe, Ramp and Gusto MCP servers.
+    category: finance-and-fintech
   - github_id: scaff-search/scaff-search
     description: >-
       Free web search for AI agents via remote MCP (Streamable HTTP). No API key
