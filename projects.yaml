@@ -1499,6 +1499,12 @@ projects:
       4 insider filings, Base token verdicts, and quant tools, with pay-per-call
       USDC via x402.
     category: finance-and-fintech
+  - github_id: alexgurrao/achadinho-mcp
+    description: >-
+      Hosted remote MCP server to search and compare real products for sale in
+      Brazil with checked, dated prices, store and official-store purchase link.
+      11 read-only tools, Streamable HTTP, no login or API key.
+    category: search-data-extraction
   - github_id: CoderGamester/mcp-unity
     description:
       MCP Server for Unity3d Game Engine integration for game development
