@@ -4262,3 +4262,9 @@ projects:
       OAuth) and a local stdio package for Taskade projects, tasks, AI agents,
       automations and Taskade Genesis apps. Works on the Free plan.
     category: workplace-and-productivity
+  - github_id: dacrel/mcp
+    description: >-
+      Official French and EU law MCP server covering Legifrance, BOFiP, KALI,
+      Judilibre, CNIL, and EUR-Lex with dated retrieval, citation verification,
+      and version diffs across 35 official sources.
+    category: search-data-extraction
