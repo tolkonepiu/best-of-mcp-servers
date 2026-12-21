@@ -4269,5 +4269,7 @@ projects:
       and version diffs across 35 official sources.
     category: search-data-extraction
   - github_id: IRL-MCPs/florist-drop-mcp
-    description: Remote MCP server for same-day local flower delivery arranged directly with top-rated neighborhood florists.
+    description:
+      Remote MCP server for same-day local flower delivery arranged directly
+      with top-rated neighborhood florists.
     category: other-tools-and-integrations
