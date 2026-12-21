@@ -4268,3 +4268,8 @@ projects:
       Judilibre, CNIL, and EUR-Lex with dated retrieval, citation verification,
       and version diffs across 35 official sources.
     category: search-data-extraction
+  - github_id: IRL-MCPs/overseas-salary-mcp
+    description:
+      Remote MCP server with 2026 offshore salary benchmarks, regional
+      comparisons, and hiring plans.
+    category: search-data-extraction
