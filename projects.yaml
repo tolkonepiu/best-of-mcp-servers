@@ -4284,3 +4284,9 @@ projects:
       Official hosted MetaTrader 4 and 5 MCP server with scoped access,
       idempotent order controls, audit logs and a free sandbox.
     category: finance-and-fintech
+  - github_id: n3n-labs/chartreuse
+    description: >-
+      Chart library for AI agents: profiles your data, suggests one of 218
+      animated chart types by data type, and returns its MIT source; renders
+      to MP4, GIF or PNG.
+    category: data-visualization
