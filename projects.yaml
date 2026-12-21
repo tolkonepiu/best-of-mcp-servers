@@ -4268,3 +4268,6 @@ projects:
       Judilibre, CNIL, and EUR-Lex with dated retrieval, citation verification,
       and version diffs across 35 official sources.
     category: search-data-extraction
+  - github_id: url2pin/url2pin-mcp
+    description: Official URL2Pin MCP server. List Pinterest pin drafts made from product or blog links, suggest boards, create boards and schedule pins to Pinterest.
+    category: social-media
