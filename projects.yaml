@@ -4250,3 +4250,10 @@ projects:
       purchasing power, skill premiums, jobs, and local pros across 99 countries
       and 41 languages. Auth-free Streamable HTTP, CC BY 4.0 data.
     category: data-platforms
+  - github_id: dodamyofficial/page2sheet-mcp
+    description: >-
+      Hosted remote MCP server (Streamable HTTP) that turns any public web page
+      into clean tables, prices, contacts, links and SEO metadata for AI agents.
+      7 read-only tools; the free tier needs no account or API key (10-row
+      preview per table) and Pro is a one-time license key.
+    category: browser-automation
