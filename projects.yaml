@@ -4268,3 +4268,6 @@ projects:
       Judilibre, CNIL, and EUR-Lex with dated retrieval, citation verification,
       and version diffs across 35 official sources.
     category: search-data-extraction
+  - github_id: IRL-MCPs/share-my-report-mcp
+    description: Remote MCP server that turns HTML reports, proposals, and Markdown documents into tracked web pages.
+    category: workplace-and-productivity
