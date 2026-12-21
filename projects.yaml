@@ -1947,6 +1947,12 @@ projects:
       YouTube, TikTok, Hacker News, Polymarket, and the web from the last 30
       days and ranks results by real engagement.
     category: search-data-extraction
+  - github_id: gary23w/f-ck_data_brokers
+    description: >-
+      Local Python stdio MCP server that generates and tracks
+      jurisdiction-specific data-broker deletion and opt-out requests while
+      keeping user state local; setup at databrokers.dev.
+    category: security
   - github_id: beelzebub-labs/beelzebub
     description: >-
       Beelzebub is a honeypot framework that lets you build honeypot tools using
