@@ -4268,3 +4268,6 @@ projects:
       Judilibre, CNIL, and EUR-Lex with dated retrieval, citation verification,
       and version diffs across 35 official sources.
     category: search-data-extraction
+  - github_id: Hire-Overseas/hire-overseas-mcp
+    description: Remote MCP server to search vetted remote professionals in the Philippines, Latin America, and Africa, scope roles, benchmark salaries, and request introductions.
+    category: workplace-and-productivity
