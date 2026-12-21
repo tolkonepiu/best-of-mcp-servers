@@ -4269,5 +4269,7 @@ projects:
       and version diffs across 35 official sources.
     category: search-data-extraction
   - github_id: IRL-MCPs/stayed-live-mcp
-    description: Remote MCP server for 24/7 website uptime, competitor change, restock, and backlink monitoring.
+    description:
+      Remote MCP server for 24/7 website uptime, competitor change, restock, and
+      backlink monitoring.
     category: monitoring
