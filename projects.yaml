@@ -4268,3 +4268,6 @@ projects:
       Judilibre, CNIL, and EUR-Lex with dated retrieval, citation verification,
       and version diffs across 35 official sources.
     category: search-data-extraction
+  - github_id: IRL-MCPs/post-escrow-mcp
+    description: Remote MCP server for direct-publisher guest posts backed by a 12-month live-link escrow.
+    category: marketing
