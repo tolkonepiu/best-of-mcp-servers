@@ -1421,6 +1421,11 @@ projects:
       MCP tool access to MarkItDown -- a library that converts many file formats
       (local or remote) to Markdown for LLM consumption.
     category: file-systems
+  - github_id: Vibe-Tool-Org/vibepay-skill
+    description: >-
+      Agent skill and hosted MCP server connection for VibePay, to set up and
+      test bKash, Nagad, Rocket and Upay payment verification.
+    category: finance-and-fintech
   - github_id: SylphxAI/anymd
     description: >-
       Any file to clean Markdown for AI agents: PDF, DOCX, PPTX, XLSX/CSV, EPUB,
