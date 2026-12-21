@@ -3781,10 +3781,10 @@ projects:
     category: search-data-extraction
   - github_id: healthvietnam/healthvietnam.com
     description: >-
-      Zero-auth remote Streamable HTTP MCP server (5 read-only tools, 37
-      stateless clinical calculators) with 5 installable clinical/nutrition
-      SKILL.md skills, WHO Asia-Pacific thresholds, SI lab conversions, and
-      15-language evidence-based health reference guides.
+      Zero-auth remote Streamable HTTP MCP server (12 read-only tools, 60
+      clinical calculators, 52 health quiz methodologies) with 5 installable
+      clinical/nutrition SKILL.md skills, WHO Asia-Pacific thresholds, SI lab
+      conversions, and 15-language evidence-based health reference guides.
     category: bio
   - github_id: 5himq/base-mcp-jp
     description: >-
