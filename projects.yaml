@@ -4269,5 +4269,7 @@ projects:
       and version diffs across 35 official sources.
     category: search-data-extraction
   - github_id: IRL-MCPs/send-real-ink-mcp
-    description: Remote MCP server that sends handwritten letters on heavy stationery with real ink and postage stamps.
+    description:
+      Remote MCP server that sends handwritten letters on heavy stationery with
+      real ink and postage stamps.
     category: communication
