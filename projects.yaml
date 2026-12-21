@@ -4273,3 +4273,9 @@ projects:
       Remote MCP server for same-day local flower delivery arranged directly
       with top-rated neighborhood florists.
     category: other-tools-and-integrations
+  - github_id: solcarty/ascendantchart
+    description: >-
+      Free hosted remote MCP server with no authentication: astrology
+      calculators for birth charts, transits, synastry, Vedic charts, returns
+      and astrocartography.
+    category: other-tools-and-integrations
