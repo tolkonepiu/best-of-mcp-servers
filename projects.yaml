@@ -4269,5 +4269,7 @@ projects:
       and version diffs across 35 official sources.
     category: search-data-extraction
   - github_id: IRL-MCPs/usps-proof-mcp
-    description: MailProof remote MCP server that sends USPS First-Class and Certified Mail with Return Receipt from chat.
+    description:
+      MailProof remote MCP server that sends USPS First-Class and Certified Mail
+      with Return Receipt from chat.
     category: communication
