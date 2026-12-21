@@ -4268,3 +4268,6 @@ projects:
       Judilibre, CNIL, and EUR-Lex with dated retrieval, citation verification,
       and version diffs across 35 official sources.
     category: search-data-extraction
+  - github_id: IRL-MCPs/stayed-live-mcp
+    description: Remote MCP server for 24/7 website uptime, competitor change, restock, and backlink monitoring.
+    category: monitoring
