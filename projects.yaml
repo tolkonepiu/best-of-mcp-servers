@@ -4250,3 +4250,9 @@ projects:
       purchasing power, skill premiums, jobs, and local pros across 99 countries
       and 41 languages. Auth-free Streamable HTTP, CC BY 4.0 data.
     category: data-platforms
+  - github_id: taskade/mcp
+    description: >-
+      Official Taskade MCP server: a hosted remote server (Streamable HTTP,
+      OAuth) and a local stdio package for Taskade projects, tasks, AI agents,
+      automations and Taskade Genesis apps. Works on the Free plan.
+    category: workplace-and-productivity
