@@ -4269,5 +4269,7 @@ projects:
       and version diffs across 35 official sources.
     category: search-data-extraction
   - github_id: IRL-MCPs/get-real-quotes-mcp
-    description: Remote MCP server where real human operators call local vendors and return three itemized quotes.
+    description:
+      Remote MCP server where real human operators call local vendors and return
+      three itemized quotes.
     category: workplace-and-productivity
