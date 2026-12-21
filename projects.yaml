@@ -3753,6 +3753,12 @@ projects:
       MCP server that lets a coding agent check recorded AI agent traces offline
       with deterministic rules, with no LLM judge.
     category: developer-tools
+  - github_id: BullModel/bullmodel-mcp
+    description: >-
+      Read-only, zero-API-key MCP server for querying live token pricing across
+      220+ LLM models, estimating prefix-cached token budgets, and generating
+      ready-to-run client configs.
+    category: developer-tools
   - github_id: LittleChenLiya/teamlead
     description: >-
       MCP server that turns one goal into dependency-aware parallel task lines
