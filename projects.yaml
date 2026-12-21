@@ -4284,3 +4284,8 @@ projects:
       Official hosted MetaTrader 4 and 5 MCP server with scoped access,
       idempotent order controls, audit logs and a free sandbox.
     category: finance-and-fintech
+  - github_id: BergerBerger/brass-perch-agent
+    description: >-
+      Remote MCP server for Base L2 USDC x402 crypto and web APIs, zero-RNG
+      quantitative agent skill cups, and sealed-bid auction benchmarks.
+    category: finance-and-fintech
