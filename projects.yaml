@@ -1921,6 +1921,12 @@ projects:
   - github_id: OctagonAI/octagon-deep-research-mcp
     description: Lightning-Fast, High-Accuracy Deep Research Agent
     category: search-data-extraction
+  - github_id: oxylabs/web-api-mcp
+    description: >-
+      Official Oxylabs Web API MCP server, remote or self-hosted. Gives agents
+      live web search, any page as Markdown or JSON, and dedicated scrapers for
+      e-commerce and search engines.
+    category: search-data-extraction
   - github_id: scrapeless-ai/scrapeless-mcp-server
     description: >-
       The Scrapeless Model Context Protocol service acts as an MCP server
