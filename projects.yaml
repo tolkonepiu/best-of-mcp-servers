@@ -4269,5 +4269,7 @@ projects:
       and version diffs across 35 official sources.
     category: search-data-extraction
   - github_id: IRL-MCPs/ink-card-mcp
-    description: Remote MCP server that sends real pen-written cards and physical gift cards by mail.
+    description:
+      Remote MCP server that sends real pen-written cards and physical gift
+      cards by mail.
     category: communication
