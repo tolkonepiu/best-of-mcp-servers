@@ -4279,3 +4279,8 @@ projects:
       calculators for birth charts, transits, synastry, Vedic charts, returns
       and astrocartography.
     category: other-tools-and-integrations
+  - github_id: Desmath3/metatrader-mcp
+    description: >-
+      Official hosted MetaTrader 4 and 5 MCP server with scoped access,
+      idempotent order controls, audit logs and a free sandbox.
+    category: finance-and-fintech
