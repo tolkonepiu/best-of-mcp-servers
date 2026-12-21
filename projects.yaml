@@ -4269,5 +4269,7 @@ projects:
       and version diffs across 35 official sources.
     category: search-data-extraction
   - github_id: IRL-MCPs/book-with-human-mcp
-    description: Remote MCP server where real human assistants call venues that do not offer online booking and lock in a reservation or appointment.
+    description:
+      Remote MCP server where real human assistants call venues that do not
+      offer online booking and lock in a reservation or appointment.
     category: workplace-and-productivity
