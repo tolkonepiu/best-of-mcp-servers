@@ -4157,6 +4157,12 @@ projects:
     description:
       The best job board for electricians and the best way to hire electricians.
     category: workplace-and-productivity
+  - github_id: DavidVoitenko/proxy-workbench
+    description: >-
+      Local MCP server with 18 tools (4 read-only by default) that collects free
+      HTTP/SOCKS proxies, checks each with a real request to a chosen site and
+      serves working ones through one rotating local proxy address.
+    category: search-data-extraction
   - github_id: 854Labs/justraised
     description: The best way to find customers from recently funded startups.
     category: search-data-extraction
