@@ -1990,6 +1990,7 @@ _MCP servers for knowledge graphs and memory management_
 
 - [GitHub](https://github.com/kolivritech/memoreal-mcp) (👨‍💻 1 · 📥 4 · ⏱️ 13.12.2026)
 - [npm](https://www.npmjs.com/package/%40kolivri%2Fmemoreal-mcp) (📥 1.2K / month · ⏱️ 11.12.2026)
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 </details>
 <details><summary>Show 7 hidden projects...</summary>
 
