@@ -4207,3 +4207,9 @@ projects:
       Agent skill and hosted MCP server connection that generates sound effects
       from a text description.
     category: multimedia-process
+  - github_id: staticbox-co/staticbox
+    description: >-
+      Persistent cloud Chrome browser on a fixed US residential IP accessed over
+      Streamable HTTP MCP (https://staticbox.co/mcp) and CDP, keeping
+      authenticated sessions alive across agent runs with live human handoff.
+    category: browser-automation
