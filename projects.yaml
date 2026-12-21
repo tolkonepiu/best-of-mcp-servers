@@ -4268,3 +4268,8 @@ projects:
       Judilibre, CNIL, and EUR-Lex with dated retrieval, citation verification,
       and version diffs across 35 official sources.
     category: search-data-extraction
+  - github_id: IRL-MCPs/human-cancel-mcp
+    description:
+      Remote MCP server where real human advocates sit on hold to cancel
+      subscriptions and negotiate lower bills.
+    category: support-and-service-management
