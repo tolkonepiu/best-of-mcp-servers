@@ -2057,6 +2057,9 @@ projects:
       integrates directly with Model Context Protocol (MCP) to provide live
       reverse engineering support with LLMs like Claude.
     category: security
+  - github_id: Vibe-Tool-Org/vibetool-image-api-skill
+    description: Agent skill and hosted MCP server connection for text-to-image generation with styles and saved characters.
+    category: multimedia-process
   - github_id: duriantaco/skylos
     description: >-
       Dead code detection, security scanning, and code quality analysis for
