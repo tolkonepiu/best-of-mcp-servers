@@ -4268,3 +4268,6 @@ projects:
       Judilibre, CNIL, and EUR-Lex with dated retrieval, citation verification,
       and version diffs across 35 official sources.
     category: search-data-extraction
+  - github_id: IRL-MCPs/print-drop-mcp
+    description: Remote MCP server to preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets.
+    category: other-tools-and-integrations
