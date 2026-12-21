@@ -4269,5 +4269,7 @@ projects:
       and version diffs across 35 official sources.
     category: search-data-extraction
   - github_id: IRL-MCPs/share-my-report-mcp
-    description: Remote MCP server that turns HTML reports, proposals, and Markdown documents into tracked web pages.
+    description:
+      Remote MCP server that turns HTML reports, proposals, and Markdown
+      documents into tracked web pages.
     category: workplace-and-productivity
