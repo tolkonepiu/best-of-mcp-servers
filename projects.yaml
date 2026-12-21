@@ -1741,6 +1741,9 @@ projects:
       Search dashboards, investigate incidents and query datasources in your
       Grafana instance
     category: monitoring
+  - github_id: neomundi-io/neomundi-measurement-mcp
+    description: Measure AI responses and retrieve NeoMundi observations.
+    category: monitoring
   - github_id: getsentry/toolkit
     description:
       Sentry.io integration for error tracking and performance monitoring
