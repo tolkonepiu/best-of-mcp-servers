@@ -4268,3 +4268,8 @@ projects:
       Judilibre, CNIL, and EUR-Lex with dated retrieval, citation verification,
       and version diffs across 35 official sources.
     category: search-data-extraction
+  - github_id: IRL-MCPs/real-user-qa-mcp
+    description:
+      Remote MCP server where real human testers run a URL, signup, or checkout
+      flow and return a bug video.
+    category: developer-tools
