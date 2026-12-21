@@ -4179,3 +4179,11 @@ projects:
       verbatim web and docs slicing, GitHub thread collapsing, CI log root-cause
       extraction, and prompt-injection screening via vitalfew.dev.
     category: developer-tools
+    - github_id: Learnmore-smart/supaseo-mcp
+      description: >-
+        MIT open-source GEO and technical SEO audit MCP server for Claude Code,
+        OpenAI Codex, and Cursor: 4 zero-key local tools (16 AI crawler
+        robots.txt and llms.txt checks, XML sitemap health, raw SSR
+        Meta/JSON-LD/structure audit, 0-100 score) plus optional SupaSEO Cloud
+        12-engine AI citation tracking and Fix Packs via supaseo.dev.
+      category: marketing
