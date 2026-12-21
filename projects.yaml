@@ -2708,7 +2708,9 @@ projects:
       engineering sessions.
     category: knowledge-and-memory
   - github_id: Vibe-Tool-Org/vibetool-audio-api-skill
-    description: Agent skill and hosted MCP server connection for text to speech, including Bangla and cloned voices.
+    description: >-
+      Agent skill and hosted MCP server connection for text to speech, including
+      Bangla and cloned voices.
     category: text-to-speech
   - github_id: fathomise/MailFathom
     description: >-
