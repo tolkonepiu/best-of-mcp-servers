@@ -4202,3 +4202,8 @@ projects:
       verbatim web and docs slicing, GitHub thread collapsing, CI log root-cause
       extraction, and prompt-injection screening via vitalfew.dev.
     category: developer-tools
+  - github_id: Vibe-Tool-Org/vibetool-sfx-api-skill
+    description: >-
+      Agent skill and hosted MCP server connection that generates sound effects
+      from a text description.
+    category: multimedia-process
