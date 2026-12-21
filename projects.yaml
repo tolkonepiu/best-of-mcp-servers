@@ -803,6 +803,11 @@ projects:
       Remote MCP server (Streamable HTTP, OAuth 2.1). $1 per connected minute,
       10 free minutes.
     category: communication
+  - github_id: Vibe-Tool-Org/vibetool-api-skill
+    description: >-
+      Agent skill and hosted MCP server connection for VibeTool API, giving an
+      app a database, file storage and email.
+    category: databases
   - github_id: chaindead/telegram-mcp
     description: >-
       Telegram API integration for accessing user data, managing dialogs (chats,
