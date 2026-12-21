@@ -4232,3 +4232,9 @@ projects:
       BODACC insolvency, EU27 VIES VAT, and GLEIF LEI with SHA-256 provenance
       and local change watch.
     category: finance-and-fintech
+  - github_id: jcamara-oink/bebee-mcp-docs
+    description: >-
+      Public read-only remote MCP server with 13 tools for salaries, city
+      purchasing power, skill premiums, jobs, and local pros across 99 countries
+      and 41 languages. Auth-free Streamable HTTP, CC BY 4.0 data.
+    category: data-platforms
