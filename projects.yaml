@@ -4207,3 +4207,9 @@ projects:
       Agent skill and hosted MCP server connection that generates sound effects
       from a text description.
     category: multimedia-process
+  - github_id: stephanet88/companygraph-eu
+    description: >-
+      Open-source MCP server and CLI for official European company registries,
+      BODACC insolvency, EU27 VIES VAT, and GLEIF LEI with SHA-256 provenance
+      and local change watch.
+    category: finance-and-fintech
