@@ -4269,5 +4269,7 @@ projects:
       and version diffs across 35 official sources.
     category: search-data-extraction
   - github_id: IRL-MCPs/human-secret-shop-mcp
-    description: Remote MCP server where real human mystery shoppers audit competitor sales funnels, demos, packaging, and onboarding.
+    description:
+      Remote MCP server where real human mystery shoppers audit competitor sales
+      funnels, demos, packaging, and onboarding.
     category: marketing
