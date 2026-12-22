@@ -4388,3 +4388,11 @@ projects:
       Official hosted MCP server of Instasent for RCS and SMS marketing. Agents
       build audiences, prepare campaigns and flows, and read reports.
     category: marketing
+  - github_id: realie-ai/agent-skills
+    description: >-
+      Official hosted MCP server for US real estate and property data across
+      164M+ parcels, 3,100+ counties, and all 50 states: address and APN
+      lookup, parcel boundaries, owner of record, tax assessments, sales
+      history, mortgages and liens, dual-model AVM, and comparable sales via
+      Streamable HTTP with OAuth 2.1 or API key.
+    category: location-services
