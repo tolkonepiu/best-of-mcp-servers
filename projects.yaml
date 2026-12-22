@@ -459,6 +459,11 @@ projects:
       MCP server integration for DaVinci Resolve providing powerful tools for
       video editing, color grading, media management, and project control
     category: art-and-culture
+  - github_id: brajendrak00068/agentic-ai-video-production
+    description: >-
+      Hosted video editor for AI agents with cuts, captions, vertical reframes,
+      color, motion graphics and MP4 export
+    category: multimedia-process
   - github_id: yuna0x0/anilist-mcp
     description:
       A MCP server integrating AniList API for anime and manga information
