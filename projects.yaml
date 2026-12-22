@@ -124,6 +124,12 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: snickersoid/alparta-mcp
+    description: >-
+      Auto parts data for AI agents: part number search, OEM and aftermarket
+      cross-references, brands, vehicles, part-to-vehicle fitment and VIN
+      decoding. Remote Streamable HTTP endpoint, API key required.
+    category: search-data-extraction
   - github_id: SiftingIO/siftingio-mcp
     description: >-
       Official MCP server for live prices, historical bars, company fundamentals
