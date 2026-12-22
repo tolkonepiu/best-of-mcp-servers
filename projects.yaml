@@ -4289,3 +4289,10 @@ projects:
       Remote MCP server for Base L2 USDC x402 crypto and web APIs, zero-RNG
       quantitative agent skill cups, and sealed-bid auction benchmarks.
     category: finance-and-fintech
+  - github_id: wilddoo/tahoe-mcp-connector
+    description: >-
+      Read-only lookups on open US government data about companies and
+      economies: SEC Form D raises, new business registrations (CT, NY),
+      Census industry and population figures, IRS nonprofits. Remote server,
+      OAuth.
+    category: finance-and-fintech
