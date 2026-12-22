@@ -4289,3 +4289,9 @@ projects:
       Remote MCP server for Base L2 USDC x402 crypto and web APIs, zero-RNG
       quantitative agent skill cups, and sealed-bid auction benchmarks.
     category: finance-and-fintech
+  - github_id: panawe-ai/panawe-mcp
+    description: >-
+      Hosted remote MCP server for Panawe transcription and meeting notes
+      (Streamable HTTP, OAuth 2.1, no API key). Search, read, summarize,
+      translate and export your own transcripts and meeting notes.
+    category: workplace-and-productivity
