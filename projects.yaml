@@ -4378,3 +4378,8 @@ projects:
       price on a chat, image, video or speech call, then runs it under a hard
       per-call spend cap that fails rather than overruns.
     category: aggregators
+  - github_id: TEA-Core/mooncatcherwire-mcp
+    description: >-
+      Free MCP server for live crypto news ranked by market impact, with search
+      and a daily AI digest; no API key required.
+    category: finance-and-fintech
