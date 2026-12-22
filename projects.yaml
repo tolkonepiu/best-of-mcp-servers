@@ -2990,6 +2990,13 @@ projects:
       across staples, historical trends, and inflation comparisons. Streamable
       HTTP endpoint (no auth, no API key).
     category: search-data-extraction
+  - github_id: eduair94/spotify-data-mcp
+    description: >-
+      Unofficial Spotify data: track play counts, artist monthly listeners,
+      albums, playlists, charts by country, play-count history and ISRC lookup.
+      Runs over stdio (Python, uvx) or as a hosted Streamable HTTP server. Needs
+      an API key; the free trial needs no card.
+    category: search-data-extraction
   - github_id: eduair94/reviewcensus-mcp
     description: >-
       Unofficial Trustpilot data: a company's score, star split and recent
