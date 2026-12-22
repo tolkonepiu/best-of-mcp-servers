@@ -4383,3 +4383,11 @@ projects:
       Free MCP server for live crypto news ranked by market impact, with search
       and a daily AI digest; no API key required.
     category: finance-and-fintech
+  - github_id: realie-ai/agent-skills
+    description: >-
+      Official hosted MCP server for US real estate and property data across
+      164M+ parcels, 3,100+ counties, and all 50 states: address and APN
+      lookup, parcel boundaries, owner of record, tax assessments, sales
+      history, mortgages and liens, dual-model AVM, and comparable sales via
+      Streamable HTTP with OAuth 2.1 or API key.
+    category: location-services
