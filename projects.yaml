@@ -4366,3 +4366,9 @@ projects:
       persistent cloud Chrome browser on a US residential IP, keeping signed-in
       sessions between runs with live human handoff.
     category: browser-automation
+  - github_id: socketlist/socketlist-mcp
+    description: >-
+      Read-only MCP server and directory for searching and comparing MCP servers
+      from the official MCP Registry, scored 0-100 on maintenance, security
+      hygiene, and adoption.
+    category: aggregators
