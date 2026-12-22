@@ -2990,6 +2990,14 @@ projects:
       across staples, historical trends, and inflation comparisons. Streamable
       HTTP endpoint (no auth, no API key).
     category: search-data-extraction
+  - github_id: eduair94/reviewcensus-mcp
+    description: >-
+      Unofficial Trustpilot data: a company's score, star split and recent
+      reviews, filtered review search, company search and category listings by
+      country. Hosted Streamable HTTP server (works without a key, with
+      shortened answers) plus an Agent Skill with a standard-library Python
+      script.
+    category: search-data-extraction
   - github_id: eduair94/CheckLeakedCC
     description: >-
       Data-breach search, password exposure checks and OSINT lookups from
