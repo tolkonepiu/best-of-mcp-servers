@@ -131,6 +131,13 @@ projects:
       auditing, Verhoff-Banchero 09CrCuSb ND steel sulfuric acid dew-point
       calculation, and MOQ-1 no-drawing replacement coil RFQ assembly.
     category: other-tools-and-integrations
+  - github_id: SaladPulse/pulse-mcp
+    description: >-
+      Crypto market attention data for AI agents: Social Index, Fear & Greed,
+      per-asset discussion and mentions, L1 ecosystems, narratives and events.
+      Local stdio server over a keyed REST API; any endpoint via two generic
+      tools.
+    category: finance-and-fintech
   - github_id: snickersoid/alparta-mcp
     description: >-
       Auto parts data for AI agents: part number search, OEM and aftermarket
