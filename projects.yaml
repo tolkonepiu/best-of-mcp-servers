@@ -501,6 +501,13 @@ projects:
       A MCP server that supports searching for Bilibili content. Provides
       LangChain integration examples and test scripts.
     category: browser-automation
+  - github_id: BrowserProject/browserlol-mcp
+    description: >-
+      Hosted cloud browser for AI agents. Opens pages, clicks, types and fills
+      in forms in an isolated session, with a live view where a person can watch
+      and take over. Remote server with OAuth sign-in or an API key; the service
+      itself is closed source and needs a Browser.lol account.
+    category: browser-automation
   - github_id: BrowserMCP/mcp
     description: Automate your local Chrome browser
     category: browser-automation
