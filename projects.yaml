@@ -4356,5 +4356,7 @@ projects:
       through 300+ endpoints, priced per record.
     category: social-media
   - github_id: gr0kx0s-blip/simpro-mcp
-    description: Read-only MCP server for the simPRO field service management API, listing companies, jobs and quotes with a hard GET-only safety gate.
+    description: >-
+      Read-only MCP server for the simPRO field service management API,
+      listing companies, jobs and quotes with a hard GET-only safety gate.
     category: workplace-and-productivity
