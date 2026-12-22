@@ -4291,7 +4291,7 @@ projects:
     category: finance-and-fintech
   - github_id: spideydata/spideydata-mcp
     description: >-
-      Hosted remote Streamable HTTP MCP server from SpideyData with two tools that
-      discover and call 111 web, SERP, SEO, social media and Google Maps data
-      capabilities. Requires a SpideyData Team API key.
+      Hosted remote Streamable HTTP MCP server from SpideyData with two tools
+      that discover and call 111 web, SERP, SEO, social media and Google Maps
+      data capabilities. Requires a SpideyData Team API key.
     category: search-data-extraction
