@@ -4385,6 +4385,6 @@ projects:
     category: finance-and-fintech
   - github_id: instasent/instasent-cdp-mcp
     description: >-
-      Official hosted MCP server of Instasent for RCS and SMS marketing.
-      Agents build audiences, prepare campaigns and flows, and read reports.
+      Official hosted MCP server of Instasent for RCS and SMS marketing. Agents
+      build audiences, prepare campaigns and flows, and read reports.
     category: marketing
