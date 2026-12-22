@@ -2602,3 +2602,9 @@ projects:
     description: >-
       MCP server that exercises all the features of the MCP protocol.
     category: other-tools-and-integrations
+  - github_id: AL-Global-Org/martllm
+    description: >-
+      MCP server and API marketplace where an agent asks competing sellers for a
+      price on a chat, image, video or speech call, then runs it under a hard
+      per-call spend cap that fails rather than overruns.
+    category: aggregators
