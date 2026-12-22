@@ -124,6 +124,13 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: ltt2003m-hash/thermal-engineering-mcp
+    description: >-
+      Zero-dependency Python STDIO MCP server for DN25-DN300 5-standard flange
+      lookup and 1:1 mm AutoCAD R12 DXF generation, bare-core coil weight
+      auditing, Verhoff-Banchero 09CrCuSb ND steel sulfuric acid dew-point
+      calculation, and MOQ-1 no-drawing replacement coil RFQ assembly.
+    category: other-tools-and-integrations
   - github_id: snickersoid/alparta-mcp
     description: >-
       Auto parts data for AI agents: part number search, OEM and aftermarket
