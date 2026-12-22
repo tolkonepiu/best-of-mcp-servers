@@ -4322,3 +4322,12 @@ projects:
       that discover and call 111 web, SERP, SEO, social media and Google Maps
       data capabilities. Requires a SpideyData Team API key.
     category: search-data-extraction
+  - github_id: slfguardian/slf-guardian-mcp
+    description: >-
+      Hosted Streamable HTTP and stdio MCP server with pre-action security checks
+      for AI coding agents: checks npm/PyPI packages before install, shell and SQL
+      commands before running, generated code, prompt injection in untrusted content,
+      domains, MCP servers and outgoing data leaks, and returns pass, warn, review
+      or block. Works without a key for a daily trial; a free key gives 500 checks
+      per month.
+    category: security
