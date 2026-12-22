@@ -124,6 +124,32 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: ltt2003m-hash/thermal-engineering-mcp
+    description: >-
+      Zero-dependency Python STDIO MCP server for DN25-DN300 5-standard flange
+      lookup and 1:1 mm AutoCAD R12 DXF generation, bare-core coil weight
+      auditing, Verhoff-Banchero 09CrCuSb ND steel sulfuric acid dew-point
+      calculation, and MOQ-1 no-drawing replacement coil RFQ assembly.
+    category: other-tools-and-integrations
+  - github_id: SaladPulse/pulse-mcp
+    description: >-
+      Crypto market attention data for AI agents: Social Index, Fear & Greed,
+      per-asset discussion and mentions, L1 ecosystems, narratives and events.
+      Local stdio server over a keyed REST API; any endpoint via two generic
+      tools.
+    category: finance-and-fintech
+  - github_id: snickersoid/alparta-mcp
+    description: >-
+      Auto parts data for AI agents: part number search, OEM and aftermarket
+      cross-references, brands, vehicles, part-to-vehicle fitment and VIN
+      decoding. Remote Streamable HTTP endpoint, API key required.
+    category: search-data-extraction
+  - github_id: SiftingIO/siftingio-mcp
+    description: >-
+      Official MCP server for live prices, historical bars, company fundamentals
+      and market calendars. Requires a SiftingIO API key; data access follows
+      the user account plan.
+    category: finance-and-fintech
   - github_id: StoicEnso/dotverdict-mcp
     description: >-
       Keyless read-only remote MCP server for U.S. FMCSA motor carrier census
@@ -453,6 +479,11 @@ projects:
       MCP server integration for DaVinci Resolve providing powerful tools for
       video editing, color grading, media management, and project control
     category: art-and-culture
+  - github_id: brajendrak00068/agentic-ai-video-production
+    description: >-
+      Hosted video editor for AI agents with cuts, captions, vertical reframes,
+      color, motion graphics and MP4 export
+    category: multimedia-process
   - github_id: yuna0x0/anilist-mcp
     description:
       A MCP server integrating AniList API for anime and manga information
@@ -489,6 +520,13 @@ projects:
     description: >-
       A MCP server that supports searching for Bilibili content. Provides
       LangChain integration examples and test scripts.
+    category: browser-automation
+  - github_id: BrowserProject/browserlol-mcp
+    description: >-
+      Hosted cloud browser for AI agents. Opens pages, clicks, types and fills
+      in forms in an isolated session, with a live view where a person can watch
+      and take over. Remote server with OAuth sign-in or an API key; the service
+      itself is closed source and needs a Browser.lol account.
     category: browser-automation
   - github_id: BrowserMCP/mcp
     description: Automate your local Chrome browser
@@ -1539,6 +1577,12 @@ projects:
       4 insider filings, Base token verdicts, and quant tools, with pay-per-call
       USDC via x402.
     category: finance-and-fintech
+  - github_id: alexgurrao/achadinho-mcp
+    description: >-
+      Hosted remote MCP server to search and compare real products for sale in
+      Brazil with checked, dated prices, store and official-store purchase link.
+      11 read-only tools, Streamable HTTP, no login or API key.
+    category: search-data-extraction
   - github_id: CoderGamester/mcp-unity
     description:
       MCP Server for Unity3d Game Engine integration for game development
@@ -1920,6 +1964,12 @@ projects:
     category: search-data-extraction
   - github_id: OctagonAI/octagon-deep-research-mcp
     description: Lightning-Fast, High-Accuracy Deep Research Agent
+    category: search-data-extraction
+  - github_id: oxylabs/web-api-mcp
+    description: >-
+      Official Oxylabs Web API MCP server, remote or self-hosted. Gives agents
+      live web search, any page as Markdown or JSON, and dedicated scrapers for
+      e-commerce and search engines.
     category: search-data-extraction
   - github_id: scrapeless-ai/scrapeless-mcp-server
     description: >-
@@ -2667,6 +2717,13 @@ projects:
       humans and LLMs both read and write, with optional cloud sync and team
       workspaces.
     category: knowledge-and-memory
+  - github_id: alexgurrao/leilao-de-imoveis-brasil-mcp
+    description: >-
+      Hosted remote MCP server to search real properties up for auction across
+      Brazil with current bid, appraisal, discount, closing date and official
+      auctioneer or bank link. 5 read-only tools, Streamable HTTP, no login or
+      API key.
+    category: aggregators
   - github_id: cdeust/Cortex
     description: >-
       Neuroscience-inspired memory for Claude Code on PostgreSQL/pgvector:
@@ -2964,6 +3021,21 @@ projects:
       Hosted remote MCP server for live US BLS grocery and egg price tracking
       across staples, historical trends, and inflation comparisons. Streamable
       HTTP endpoint (no auth, no API key).
+    category: search-data-extraction
+  - github_id: eduair94/spotify-data-mcp
+    description: >-
+      Unofficial Spotify data: track play counts, artist monthly listeners,
+      albums, playlists, charts by country, play-count history and ISRC lookup.
+      Runs over stdio (Python, uvx) or as a hosted Streamable HTTP server. Needs
+      an API key; the free trial needs no card.
+    category: search-data-extraction
+  - github_id: eduair94/reviewcensus-mcp
+    description: >-
+      Unofficial Trustpilot data: a company's score, star split and recent
+      reviews, filtered review search, company search and category listings by
+      country. Hosted Streamable HTTP server (works without a key, with
+      shortened answers) plus an Agent Skill with a standard-library Python
+      script.
     category: search-data-extraction
   - github_id: eduair94/CheckLeakedCC
     description: >-
@@ -3753,6 +3825,12 @@ projects:
       MCP server that lets a coding agent check recorded AI agent traces offline
       with deterministic rules, with no LLM judge.
     category: developer-tools
+  - github_id: BullModel/bullmodel-mcp
+    description: >-
+      Read-only, zero-API-key MCP server for querying live token pricing across
+      220+ LLM models, estimating prefix-cached token budgets, and generating
+      ready-to-run client configs.
+    category: developer-tools
   - github_id: LittleChenLiya/teamlead
     description: >-
       MCP server that turns one goal into dependency-aware parallel task lines
@@ -4157,6 +4235,12 @@ projects:
     description:
       The best job board for electricians and the best way to hire electricians.
     category: workplace-and-productivity
+  - github_id: DavidVoitenko/proxy-workbench
+    description: >-
+      Local MCP server with 18 tools (4 read-only by default) that collects free
+      HTTP/SOCKS proxies, checks each with a real request to a chosen site and
+      serves working ones through one rotating local proxy address.
+    category: search-data-extraction
   - github_id: 854Labs/justraised
     description: The best way to find customers from recently funded startups.
     category: search-data-extraction
@@ -4207,6 +4291,75 @@ projects:
       Agent skill and hosted MCP server connection that generates sound effects
       from a text description.
     category: multimedia-process
+  - github_id: stephanet88/companygraph-eu
+    description: >-
+      Open-source MCP server and CLI for official European company registries,
+      BODACC insolvency, EU27 VIES VAT, and GLEIF LEI with SHA-256 provenance
+      and local change watch.
+    category: finance-and-fintech
+  - github_id: jcamara-oink/bebee-mcp-docs
+    description: >-
+      Public read-only remote MCP server with 13 tools for salaries, city
+      purchasing power, skill premiums, jobs, and local pros across 99 countries
+      and 41 languages. Auth-free Streamable HTTP, CC BY 4.0 data.
+    category: data-platforms
+  - github_id: taskade/mcp
+    description: >-
+      Official Taskade MCP server: a hosted remote server (Streamable HTTP,
+      OAuth) and a local stdio package for Taskade projects, tasks, AI agents,
+      automations and Taskade Genesis apps. Works on the Free plan.
+    category: workplace-and-productivity
+  - github_id: dacrel/mcp
+    description: >-
+      Official French and EU law MCP server covering Legifrance, BOFiP, KALI,
+      Judilibre, CNIL, and EUR-Lex with dated retrieval, citation verification,
+      and version diffs across 35 official sources.
+    category: search-data-extraction
+  - github_id: IRL-MCPs/florist-drop-mcp
+    description:
+      Remote MCP server for same-day local flower delivery arranged directly
+      with top-rated neighborhood florists.
+    category: other-tools-and-integrations
+  - github_id: solcarty/ascendantchart
+    description: >-
+      Free hosted remote MCP server with no authentication: astrology
+      calculators for birth charts, transits, synastry, Vedic charts, returns
+      and astrocartography.
+    category: other-tools-and-integrations
+  - github_id: Desmath3/metatrader-mcp
+    description: >-
+      Official hosted MetaTrader 4 and 5 MCP server with scoped access,
+      idempotent order controls, audit logs and a free sandbox.
+    category: finance-and-fintech
+  - github_id: BergerBerger/brass-perch-agent
+    description: >-
+      Remote MCP server for Base L2 USDC x402 crypto and web APIs, zero-RNG
+      quantitative agent skill cups, and sealed-bid auction benchmarks.
+    category: finance-and-fintech
+  - github_id: Pdxreader/diplomatica
+    description: >-
+      Free remote MCP server (Streamable HTTP, no key) with cited facts on 261
+      countries and territories: population, GDP, current leaders, travel
+      advisories from eight governments, holidays and business days, local time
+      and food trade. Every answer carries its source, license and period.
+    category: search-data-extraction
+  - github_id: spideydata/spideydata-mcp
+    description: >-
+      Hosted remote Streamable HTTP MCP server from SpideyData with two tools
+      that discover and call 111 web, SERP, SEO, social media and Google Maps
+      data capabilities. Requires a SpideyData Team API key.
+    category: search-data-extraction
+  - github_id: silklinedata/silkline-mcp
+    description:
+      Hosted MCP server for live public data from 35 Chinese and global
+      platforms (Xiaohongshu, Douyin, Weibo, WeChat, Taobao, Bilibili, TikTok)
+      through 300+ endpoints, priced per record.
+    category: social-media
+  - github_id: gr0kx0s-blip/simpro-mcp
+    description: >-
+      Read-only MCP server for the simPRO field service management API, listing
+      companies, jobs and quotes with a hard GET-only safety gate.
+    category: workplace-and-productivity
   - github_id: staticbox-co/staticbox
     description: >-
       Persistent cloud Chrome browser on a fixed US residential IP accessed over
