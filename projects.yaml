@@ -4362,7 +4362,7 @@ projects:
     category: workplace-and-productivity
   - github_id: staticbox-co/staticbox
     description: >-
-      Persistent cloud Chrome browser on a fixed US residential IP accessed over
-      Streamable HTTP MCP (https://staticbox.co/mcp) and CDP, keeping
-      authenticated sessions alive across agent runs with live human handoff.
+      Hosted remote MCP server (Streamable HTTP, OAuth) that gives an agent a
+      persistent cloud Chrome browser on a US residential IP, keeping signed-in
+      sessions between runs with live human handoff.
     category: browser-automation
