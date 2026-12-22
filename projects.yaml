@@ -4292,7 +4292,6 @@ projects:
   - github_id: wilddoo/tahoe-mcp-connector
     description: >-
       Read-only lookups on open US government data about companies and
-      economies: SEC Form D raises, new business registrations (CT, NY),
-      Census industry and population figures, IRS nonprofits. Remote server,
-      OAuth.
+      economies: SEC Form D raises, new business registrations (CT, NY), Census
+      industry and population figures, IRS nonprofits. Remote server, OAuth.
     category: finance-and-fintech
