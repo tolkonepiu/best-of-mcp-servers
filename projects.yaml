@@ -4252,6 +4252,12 @@ projects:
       Official hosted MCP server of Instasent for RCS and SMS marketing. Agents
       build audiences, prepare campaigns and flows, and read reports.
     category: marketing
+  - github_id: Influtics/influtics-plugin
+    description: >-
+      Influtics MCP server for influencer marketing: track social videos and
+      creator profiles across 11 platforms, query real-time and historical
+      analytics with daily increments, manage campaigns and shared reports.
+    category: marketing
   - github_id: imagine-art/CreativeWorkshop-for-Agents
     description: >-
       Offline creative toolbox for agents covering photo, video, audio, 3D, SVG,
