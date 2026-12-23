@@ -4388,3 +4388,6 @@ projects:
       Official hosted MCP server of Instasent for RCS and SMS marketing. Agents
       build audiences, prepare campaigns and flows, and read reports.
     category: marketing
+  - github_id: pangolinfo/pangolinfo-review-mining-mcp
+    description: Review Mining MCP for Amazon product reviews, with complaint detection, sentiment trends and complaint topics.
+    category: search-data-extraction
