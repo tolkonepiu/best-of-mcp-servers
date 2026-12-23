@@ -4331,3 +4331,9 @@ projects:
       SMS, calendar bookings, webhooks, and lead alerts across 106 remote OAuth
       tools.
     category: communication
+  - github_id: nitrosend/mcp
+    description: >-
+      Official MCP server for Nitrosend, an email platform. Agents build and
+      send campaigns, automated flows and transactional email, manage contacts
+      and check analytics. Hosted with OAuth sign-in, or a local stdio bridge.
+    category: marketing
