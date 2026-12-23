@@ -4292,3 +4292,11 @@ projects:
       make an Open in EazyReader link, or publish an unlisted link that expires.
       Streamable HTTP, no sign-in.
     category: workplace-and-productivity
+  - github_id: juntak45/juntak-api-starter
+    description: >-
+      Zero-dependency Node.js stdio MCP server for Juntak Labs document parsing
+      and verification (the maker opened this entry). Parses PDFs, scans, and
+      HWPX with exact cell bounding boxes, exports tables to Excel, compares
+      contract revisions, and audits or permanently burns in PDF redactions.
+      Requires an API key (free 200 req/month sandbox). MIT.
+    category: search-data-extraction
