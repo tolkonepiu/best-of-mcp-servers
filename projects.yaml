@@ -4337,3 +4337,10 @@ projects:
       send campaigns, automated flows and transactional email, manage contacts
       and check analytics. Hosted with OAuth sign-in, or a local stdio bridge.
     category: marketing
+  - github_id: vividanalyticsuk/tenderline-ai-integrations
+    description: >-
+      Official Tenderline.uk remote MCP server and skills for UK public
+      procurement intelligence: search live tenders, inspect notices, research
+      buyers and suppliers, and review market competition over Streamable HTTP
+      with OAuth 2.1.
+    category: search-data-extraction
