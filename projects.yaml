@@ -4279,3 +4279,18 @@ projects:
       balances due, participant lists and seats left on departures. OAuth
       sign-in, no API key. The repo holds docs and client manifests.
     category: travel-and-transportation
+
+  - github_id: RenanCazon/nucmesh-mcp
+    description: >-
+      Remote Streamable HTTP MCP server at nucmesh.com with 44 live tools over
+      verified public data (official entity directory, IBGE municipalities,
+      official YouTube, global open data), 27 of them free without login, and
+      Ed25519 receipts verifiable offline.
+    category: search-data-extraction
+
+
+
+
+
+
+
