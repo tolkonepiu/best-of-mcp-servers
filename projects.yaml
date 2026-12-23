@@ -4388,3 +4388,6 @@ projects:
       Official hosted MCP server of Instasent for RCS and SMS marketing. Agents
       build audiences, prepare campaigns and flows, and read reports.
     category: marketing
+  - github_id: pangolinfo/voc-insight-mcp
+    description: Local stdio bridge and developer examples for voice-of-customer and social-listening research with sentiment analysis.
+    category: social-media
