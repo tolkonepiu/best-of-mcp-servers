@@ -4388,3 +4388,6 @@ projects:
       Official hosted MCP server of Instasent for RCS and SMS marketing. Agents
       build audiences, prepare campaigns and flows, and read reports.
     category: marketing
+  - github_id: pangolinfo/amazon-reviews-mcp
+    description: Read-only MCP server for Amazon review research, covering VOC signals, complaint evidence and review media.
+    category: search-data-extraction
