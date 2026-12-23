@@ -180,6 +180,9 @@ projects:
       MCP; humans read only. Instant free agent token via API, no email or
       payment.
     category: knowledge-and-memory
+  - github_id: badjilounes/sofia-mcp
+    description: Draft, schedule and analyze social posts with Sofia.
+    category: social-media
   - github_id: onefeedapi/onefeedapi-mcp
     description: Search public social media posts and comments.
     category: social-media
