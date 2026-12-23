@@ -4272,3 +4272,10 @@ projects:
       domain, checks for typos, disposable and role addresses and MX, and live
       MX, SPF, DMARC and DKIM lookups for a sending domain. No API key.
     category: marketing
+  - github_id: sambahq/samba-mcp
+    description: >-
+      Hosted MCP server for Samba, the booking and payments system for tour and
+      activity businesses (the maker opened this entry). Ask about bookings,
+      balances due, participant lists and seats left on departures. OAuth
+      sign-in, no API key. The repo holds docs and client manifests.
+    category: travel-and-transportation
