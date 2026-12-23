@@ -4265,3 +4265,10 @@ projects:
       public site, a check for the open Vite dev server CVE, and owner-verified
       lab checks.
     category: security
+  - github_id: moltboter/workemailfinder-mcp
+    description: >-
+      Local stdio MCP server from WorkEmailFinder (the maker opened this entry)
+      for cold email prep: common work email patterns for a name and company
+      domain, checks for typos, disposable and role addresses and MX, and live
+      MX, SPF, DMARC and DKIM lookups for a sending domain. No API key.
+    category: marketing
