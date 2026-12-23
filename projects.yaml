@@ -4265,3 +4265,9 @@ projects:
       public site, a check for the open Vite dev server CVE, and owner-verified
       lab checks.
     category: security
+  - github_id: Tagshop-Team/mcp
+    description: >-
+      Official remote MCP server for Tagshop AI. Generate AI images, videos,
+      talking-avatar videos and voiceovers from any MCP client, with OAuth sign-in
+      and a credit cost estimate before each generation.
+    category: multimedia-process
