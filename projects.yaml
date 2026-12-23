@@ -4300,3 +4300,9 @@ projects:
       contract revisions, and audits or permanently burns in PDF redactions.
       Requires an API key (free 200 req/month sandbox). MIT.
     category: search-data-extraction
+  - github_id: signalcheckerhq/mcp-server
+    description: >-
+      Read-only remote MCP server that replays crypto signal calls on real
+      exchange prices after fees, with liquidation price, position size and
+      leverage survival tools.
+    category: finance-and-fintech
