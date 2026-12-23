@@ -4398,8 +4398,9 @@ projects:
     category: multimedia-process
   - github_id: manra399/patchlabs
     description: >-
-      Hosted MCP server from PatchLabs (the maker opened this entry) for checking
-      Supabase, Lovable and Vite apps: a static row-level-security scan of a public
-      repo's migrations, a security-headers and TLS grade for a public site, a check
-      for the open Vite dev server CVE, and owner-verified lab checks.
+      Hosted MCP server from PatchLabs (the maker opened this entry) for
+      checking Supabase, Lovable and Vite apps: a static row-level-security scan
+      of a public repo's migrations, a security-headers and TLS grade for a
+      public site, a check for the open Vite dev server CVE, and owner-verified
+      lab checks.
     category: security
