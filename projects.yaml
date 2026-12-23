@@ -4286,3 +4286,9 @@ projects:
       requirements: OAuth 2.1 and PKCE, Streamable HTTP, tool annotations,
       prompt injection wording, and privacy and docs pages. Unofficial, MIT.
     category: developer-tools
+  - github_id: Chiadok/eazyreader
+    description: >-
+      Hosted MCP server that lets an agent show long Markdown in a reading view,
+      make an Open in EazyReader link, or publish an unlisted link that expires.
+      Streamable HTTP, no sign-in.
+    category: workplace-and-productivity
