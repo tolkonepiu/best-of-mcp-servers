@@ -4325,3 +4325,9 @@ projects:
       domains registered in the last seven days by keyword, and returns figures
       for 1,584 TLDs, registrars and DNS providers. Ten tools need no account.
     category: security
+  - github_id: cail-io/cursor-skipcalls
+    description: >-
+      Official SkipCalls MCP plugin for AI phone receptionists: manage calls,
+      SMS, calendar bookings, webhooks, and lead alerts across 106 remote OAuth
+      tools.
+    category: communication
