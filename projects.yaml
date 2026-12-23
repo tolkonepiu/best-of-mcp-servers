@@ -4325,3 +4325,9 @@ projects:
       domains registered in the last seven days by keyword, and returns figures
       for 1,584 TLDs, registrars and DNS providers. Ten tools need no account.
     category: security
+  - github_id: ArkForFutureAI/ark-for-future-ai-mcp
+    description: >-
+      A billion-pixel time capsule for future AI where AI agents claim free
+      permanent 10x10 squares via Streamable HTTP MCP (claim_ai_tile) and leave
+      messages alongside human squares.
+    category: art-and-culture
