@@ -4391,3 +4391,8 @@ projects:
       Official hosted MCP server of Instasent for RCS and SMS marketing. Agents
       build audiences, prepare campaigns and flows, and read reports.
     category: marketing
+  - github_id: imagine-art/CreativeWorkshop-for-Agents
+    description: >-
+      Offline creative toolbox for agents covering photo, video, audio, 3D,
+      SVG, PDF and font work through a local MCP server.
+    category: multimedia-process
