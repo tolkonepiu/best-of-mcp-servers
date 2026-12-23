@@ -4393,6 +4393,6 @@ projects:
     category: marketing
   - github_id: imagine-art/CreativeWorkshop-for-Agents
     description: >-
-      Offline creative toolbox for agents covering photo, video, audio, 3D,
-      SVG, PDF and font work through a local MCP server.
+      Offline creative toolbox for agents covering photo, video, audio, 3D, SVG,
+      PDF and font work through a local MCP server.
     category: multimedia-process
