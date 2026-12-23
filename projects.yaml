@@ -4300,3 +4300,12 @@ projects:
       contract revisions, and audits or permanently burns in PDF redactions.
       Requires an API key (free 200 req/month sandbox). MIT.
     category: search-data-extraction
+  - github_id: Northwestwa/x402-agent-starter
+    description: >-
+      Remote Streamable HTTP MCP server (api.northwestwa.com/mcp, 36 tools) for
+      x402 pre-flight and manifest-drift checks, AI-readiness, agent-commerce,
+      MCP server, sitemap SEO and email-DNS audits, Canadian solar, grid,
+      emissions, incentives and company data, Japanese corporate lookup and
+      property-hazard checks, and a Japan directory. Free sample tools; paid
+      tools use x402, 0.0050-0.3500 USDC per call on Base.
+    category: developer-tools
