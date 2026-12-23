@@ -4137,9 +4137,9 @@ projects:
   - github_id: 0motionguy/pnl-trader-kit
     description: >-
       Remote MCP server for crypto trader data: Hyperliquid perps and Solana
-      memecoin traders by name with PnL and positions, and who is long or short a
-      market. Reads need no key; it also prepares swaps and perps orders that your
-      own wallet signs. Docs at pnl.social.
+      memecoin traders by name with PnL and positions, and who is long or short
+      a market. Reads need no key; it also prepares swaps and perps orders that
+      your own wallet signs. Docs at pnl.social.
     category: finance-and-fintech
   - github_id: nopara73/LongevityWorldCup
     description: >-
