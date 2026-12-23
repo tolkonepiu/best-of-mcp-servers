@@ -4388,3 +4388,6 @@ projects:
       Official hosted MCP server of Instasent for RCS and SMS marketing. Agents
       build audiences, prepare campaigns and flows, and read reports.
     category: marketing
+  - github_id: Pangolin-spg/pangolinfo-mcp
+    description: MCP server with 19 tools giving AI agents live Amazon, WIPO and PACER data over one remote Streamable HTTP endpoint, plus an npm/PyPI stdio package.
+    category: search-data-extraction
