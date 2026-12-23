@@ -4306,3 +4306,9 @@ projects:
       exchange prices after fees, with liquidation price, position size and
       leverage survival tools.
     category: finance-and-fintech
+  - github_id: zbl1998-sdjn/rov-fiber-tether-tools
+    description: >-
+      Planning calculators for ROVs, pipe crawlers and ground robots on a fiber
+      tether, covering battery range, cable pull, transceiver matching, link
+      faults and fiber loss readings.
+    category: other-tools-and-integrations
