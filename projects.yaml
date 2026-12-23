@@ -4312,3 +4312,10 @@ projects:
       tether, covering battery range, cable pull, transceiver matching, link
       faults and fiber loss readings.
     category: other-tools-and-integrations
+  - github_id: coderockers/netapi-mcp
+    description: >-
+      Remote MCP server for domain intelligence. Checks an IP address or domain
+      against live lists of attacking hosts, malware and phishing domains, finds
+      domains registered in the last seven days by keyword, and returns figures
+      for 1,584 TLDs, registrars and DNS providers. Ten tools need no account.
+    category: security
