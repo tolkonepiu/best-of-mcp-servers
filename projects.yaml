@@ -4279,3 +4279,10 @@ projects:
       balances due, participant lists and seats left on departures. OAuth
       sign-in, no API key. The repo holds docs and client manifests.
     category: travel-and-transportation
+  - github_id: scales-baby/mcp-connector-certifier
+    description: >-
+      Command-line checker for remote MCP servers (the maker opened this entry).
+      Runs 57 checks against the published Claude Connectors Directory
+      requirements: OAuth 2.1 and PKCE, Streamable HTTP, tool annotations,
+      prompt injection wording, and privacy and docs pages. Unofficial, MIT.
+    category: developer-tools
