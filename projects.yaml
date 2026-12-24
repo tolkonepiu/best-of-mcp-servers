@@ -4470,3 +4470,8 @@ projects:
       Hosted MCP server for review management with Grades.com. Read and search a
       business's reviews, draft replies and send review requests.
     category: marketing
+  - github_id: CodesWhat/portkey-admin-mcp
+    description: >-
+      MCP server for managing Portkey prompts, configs, keys, analytics and
+      governance.
+    category: developer-tools
