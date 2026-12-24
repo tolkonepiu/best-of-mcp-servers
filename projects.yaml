@@ -1619,6 +1619,14 @@ projects:
       RAG chunks, files, and conversation history before they reach the LLM,
       with reversible retrieval through MCP tools.
     category: knowledge-and-memory
+  - github_id: civai-technologies/pdf-agent-mcp-by-nova-civai
+    description: >-
+      Hosted remote MCP server from CIVAI that turns markdown into a PDF:
+      preview the document first, then generate a downloadable file. Streamable
+      HTTP; tool discovery is open, tool calls need OAuth 2.1 or a Nova API key.
+      The repository holds the MIT client packaging only; the hosted server is
+      proprietary.
+    category: workplace-and-productivity
   - github_id: ClickHouse/loom
     description: >-
       Self-hosted MCP server that gives AI agents shared long-term memory,
