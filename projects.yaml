@@ -4465,3 +4465,6 @@ projects:
       Search your Clipy screen recordings and read their transcripts, summaries,
       key moments and frames from any MCP client.
     category: multimedia-process
+  - github_id: CodesWhat/portkey-admin-mcp
+    description: MCP server for managing Portkey prompts, configs, keys, analytics and governance.
+    category: developer-tools
