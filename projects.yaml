@@ -4344,3 +4344,10 @@ projects:
       buyers and suppliers, and review market competition over Streamable HTTP
       with OAuth 2.1.
     category: search-data-extraction
+  - github_id: agentxhq/agentx-mcp
+    description: >-
+      AgentX's hosted remote MCP server (OAuth). Connect your AI assistant to a
+      cloud console for a fleet of AI coding agents that run on your own
+      machines, to check on your agents, hand them work and read what they
+      publish.
+    category: coding-agents
