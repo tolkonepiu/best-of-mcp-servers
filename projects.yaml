@@ -4429,3 +4429,10 @@ projects:
       insider trades, Treasury yields, ECB exchange rates, CFTC futures
       positioning and economic indicators. Read-only, no account or API key.
     category: finance-and-fintech
+  - github_id: peerwarebusiness/harbor-for-shopify
+    description: >-
+      Hosted MCP server for Shopify stores: ask about products, stock, orders
+      and sales, or edit prices, SEO text, discounts and pages, with per-area
+      permissions, previews and undo for most changes. OAuth sign-in. The
+      repository holds the setup steps, a Claude Code plugin and seven skills.
+    category: other-tools-and-integrations
