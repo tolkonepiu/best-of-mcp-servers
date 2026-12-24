@@ -4475,3 +4475,10 @@ projects:
       MCP server for managing Portkey prompts, configs, keys, analytics and
       governance.
     category: developer-tools
+  - github_id: oyenhomes/oyen-homes-plugin
+    description: >-
+      Oyen Homes hosted MCP server and plugin for listing homes for sale or rent
+      on the Oyen Homes marketplace. Turns notes into listing drafts, adds
+      photos, submits homes, changes prices, and reads and answers buyer
+      enquiries. Reads and writes; sign-in with a free seller account.
+    category: other-tools-and-integrations
