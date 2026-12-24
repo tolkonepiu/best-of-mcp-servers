@@ -124,6 +124,13 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: Chargezen/chargezen-mcp-claude-code-starter
+    description:
+      Official OAuth 2.1 remote MCP and SKILL.md starter pack for connecting
+      Claude Code, Claude, ChatGPT, and Cursor to Chargezen One workspace,
+      Company Brain, SmartyTap email, Concierge voice/inbox, Subscriptions, and
+      CheckoutOS.
+    category: workplace-and-productivity
   - github_id: Sophon-LLC/sophon-mcp
     description: >-
       Zero-dependency MIT MCP server (stdio and Streamable HTTP) for offline PDF
