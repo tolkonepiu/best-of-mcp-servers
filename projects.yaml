@@ -4373,3 +4373,10 @@ projects:
       Free, read-only remote MCP server (no auth) for legaltech funding rounds,
       acquisitions and legal conferences, with a source link on every record.
     category: search-data-extraction
+  - github_id: icons8/icons8-mcp
+    description: >-
+      Official Icons8 MCP server: search 420,000+ icons in 130+ styles and
+      110,000+ Ouch illustrations from your coding agent. Remote server with
+      sign-in; search and PNG previews are free, SVG and Lottie need a paid
+      plan.
+    category: architecture-and-design
