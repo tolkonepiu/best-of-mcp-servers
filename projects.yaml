@@ -4362,3 +4362,9 @@ projects:
       Read-only MCP server for price bars, SPY options levels, strategy
       backtests and trading lessons. Education only, no order tools.
     category: finance-and-fintech
+  - github_id: openplacerules/openplacerules.github.io
+    description: >-
+      Read-only MCP server that looks up place rules for a location and activity
+      (camera glasses, recording, AI capture, robots, drones) from an open
+      registry of 900+ entries, mostly linked to official sources.
+    category: location-services
