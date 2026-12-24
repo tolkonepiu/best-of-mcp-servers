@@ -4453,3 +4453,8 @@ projects:
       hosted remote OAuth 2.1 MCP server, zero-dependency CLI (npx veselo-ai),
       and open-source SDKs for TypeScript, Python, Go, Rust, and PHP.
     category: aggregators
+  - github_id: clipy-recorder/clipy-mcp
+    description: >-
+      Search your Clipy screen recordings and read their transcripts, summaries,
+      key moments and frames from any MCP client.
+    category: multimedia-process
