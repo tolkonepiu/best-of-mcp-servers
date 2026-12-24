@@ -4368,3 +4368,8 @@ projects:
       (camera glasses, recording, AI capture, robots, drones) from an open
       registry of 900+ entries, mostly linked to official sources.
     category: location-services
+  - github_id: exhibitview-net/legaltech-intelligence
+    description: >-
+      Free, read-only remote MCP server (no auth) for legaltech funding rounds,
+      acquisitions and legal conferences, with a source link on every record.
+    category: search-data-extraction
