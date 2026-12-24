@@ -4351,3 +4351,8 @@ projects:
       machines, to check on your agents, hand them work and read what they
       publish.
     category: coding-agents
+  - github_id: xozxro/sidechair-mcp
+    description: >-
+      Read-only MCP server for price bars, SPY options levels, strategy
+      backtests and trading lessons. Education only, no order tools.
+    category: finance-and-fintech
