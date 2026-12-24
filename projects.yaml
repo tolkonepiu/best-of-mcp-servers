@@ -124,6 +124,12 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: Sophon-LLC/sophon-mcp
+    description: >-
+      Zero-dependency MIT MCP server (stdio and Streamable HTTP) for offline PDF
+      redaction and metadata leak auditing, OOXML fidelity fixture lookups, and
+      16-benchmark voice-agent dataset queries.
+    category: security
   - github_id: ltt2003m-hash/thermal-engineering-mcp
     description: >-
       Zero-dependency Python STDIO MCP server for DN25-DN300 5-standard flange
