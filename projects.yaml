@@ -4392,3 +4392,10 @@ projects:
       animated chart types by data type, and returns its MIT source; renders to
       MP4, GIF or PNG.
     category: data-visualization
+  - github_id: martincrescenzo-dotcom/paris-restaurants
+    description: >-
+      Zero-dependency Python MCP server over 783 curated Paris restaurants
+      across all 20 arrondissements: filter by neighborhood, landmark, nearest
+      metro, cuisine, occasion, Sunday opening, walk-in, and OpenStreetMap
+      (ODbL) or own-website signals.
+    category: location-services
