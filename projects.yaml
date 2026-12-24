@@ -4386,3 +4386,9 @@ projects:
       transactions, token data and docs search. Quotes and public RPC methods
       work with no key.
     category: finance-and-fintech
+  - github_id: n3n-labs/chartreuse
+    description: >-
+      Chart library for AI agents: profiles your data, suggests one of 218
+      animated chart types by data type, and returns its MIT source; renders to
+      MP4, GIF or PNG.
+    category: data-visualization
