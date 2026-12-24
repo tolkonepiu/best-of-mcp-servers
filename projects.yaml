@@ -4446,3 +4446,10 @@ projects:
       Cline and Codex and an mcp-remote stdio bridge. Plugins for SketchUp,
       Revit, Rhino, Archicad and 3ds Max, plus apps for ChatGPT and Claude.
     category: architecture-and-design
+  - github_id: KOLAYDER69/veselo-ai
+    description: >-
+      Official Veselo AI MCP server and OpenAI-compatible gateway to 209+ text,
+      image, video, and TTS models through one pay-as-you-go API. Includes a
+      hosted remote OAuth 2.1 MCP server, zero-dependency CLI (npx veselo-ai),
+      and open-source SDKs for TypeScript, Python, Go, Rust, and PHP.
+    category: aggregators
