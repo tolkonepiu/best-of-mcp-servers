@@ -4465,3 +4465,8 @@ projects:
       Search your Clipy screen recordings and read their transcripts, summaries,
       key moments and frames from any MCP client.
     category: multimedia-process
+  - github_id: smart-sites/grades-reviews-mcp
+    description: >-
+      Hosted MCP server for review management with Grades.com. Read and search a
+      business's reviews, draft replies and send review requests.
+    category: marketing
