@@ -4436,3 +4436,13 @@ projects:
       permissions, previews and undo for most changes. OAuth sign-in. The
       repository holds the setup steps, a Claude Code plugin and seven skills.
     category: other-tools-and-integrations
+  - github_id: samkostabi/3dstudio-ai-render-mcp
+    description: >-
+      Official 3Dstudio.co AI Render server: turn a SketchUp, Revit, Rhino,
+      Archicad or 3ds Max view, a sketch, a floor plan or a room photo into a
+      photoreal architectural render, then edit it in words, relight it, show
+      another camera angle or animate it. Hosted remote MCP server with OAuth
+      sign-in; the repository holds the setup steps for Claude, Cursor, VS Code,
+      Cline and Codex and an mcp-remote stdio bridge. Plugins for SketchUp,
+      Revit, Rhino, Archicad and 3ds Max, plus apps for ChatGPT and Claude.
+    category: architecture-and-design
