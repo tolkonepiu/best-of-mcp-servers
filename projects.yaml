@@ -2610,6 +2610,14 @@ projects:
       resolve, and section search across the project. Read-only, local and off
       until enabled per project.
     category: developer-tools
+  - github_id: civai-technologies/code-interpreter-agent-mcp-by-nova-civai
+    description: >-
+      Hosted remote MCP server from CIVAI that generates, runs and debugs code,
+      and runs bash, sh or zsh commands in a private cloud sandbox. Streamable
+      HTTP; tool discovery is open, tool calls need OAuth 2.1 or a Nova API key.
+      The repository holds the MIT client packaging only; the hosted server is
+      proprietary.
+    category: code-execution
   - github_id: ooples/token-optimizer-mcp
     description: >-
       Token optimization through caching and compression, with tools for API
