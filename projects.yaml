@@ -4399,3 +4399,10 @@ projects:
       metro, cuisine, occasion, Sunday opening, walk-in, and OpenStreetMap
       (ODbL) or own-website signals.
     category: location-services
+  - github_id: liamcheah/airradar-plugin
+    description: >-
+      Air Radar hosted MCP server and plugin for researching US-listed companies
+      and the US economy from official public data: SEC filings and financials,
+      insider trades, Treasury yields, ECB exchange rates, CFTC futures
+      positioning and economic indicators. Read-only, no account or API key.
+    category: finance-and-fintech
