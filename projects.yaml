@@ -4099,9 +4099,8 @@ projects:
     category: marketing
   - github_id: shareefsakk2/shellleap
     description: >-
-      Desktop SSH and SFTP client with a local MCP server. Agents use your saved
-      servers without receiving passwords or keys, with access set per agent and
-      per server.
+      Desktop SSH and SFTP client with a local MCP server. Agents work on your
+      saved servers through it, with access set per agent and per server.
     category: command-line
   - github_id: StoicEnso/auroraoval-mcp
     description: >-
