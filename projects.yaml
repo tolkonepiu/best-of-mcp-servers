@@ -130,6 +130,13 @@ projects:
       redaction and metadata leak auditing, OOXML fidelity fixture lookups, and
       16-benchmark voice-agent dataset queries.
     category: security
+  - github_id: simonvreeman/politieke-club-mcp
+    description: >-
+      Hosted MCP server with facts about Dutch politics and their sources: the
+      2027 provincial elections, literal quotes from election programmes with
+      page numbers, votes in parliament, seats, members and party finances.
+      Read-only, no account. Answers are in Dutch.
+    category: search-data-extraction
   - github_id: ltt2003m-hash/thermal-engineering-mcp
     description: >-
       Zero-dependency Python STDIO MCP server for DN25-DN300 5-standard flange
