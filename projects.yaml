@@ -4455,6 +4455,6 @@ projects:
     category: aggregators
   - github_id: clipy-recorder/clipy-mcp
     description: >-
-      Search your Clipy screen recordings and read their transcripts,
-      summaries, key moments and frames from any MCP client.
+      Search your Clipy screen recordings and read their transcripts, summaries,
+      key moments and frames from any MCP client.
     category: multimedia-process
