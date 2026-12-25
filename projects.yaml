@@ -4509,7 +4509,7 @@ projects:
     category: command-line
   - github_id: abirhasan7636/movoa-ugc-ad-mcp
     description: >-
-      Zero-dependency MIT MCP server and Agent Skill for planning UGC video
-      storyboards and generating native-audio AI clips via Movoa hosted MCP
-      (https://movoa.ai/api/mcp) or local stdio.
+      Zero-dependency MIT MCP server and Agent Skill for planning 3-shot UGC
+      video storyboards and generating native-audio AI clips via Movoa stdio or
+      hosted Streamable HTTP.
     category: multimedia-process
