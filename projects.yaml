@@ -4560,3 +4560,10 @@ projects:
       for Claude, Cursor, and AI assistants. Deterministic card draws with
       upright/reversed meanings, elements, and structured spread prompts.
     category: art-and-culture
+  - github_id: founden-bot/labweave-mcp
+    description: >-
+      Hosted Streamable HTTP MCP servers from labweave.co with no account or
+      key: search US and European commercial labs and core-facility prices,
+      prepare quote briefs, and query listed-company scientific output by ticker
+      and theme plus US federal lab-instrument spending.
+    category: bio
