@@ -4482,3 +4482,9 @@ projects:
       photos, submits homes, changes prices, and reads and answers buyer
       enquiries. Reads and writes; sign-in with a free seller account.
     category: other-tools-and-integrations
+  - github_id: lusor-ai/lusor
+    description: >-
+      Control real iPhones and Androids for AI agents. Connect your own phone
+      over Wi-Fi, USB, or Mac WebDriverAgent, or run hosted Cloud Phones via
+      MCP, CLI, or SDK to interact, scrape, map, and crawl mobile apps.
+    category: os-automation
