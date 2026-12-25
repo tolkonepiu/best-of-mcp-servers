@@ -4256,8 +4256,8 @@ projects:
     category: finance-and-fintech
   - github_id: BergerBerger/visionboard-finance-mcp
     description: >-
-      Remote Streamable-HTTP MCP server for US macro cycle, S&P sectors, WTI
-      and 3-2-1 oil crack spreads, Phase 2/3 biotech catalysts and options.
+      Remote Streamable-HTTP MCP server for US macro cycle, S&P sectors, WTI and
+      3-2-1 oil crack spreads, Phase 2/3 biotech catalysts and options.
     category: finance-and-fintech
   - github_id: Pdxreader/diplomatica
     description: >-
