@@ -4519,3 +4519,10 @@ projects:
       assistant prepares each post, and the account owner approves it on
       settosend.com before it can be scheduled.
     category: social-media
+  - github_id: kallok-code/libellule-mcp
+    description: >-
+      Hosted MCP server (Streamable HTTP) that audits a public website's AI
+      readiness (GEO/AEO): it reads the page HTML, robots.txt, llms.txt and
+      sitemap.xml, scores 20 checks out of 100, and returns the evidence for
+      each check. Includes a free robots.txt check for 10 AI crawlers.
+    category: marketing
