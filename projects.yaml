@@ -124,6 +124,13 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: Liebreich-Software/liebreich-mcp-compliance
+    description: >-
+      MIT-licensed MCP server and CLI for German XRechnung 3.0.2 (UBL/CII) and
+      ZUGFeRD 2.3 / Factur-X (EN 16931 / KoSIT) validation, EU VAT/LEI lookup,
+      WCAG 2.2 / GDPR, and NIS2/DORA checks. Hosted at liebreichsoftware.com/mcp
+      or locally via npx.
+    category: finance-and-fintech
   - github_id: Chargezen/chargezen-mcp-claude-code-starter
     description:
       Official OAuth 2.1 remote MCP and SKILL.md starter pack for connecting
