@@ -4526,3 +4526,9 @@ projects:
       sitemap.xml, scores 20 checks out of 100, and returns the evidence for
       each check. Includes a free robots.txt check for 10 AI crawlers.
     category: marketing
+  - github_id: pantafive/gitika
+    description: >-
+      macOS menu bar app with a built-in MCP server: Claude Code and Codex watch
+      GitHub pull requests and issues, are woken by reviews, comments and failed
+      checks, and can list notifications and edit notification rules.
+    category: version-control
