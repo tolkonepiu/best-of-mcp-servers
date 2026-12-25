@@ -4567,3 +4567,9 @@ projects:
       prepare quote briefs, and query listed-company scientific output by ticker
       and theme plus US federal lab-instrument spending.
     category: bio
+  - github_id: elevenyellow/openrouter-vs-jarbird-live
+    description: >-
+      OpenRouter cost calculator and offline Python CLI for Jarbird receipt
+      audits, CSV and JSONL repricing, and prompt caching estimates. Includes
+      an openrouter-bill-diff MCP server.
+    category: developer-tools
