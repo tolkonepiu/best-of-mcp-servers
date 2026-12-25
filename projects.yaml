@@ -4501,3 +4501,9 @@ projects:
       official-data tools covering CISA KEV, NIST NVD CVE 2.0, OFAC sanctions,
       SEC EDGAR filings, OpenFDA, SAM.gov, EU TED tenders, and Norway Brreg.
     category: search-data-extraction
+  - github_id: cqkking/gemini-wsl-mcp
+    description: >-
+      Self-hosted Remote MCP server (Streamable HTTP + OAuth 2.0 PKCE, plus
+      --stdio) connecting Gemini Web/Mobile and other MCP clients to WSL2, Linux
+      servers, and OpenWrt routers over Tailscale SSH with Safe Mode allowlists.
+    category: command-line
