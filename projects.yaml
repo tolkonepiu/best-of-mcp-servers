@@ -4554,9 +4554,9 @@ projects:
       visa routes that fit, full costs in dirhams, and Canada and Australia
       points scores. No account or key.
     category: other-tools-and-integrations
-- github_id: mazycc/tarot-mcp-server
-  description: >-
-    Open-source MIT MCP server and 78-card Rider-Waite tarot factual dataset
-    for Claude, Cursor, and AI assistants. Deterministic card draws with
-    upright/reversed meanings, elements, and structured spread prompts.
-  category: art-and-culture
+  - github_id: mazycc/tarot-mcp-server
+    description: >-
+      Open-source MIT MCP server and 78-card Rider-Waite tarot factual dataset
+      for Claude, Cursor, and AI assistants. Deterministic card draws with
+      upright/reversed meanings, elements, and structured spread prompts.
+    category: art-and-culture
