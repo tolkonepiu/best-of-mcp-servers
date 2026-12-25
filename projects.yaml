@@ -3885,3 +3885,10 @@ projects:
       TikTok, YouTube, X, Instagram, Reddit, RedNote, Douyin, WeChat and other
       platforms. Endpoint lookup needs no key; data calls are paid per call.
     category: social-media
+  - github_id: BumpIntoPresent/bump-tools-mcp
+    description: >-
+      Hosted Streamable HTTP MCP server and 8 modular Agent Skills exposing 36
+      deterministic audio mastering, LUFS, cover art, stem prep, royalty CSV
+      audit, mix QC, DJ library, live stage, tuner, MIDI, and guitar rig tools
+      for independent artists. Free with a Bump.fm Artist Account.
+    category: multimedia-process
