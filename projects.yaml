@@ -4526,3 +4526,11 @@ projects:
       sitemap.xml, scores 20 checks out of 100, and returns the evidence for
       each check. Includes a free robots.txt check for 10 AI crawlers.
     category: marketing
+  - github_id: CharlesHarry7/aivd-ai-mcp
+    description: >-
+      Hosted read-only MCP server (Streamable HTTP at https://aivd.ai/api/mcp)
+      for AIVD.ai multi-model AI video generation (Seedance, Kling, Veo, Sora):
+      exposes live model catalogs, clip duration/resolution credit estimation,
+      transparent pay-as-you-go pack pricing, and use-case recommendations with
+      zero API key required. Published in the Official MCP Registry.
+    category: multimedia-process
