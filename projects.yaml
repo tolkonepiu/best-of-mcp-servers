@@ -4548,3 +4548,9 @@ projects:
       BibTeX, and LaTeX drafts, and formats verified APA 7th, IEEE, and BibTeX
       citations.
     category: search-data-extraction
+  - github_id: mustafa-bhatti12/hof-migration-mcp
+    description: >-
+      Hosted MCP server for moving from Dubai to the USA, Canada or Australia:
+      visa routes that fit, full costs in dirhams, and Canada and Australia
+      points scores. No account or key.
+    category: other-tools-and-integrations
