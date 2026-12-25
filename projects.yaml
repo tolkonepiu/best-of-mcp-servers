@@ -4495,3 +4495,9 @@ projects:
       key; stdio via npx or hosted Streamable HTTP. Free with a visible "Powered
       by SportScore" link.
     category: sports
+  - github_id: bergvictor/vimplement-mcp-toolkit
+    description: >-
+      Zero-key MIT MCP toolkit and Streamable HTTP remote server with 15 live
+      official-data tools covering CISA KEV, NIST NVD CVE 2.0, OFAC sanctions,
+      SEC EDGAR filings, OpenFDA, SAM.gov, EU TED tenders, and Norway Brreg.
+    category: search-data-extraction
