@@ -4254,6 +4254,11 @@ projects:
       Remote MCP server for Base L2 USDC x402 crypto and web APIs, zero-RNG
       quantitative agent skill cups, and sealed-bid auction benchmarks.
     category: finance-and-fintech
+  - github_id: BergerBerger/visionboard-finance-mcp
+    description: >-
+      Remote Streamable-HTTP MCP server for US macro cycle, S&P sectors, WTI and
+      3-2-1 oil crack spreads, Phase 2/3 biotech catalysts and options.
+    category: finance-and-fintech
   - github_id: Pdxreader/diplomatica
     description: >-
       Free remote MCP server (Streamable HTTP, no key) with cited facts on 261
