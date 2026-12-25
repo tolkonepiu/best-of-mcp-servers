@@ -4564,6 +4564,6 @@ projects:
     description: >-
       Hosted Streamable HTTP MCP servers from labweave.co with no account or
       key: search US and European commercial labs and core-facility prices,
-      prepare quote briefs, and query listed-company scientific output by
-      ticker and theme plus US federal lab-instrument spending.
+      prepare quote briefs, and query listed-company scientific output by ticker
+      and theme plus US federal lab-instrument spending.
     category: bio
