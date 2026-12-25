@@ -4507,3 +4507,9 @@ projects:
       --stdio) connecting Gemini Web/Mobile and other MCP clients to WSL2, Linux
       servers, and OpenWrt routers over Tailscale SSH with Safe Mode allowlists.
     category: command-line
+  - github_id: abirhasan7636/movoa-ugc-ad-mcp
+    description: >-
+      Zero-dependency MIT MCP server and Agent Skill for planning UGC video
+      storyboards and generating native-audio AI clips via Movoa hosted MCP
+      (https://movoa.ai/api/mcp) or local stdio.
+    category: multimedia-process
