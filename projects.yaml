@@ -4488,3 +4488,10 @@ projects:
       over Wi-Fi, USB, or Mac WebDriverAgent, or run hosted Cloud Phones via
       MCP, CLI, or SDK to interact, scrape, map, and crawl mobile apps.
     category: os-automation
+  - github_id: Backspace-me/sportscore-mcp
+    description: >-
+      Live scores, fixtures, standings, top scorers, player stats and knockout
+      brackets for football (soccer), basketball, cricket and tennis. No API
+      key; stdio via npx or hosted Streamable HTTP. Free with a visible "Powered
+      by SportScore" link.
+    category: sports
