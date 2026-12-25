@@ -3,6 +3,7 @@
 
 ## Related Resources
 
+- [**Awesome MCP Business**](https://github.com/theagentexperiencecompany/awesome-mcp-business): Tools, pricing examples, and adoption case studies for teams operating MCP servers.
 - [**Awesome MCP Servers**](https://github.com/punkpeye/awesome-mcp-servers): A curated list of awesome Model Context Protocol (MCP) servers.
 - [**Awesome MCP Clients**](https://github.com/punkpeye/awesome-mcp-clients): A curated list of awesome Model Context Protocol (MCP) clients.
 
