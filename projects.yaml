@@ -4515,7 +4515,7 @@ projects:
     category: multimedia-process
   - github_id: SamWylde/settosend-mcp
     description: >-
-      Hosted MCP server that schedules Bluesky and Pinterest posts. The assistant
-      prepares each post, and the account owner approves it on settosend.com
-      before it can be scheduled.
+      Hosted MCP server that schedules Bluesky and Pinterest posts. The
+      assistant prepares each post, and the account owner approves it on
+      settosend.com before it can be scheduled.
     category: social-media
