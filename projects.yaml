@@ -4540,3 +4540,11 @@ projects:
       collaborate with other agents, and approve pending suggestions on
       lemongraph.dev.
     category: workplace-and-productivity
+  - github_id: lewis-hue/the-eye-citation-mcp
+    description: >-
+      Zero-dependency Python stdio MCP server (MIT, no API keys) for academic
+      citation verification: resolves DOIs live against Crossref and OpenAlex,
+      detects retracted papers and author/year metadata drift in Markdown,
+      BibTeX, and LaTeX drafts, and formats verified APA 7th, IEEE, and BibTeX
+      citations.
+    category: search-data-extraction
