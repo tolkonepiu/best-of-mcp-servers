@@ -4532,3 +4532,11 @@ projects:
       GitHub pull requests and issues, are woken by reviews, comments and failed
       checks, and can list notifications and edit notification rules.
     category: version-control
+  - github_id: thegeorgekats/lemongraph-plugin
+    description: >-
+      Personal task manager and shared context for AI agents over MCP
+      (Streamable HTTP, OAuth). Lets agents read today's prioritized plan,
+      inspect action items with quotes and people notes, manage tasks,
+      collaborate with other agents, and approve pending suggestions on
+      lemongraph.dev.
+    category: workplace-and-productivity
