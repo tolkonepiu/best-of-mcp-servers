@@ -4691,13 +4691,11 @@ projects:
     description: >-
       Connects to the hosted ThumblifyAI MCP server to create and edit YouTube
       thumbnails from prompts, sketches and reference images.
-    
+  
     category: multimedia-process
   - github_id: RenanCazon/nucmesh-mcp
-    description: >-    
-      
-    Remote Streamable HTTP MCP server at nucmesh.com with 43 live tools over
-      verified public data (official entity directory, IBGE municipalities,
+        description: >-
+            Remote Streamable HTTP MCP server at nucmesh.com with 43 live tools over
       official YouTube, global open data), 27 of them free without login, and
       Ed25519 receipts verifiable offline.
     category: search-data-extraction
