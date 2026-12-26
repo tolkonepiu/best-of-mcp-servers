@@ -4595,3 +4595,10 @@ projects:
       confidence level and a citation prompt, so AI agents can quote the
       knowledge with provenance instead of paraphrasing unsourced trivia.
     category: knowledge-and-memory
+  - github_id: wazyee/skael-mcp
+    description: >-
+      Setup repository for the hosted Skael API MCP server (Streamable HTTP,
+      OAuth 2.1 or API key). Lets agents build B2B lead lists from Google Maps,
+      company websites, job boards and German company registers, with verified
+      email addresses. The server itself is a proprietary hosted service.
+    category: marketing
