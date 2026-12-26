@@ -208,6 +208,13 @@ projects:
       has no payment, transfer or card tool. Remote Streamable HTTP with OAuth
       or local stdio via npx.
     category: finance-and-fintech
+  - github_id: CondorEdge/condoredge-mcp
+    description: >-
+      Institutional macro, 10 central-bank OIS curves, options gamma and
+      volatility surfaces, SPX box loans, and 4-venue prediction-market fair
+      values (Polymarket, Polymarket US, Hyperliquid, Limitless); 61 read-only
+      Streamable HTTP MCP tools at condoredge.com.
+    category: finance-and-fintech
   - github_id: crcurrency/crcurrency-mcp
     description: >-
       Free, read-only remote Streamable HTTP MCP server with live prices, market
