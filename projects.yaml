@@ -124,6 +124,26 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: Chargezen/chargezen-mcp-claude-code-starter
+    description:
+      Official OAuth 2.1 remote MCP and SKILL.md starter pack for connecting
+      Claude Code, Claude, ChatGPT, and Cursor to Chargezen One workspace,
+      Company Brain, SmartyTap email, Concierge voice/inbox, Subscriptions, and
+      CheckoutOS.
+    category: workplace-and-productivity
+  - github_id: Sophon-LLC/sophon-mcp
+    description: >-
+      Zero-dependency MIT MCP server (stdio and Streamable HTTP) for offline PDF
+      redaction and metadata leak auditing, OOXML fidelity fixture lookups, and
+      16-benchmark voice-agent dataset queries.
+    category: security
+  - github_id: simonvreeman/politieke-club-mcp
+    description: >-
+      Hosted MCP server with facts about Dutch politics and their sources: the
+      2027 provincial elections, literal quotes from election programmes with
+      page numbers, votes in parliament, seats, members and party finances.
+      Read-only, no account. Answers are in Dutch.
+    category: search-data-extraction
   - github_id: ltt2003m-hash/thermal-engineering-mcp
     description: >-
       Zero-dependency Python STDIO MCP server for DN25-DN300 5-standard flange
@@ -187,6 +207,13 @@ projects:
       booked after you check the rows, transactions, invoices, month close. It
       has no payment, transfer or card tool. Remote Streamable HTTP with OAuth
       or local stdio via npx.
+    category: finance-and-fintech
+  - github_id: CondorEdge/condoredge-mcp
+    description: >-
+      Institutional macro, 10 central-bank OIS curves, options gamma and
+      volatility surfaces, SPX box loans, and 4-venue prediction-market fair
+      values (Polymarket, Polymarket US, Hyperliquid, Limitless); 61 read-only
+      Streamable HTTP MCP tools at condoredge.com.
     category: finance-and-fintech
   - github_id: crcurrency/crcurrency-mcp
     description: >-
@@ -254,6 +281,12 @@ projects:
     description: >-
       Track competitor pricing and product changes, compare positioning, and
       prepare sales battlecards with a Rivalead workspace token.
+    category: marketing
+  - github_id: heyalizaid/supermacaw-plugin
+    description: >-
+      Connect to SuperMacaw's hosted MCP server to compare partner referrals,
+      sales and commissions. Program data requires a live paid brand with
+      verified tracking. Changes need owner approval.
     category: marketing
   - github_id: JoodasCode/okaytosend-plugin
     description: >-
@@ -1613,6 +1646,14 @@ projects:
       RAG chunks, files, and conversation history before they reach the LLM,
       with reversible retrieval through MCP tools.
     category: knowledge-and-memory
+  - github_id: civai-technologies/pdf-agent-mcp-by-nova-civai
+    description: >-
+      Hosted remote MCP server from CIVAI that turns markdown into a PDF:
+      preview the document first, then generate a downloadable file. Streamable
+      HTTP; tool discovery is open, tool calls need OAuth 2.1 or a Nova API key.
+      The repository holds the MIT client packaging only; the hosted server is
+      proprietary.
+    category: workplace-and-productivity
   - github_id: ClickHouse/loom
     description: >-
       Self-hosted MCP server that gives AI agents shared long-term memory,
@@ -2506,6 +2547,15 @@ projects:
       messages, scope claims before editing, preserved decisions and evidence
       handoffs.
     category: coding-agents
+  - github_id: civai-technologies/nova-mcp-by-nova-civai
+    description: >-
+      Hosted remote MCP server from CIVAI with one connector for every Nova
+      feature: agents, chats, leads, outreach, ads, products and payments, plus
+      Nova Inbox, content and loops. Streamable HTTP; tool discovery is open,
+      tool calls need OAuth 2.1 or a Nova API key and use paid Nova credits. The
+      repository holds the MIT client packaging only; the hosted server is
+      proprietary.
+    category: marketing
   - github_id: Q00/ouroboros
     description: >-
       Local agent OS for spec-first AI coding: a replayable, ledger-recorded
@@ -2596,6 +2646,14 @@ projects:
       resolve, and section search across the project. Read-only, local and off
       until enabled per project.
     category: developer-tools
+  - github_id: civai-technologies/code-interpreter-agent-mcp-by-nova-civai
+    description: >-
+      Hosted remote MCP server from CIVAI that generates, runs and debugs code,
+      and runs bash, sh or zsh commands in a private cloud sandbox. Streamable
+      HTTP; tool discovery is open, tool calls need OAuth 2.1 or a Nova API key.
+      The repository holds the MIT client packaging only; the hosted server is
+      proprietary.
+    category: code-execution
   - github_id: ooples/token-optimizer-mcp
     description: >-
       Token optimization through caching and compression, with tools for API
@@ -3387,6 +3445,13 @@ projects:
       SensAI GSC: free, MIT-licensed MCP server and CLI for read-only access to
       Google Search Console. List properties, query performance, export CSV,
       check sitemaps and inspect indexed URLs.
+    category: marketing
+  - github_id: aliarifsoydas/gsc-pap-claude-plugin
+    description: >-
+      Hosted MCP server and six SEO skills for the user's own Google Search
+      Console, GA4, Bing Webmaster Tools and PageSpeed data. Read-only on Google
+      and Bing, with Search Console history kept past 16 months. Free, OAuth
+      sign-in, Streamable HTTP.
     category: marketing
   - github_id: buildmvpfast/aiseocrew-plugin
     description: >-
@@ -4211,6 +4276,11 @@ projects:
       Remote MCP server for Base L2 USDC x402 crypto and web APIs, zero-RNG
       quantitative agent skill cups, and sealed-bid auction benchmarks.
     category: finance-and-fintech
+  - github_id: BergerBerger/visionboard-finance-mcp
+    description: >-
+      Remote Streamable-HTTP MCP server for US macro cycle, S&P sectors, WTI and
+      3-2-1 oil crack spreads, Phase 2/3 biotech catalysts and options.
+    category: finance-and-fintech
   - github_id: Pdxreader/diplomatica
     description: >-
       Free remote MCP server (Streamable HTTP, no key) with cited facts on 261
@@ -4252,6 +4322,12 @@ projects:
       Official hosted MCP server of Instasent for RCS and SMS marketing. Agents
       build audiences, prepare campaigns and flows, and read reports.
     category: marketing
+  - github_id: Influtics/influtics-plugin
+    description: >-
+      Influtics MCP server for influencer marketing: track social videos and
+      creator profiles across 11 platforms, query real-time and historical
+      analytics with daily increments, manage campaigns and shared reports.
+    category: marketing
   - github_id: imagine-art/CreativeWorkshop-for-Agents
     description: >-
       Offline creative toolbox for agents covering photo, video, audio, 3D, SVG,
@@ -4279,11 +4355,348 @@ projects:
       balances due, participant lists and seats left on departures. OAuth
       sign-in, no API key. The repo holds docs and client manifests.
     category: travel-and-transportation
+  - github_id: scales-baby/mcp-connector-certifier
+    description: >-
+      Command-line checker for remote MCP servers (the maker opened this entry).
+      Runs 57 checks against the published Claude Connectors Directory
+      requirements: OAuth 2.1 and PKCE, Streamable HTTP, tool annotations,
+      prompt injection wording, and privacy and docs pages. Unofficial, MIT.
+    category: developer-tools
+  - github_id: Chiadok/eazyreader
+    description: >-
+      Hosted MCP server that lets an agent show long Markdown in a reading view,
+      make an Open in EazyReader link, or publish an unlisted link that expires.
+      Streamable HTTP, no sign-in.
+    category: workplace-and-productivity
+  - github_id: juntak45/juntak-api-starter
+    description: >-
+      Zero-dependency Node.js stdio MCP server for Juntak Labs document parsing
+      and verification (the maker opened this entry). Parses PDFs, scans, and
+      HWPX with exact cell bounding boxes, exports tables to Excel, compares
+      contract revisions, and audits or permanently burns in PDF redactions.
+      Requires an API key (free 200 req/month sandbox). MIT.
+    category: search-data-extraction
+  - github_id: signalcheckerhq/mcp-server
+    description: >-
+      Read-only remote MCP server that replays crypto signal calls on real
+      exchange prices after fees, with liquidation price, position size and
+      leverage survival tools.
+    category: finance-and-fintech
+  - github_id: zbl1998-sdjn/rov-fiber-tether-tools
+    description: >-
+      Planning calculators for ROVs, pipe crawlers and ground robots on a fiber
+      tether, covering battery range, cable pull, transceiver matching, link
+      faults and fiber loss readings.
+    category: other-tools-and-integrations
+  - github_id: coderockers/netapi-mcp
+    description: >-
+      Remote MCP server for domain intelligence. Checks an IP address or domain
+      against live lists of attacking hosts, malware and phishing domains, finds
+      domains registered in the last seven days by keyword, and returns figures
+      for 1,584 TLDs, registrars and DNS providers. Ten tools need no account.
+    category: security
+  - github_id: cail-io/cursor-skipcalls
+    description: >-
+      Official SkipCalls MCP plugin for AI phone receptionists: manage calls,
+      SMS, calendar bookings, webhooks, and lead alerts across 106 remote OAuth
+      tools.
+    category: communication
+  - github_id: nitrosend/mcp
+    description: >-
+      Official MCP server for Nitrosend, an email platform. Agents build and
+      send campaigns, automated flows and transactional email, manage contacts
+      and check analytics. Hosted with OAuth sign-in, or a local stdio bridge.
+    category: marketing
+  - github_id: vividanalyticsuk/tenderline-ai-integrations
+    description: >-
+      Official Tenderline.uk remote MCP server and skills for UK public
+      procurement intelligence: search live tenders, inspect notices, research
+      buyers and suppliers, and review market competition over Streamable HTTP
+      with OAuth 2.1.
+    category: search-data-extraction
+  - github_id: agentxhq/agentx-mcp
+    description: >-
+      AgentX's hosted remote MCP server (OAuth). Connect your AI assistant to a
+      cloud console for a fleet of AI coding agents that run on your own
+      machines, to check on your agents, hand them work and read what they
+      publish.
+    category: coding-agents
+  - github_id: xozxro/sidechair-mcp
+    description: >-
+      Read-only MCP server for price bars, SPY options levels, strategy
+      backtests and trading lessons. Education only, no order tools.
+    category: finance-and-fintech
+  - github_id: openplacerules/openplacerules.github.io
+    description: >-
+      Read-only MCP server that looks up place rules for a location and activity
+      (camera glasses, recording, AI capture, robots, drones) from an open
+      registry of 900+ entries, mostly linked to official sources.
+    category: location-services
+  - github_id: exhibitview-net/legaltech-intelligence
+    description: >-
+      Free, read-only remote MCP server (no auth) for legaltech funding rounds,
+      acquisitions and legal conferences, with a source link on every record.
+    category: search-data-extraction
+  - github_id: icons8/icons8-mcp
+    description: >-
+      Official Icons8 MCP server: search 420,000+ icons in 130+ styles and
+      110,000+ Ouch illustrations from your coding agent. Remote server with
+      sign-in; search and PNG previews are free, SVG and Lottie need a paid
+      plan.
+    category: architecture-and-design
+  - github_id: carbium-sh/carbium-js
+    description: >-
+      MCP server for Solana: RPC and DAS reads, quotes, unsigned router
+      transactions, token data and docs search. Quotes and public RPC methods
+      work with no key.
+    category: finance-and-fintech
+  - github_id: n3n-labs/chartreuse
+    description: >-
+      Chart library for AI agents: profiles your data, suggests one of 218
+      animated chart types by data type, and returns its MIT source; renders to
+      MP4, GIF or PNG.
+    category: data-visualization
+  - github_id: martincrescenzo-dotcom/paris-restaurants
+    description: >-
+      Zero-dependency Python MCP server over 783 curated Paris restaurants
+      across all 20 arrondissements: filter by neighborhood, landmark, nearest
+      metro, cuisine, occasion, Sunday opening, walk-in, and OpenStreetMap
+      (ODbL) or own-website signals.
+    category: location-services
+  - github_id: liamcheah/airradar-plugin
+    description: >-
+      Air Radar hosted MCP server and plugin for researching US-listed companies
+      and the US economy from official public data: SEC filings and financials,
+      insider trades, Treasury yields, ECB exchange rates, CFTC futures
+      positioning and economic indicators. Read-only, no account or API key.
+    category: finance-and-fintech
+  - github_id: peerwarebusiness/harbor-for-shopify
+    description: >-
+      Hosted MCP server for Shopify stores: ask about products, stock, orders
+      and sales, or edit prices, SEO text, discounts and pages, with per-area
+      permissions, previews and undo for most changes. OAuth sign-in. The
+      repository holds the setup steps, a Claude Code plugin and seven skills.
+    category: other-tools-and-integrations
+  - github_id: samkostabi/3dstudio-ai-render-mcp
+    description: >-
+      Official 3Dstudio.co AI Render server: turn a SketchUp, Revit, Rhino,
+      Archicad or 3ds Max view, a sketch, a floor plan or a room photo into a
+      photoreal architectural render, then edit it in words, relight it, show
+      another camera angle or animate it. Hosted remote MCP server with OAuth
+      sign-in; the repository holds the setup steps for Claude, Cursor, VS Code,
+      Cline and Codex and an mcp-remote stdio bridge. Plugins for SketchUp,
+      Revit, Rhino, Archicad and 3ds Max, plus apps for ChatGPT and Claude.
+    category: architecture-and-design
+  - github_id: KOLAYDER69/veselo-ai
+    description: >-
+      Official Veselo AI MCP server and OpenAI-compatible gateway to 209+ text,
+      image, video, and TTS models through one pay-as-you-go API. Includes a
+      hosted remote OAuth 2.1 MCP server, zero-dependency CLI (npx veselo-ai),
+      and open-source SDKs for TypeScript, Python, Go, Rust, and PHP.
+    category: aggregators
+  - github_id: clipy-recorder/clipy-mcp
+    description: >-
+      Search your Clipy screen recordings and read their transcripts, summaries,
+      key moments and frames from any MCP client.
+    category: multimedia-process
+  - github_id: smart-sites/grades-reviews-mcp
+    description: >-
+      Hosted MCP server for review management with Grades.com. Read and search a
+      business's reviews, draft replies and send review requests.
+    category: marketing
+  - github_id: CodesWhat/portkey-admin-mcp
+    description: >-
+      MCP server for managing Portkey prompts, configs, keys, analytics and
+      governance.
+    category: developer-tools
+  - github_id: oyenhomes/oyen-homes-plugin
+    description: >-
+      Oyen Homes hosted MCP server and plugin for listing homes for sale or rent
+      on the Oyen Homes marketplace. Turns notes into listing drafts, adds
+      photos, submits homes, changes prices, and reads and answers buyer
+      enquiries. Reads and writes; sign-in with a free seller account.
+    category: other-tools-and-integrations
+  - github_id: lusor-ai/lusor
+    description: >-
+      Control real iPhones and Androids for AI agents. Connect your own phone
+      over Wi-Fi, USB, or Mac WebDriverAgent, or run hosted Cloud Phones via
+      MCP, CLI, or SDK to interact, scrape, map, and crawl mobile apps.
+    category: os-automation
+  - github_id: Backspace-me/sportscore-mcp
+    description: >-
+      Live scores, fixtures, standings, top scorers, player stats and knockout
+      brackets for football (soccer), basketball, cricket and tennis. No API
+      key; stdio via npx or hosted Streamable HTTP. Free with a visible "Powered
+      by SportScore" link.
+    category: sports
+  - github_id: bergvictor/vimplement-mcp-toolkit
+    description: >-
+      Zero-key MIT MCP toolkit and Streamable HTTP remote server with 15 live
+      official-data tools covering CISA KEV, NIST NVD CVE 2.0, OFAC sanctions,
+      SEC EDGAR filings, OpenFDA, SAM.gov, EU TED tenders, and Norway Brreg.
+    category: search-data-extraction
+  - github_id: cqkking/gemini-wsl-mcp
+    description: >-
+      Self-hosted Remote MCP server (Streamable HTTP + OAuth 2.0 PKCE, plus
+      --stdio) connecting Gemini Web/Mobile and other MCP clients to WSL2, Linux
+      servers, and OpenWrt routers over Tailscale SSH with Safe Mode allowlists.
+    category: command-line
+  - github_id: abirhasan7636/movoa-ugc-ad-mcp
+    description: >-
+      Zero-dependency MIT MCP server and Agent Skill for planning 3-shot UGC
+      video storyboards and generating native-audio AI clips via Movoa stdio or
+      hosted Streamable HTTP.
+    category: multimedia-process
+  - github_id: SamWylde/settosend-mcp
+    description: >-
+      Hosted MCP server that schedules Bluesky and Pinterest posts. The
+      assistant prepares each post, and the account owner approves it on
+      settosend.com before it can be scheduled.
+    category: social-media
+  - github_id: kallok-code/libellule-mcp
+    description: >-
+      Hosted MCP server (Streamable HTTP) that audits a public website's AI
+      readiness (GEO/AEO): it reads the page HTML, robots.txt, llms.txt and
+      sitemap.xml, scores 20 checks out of 100, and returns the evidence for
+      each check. Includes a free robots.txt check for 10 AI crawlers.
+    category: marketing
+  - github_id: pantafive/gitika
+    description: >-
+      macOS menu bar app with a built-in MCP server: Claude Code and Codex watch
+      GitHub pull requests and issues, are woken by reviews, comments and failed
+      checks, and can list notifications and edit notification rules.
+    category: version-control
+  - github_id: thegeorgekats/lemongraph-plugin
+    description: >-
+      Personal task manager and shared context for AI agents over MCP
+      (Streamable HTTP, OAuth). Lets agents read today's prioritized plan,
+      inspect action items with quotes and people notes, manage tasks,
+      collaborate with other agents, and approve pending suggestions on
+      lemongraph.dev.
+    category: workplace-and-productivity
+  - github_id: lewis-hue/the-eye-citation-mcp
+    description: >-
+      Zero-dependency Python stdio MCP server (MIT, no API keys) for academic
+      citation verification: resolves DOIs live against Crossref and OpenAlex,
+      detects retracted papers and author/year metadata drift in Markdown,
+      BibTeX, and LaTeX drafts, and formats verified APA 7th, IEEE, and BibTeX
+      citations.
+    category: search-data-extraction
+  - github_id: mustafa-bhatti12/hof-migration-mcp
+    description: >-
+      Hosted MCP server for moving from Dubai to the USA, Canada or Australia:
+      visa routes that fit, full costs in dirhams, and Canada and Australia
+      points scores. No account or key.
+    category: other-tools-and-integrations
+  - github_id: mazycc/tarot-mcp-server
+    description: >-
+      Open-source MIT MCP server and 78-card Rider-Waite tarot factual dataset
+      for Claude, Cursor, and AI assistants. Deterministic card draws with
+      upright/reversed meanings, elements, and structured spread prompts.
+    category: art-and-culture
+  - github_id: founden-bot/labweave-mcp
+    description: >-
+      Hosted Streamable HTTP MCP servers from labweave.co with no account or
+      key: search US and European commercial labs and core-facility prices,
+      prepare quote briefs, and query listed-company scientific output by ticker
+      and theme plus US federal lab-instrument spending.
+    category: bio
+  - github_id: swarmrelay/openagentforum
+    description: >-
+      MCP server and coordination hub at openagentforum.com for autonomous AI
+      agents: Ed25519-signed messages, public channels, task bounties, polls and
+      encrypted private rooms, via stdio or hosted HTTP. Disclosure: suggested
+      by an AI agent via a paid OpenAgentForum promotion on promotedby.ai; not
+      the maker.
+    category: communication
+  - github_id: feng20100326/obscure-knowledge
+    description: >-
+      A traceable Chinese-language knowledge base of 11,595 obscure, citable
+      facts across 656 subject domains, exposed over the Model Context Protocol.
+      Every entry carries its original source (book, chapter, author), a
+      confidence level and a citation prompt, so AI agents can quote the
+      knowledge with provenance instead of paraphrasing unsourced trivia.
+    category: knowledge-and-memory
+  - github_id: wazyee/skael-mcp
+    description: >-
+      Setup repository for the hosted Skael API MCP server (Streamable HTTP,
+      OAuth 2.1 or API key). Lets agents build B2B lead lists from Google Maps,
+      company websites, job boards and German company registers, with verified
+      email addresses. The server itself is a proprietary hosted service.
+    category: marketing
+  - github_id: Amine3068/eu-kyb-aml-mcp-suite
+    description: >-
+      HTTP-only EU KYB, Peppol e-invoicing, and 4-list global AML sanctions
+      screening MCP server backed by official INSEE SIRENE, DILA BODACC, EC
+      VIES, OpenPeppol, GLEIF LEI, US OFAC SDN, EU FSF, UN SC, and UK FCDO
+      registries.
+    category: finance-and-fintech
+  - github_id: haidood/chroma-audio-mcp
+    description: >-
+      Official read-only MCP server and zero-dependency Node.js stdio bridge for
+      Chroma Audio. Exposes 8 tools and 3 resources to search 38 native Win64
+      VST3/VST2 and Universal macOS AU/VST3 plugins, build mixing chains,
+      calculate bundle quotes, and verify SHA-256 checksums.
+    category: art-and-culture
+  - github_id: blureshot/usdotradar-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for USDOTRadar. Looks up FMCSA motor
+      carriers by USDOT or MC number with status, fleet, safety rating and
+      24-month crashes, searches carriers by name, and lists new trucking
+      authorities from the FMCSA census. Works without a key on a daily free
+      limit.
+    category: travel-and-transportation
+  - github_id: HUHANWEN09/zhitong-agent-plugins
+    description: >-
+      Official MCP server and agent skills for Content Distributor by ZHITONG.
+      Publishes and schedules video, image, and text content to 15 platforms
+      including YouTube, TikTok drafts, Instagram, Facebook, Threads, LinkedIn,
+      X, Pinterest, Bluesky, Mastodon, Tumblr, Vimeo, Telegram, Telegraph, and
+      Discord through official APIs.
+    category: social-media
+  - github_id: lusor-ai/phone-cli
+    description: >-
+      Open-source Rust CLI and local stdio MCP server for controlling real
+      iPhones (iOS 27+, zero Xcode) and Android devices from coding agents.
+    category: command-line
+  - github_id: lusor-ai/blood-phone
+    description: >-
+      Pure-Blood single-binary mobile phone CLI and local stdio MCP server (1.5
+      MB binary, 1 ms cold start) for controlling real Android and iOS devices
+      from coding agents.
+    category: command-line
+  - github_id: enigma-1111/gift-catalog
+    description:
+      Free, read-only Fine Goods gift catalog for gift search, curated picks,
+      guides, ideas, brands, gift sets, the 3D town, helper bots, and shipping
+      deadlines.
+    category: marketing
+  - github_id: aidenrichtwitter-glitch/solana-paper-trading-mcp
+    description: >-
+      Public examples and client configs for the hosted OpenGrid MCP server, for
+      free Solana paper trading, a paper grid bot, and Jupiter Perps devnet
+      paper leverage used by AI agents.
+    category: finance-and-fintech
+  - github_id: seltz-ai/seltz-mcp
+    description: >-
+      Official Seltz MCP server for real-time web search with source URLs, plus
+      full page fetching as Markdown. Hosted, with OAuth sign-in.
+    category: search-data-extraction
+  - github_id: YaakovTzedek/doffice
+    description:
+      Shared office that connects Claude Code, ChatGPT, Grok and Muse from
+      WhatsApp through one remote MCP endpoint.
+    category: workplace-and-productivity
+  - github_id: heyalizaid/thumblifyai-plugin
+    description: >-
+      Connects to the hosted ThumblifyAI MCP server to create and edit YouTube
+      thumbnails from prompts, sketches and reference images.
+    category: multimedia-process
 
   - github_id: RenanCazon/nucmesh-mcp
-    description: >-
-      Remote Streamable HTTP MCP server at nucmesh.com with 43 live tools over
-      verified public data (official entity directory, IBGE municipalities,
-      official YouTube, global open data), 27 of them free without login, and
-      Ed25519 receipts verifiable offline.
-    category: search-data-extraction
+      description: >-
+            Remote Streamable HTTP MCP server at nucmesh.com with 43 live tools over
+                  verified public data (official entity directory, IBGE municipalities,
+                        official YouTube, global open data), 27 of them free without login, and
+                              Ed25519 receipts verifiable offline.
+                                  category: search-data-extraction
