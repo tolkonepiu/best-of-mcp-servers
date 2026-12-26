@@ -4673,5 +4673,7 @@ projects:
     category: marketing
   - github_id: aidenrichtwitter-glitch/solana-paper-trading-mcp
     description: >-
-      Public examples and client configs for the hosted OpenGrid MCP server, for free Solana paper trading, a paper grid bot, and Jupiter Perps devnet paper leverage used by AI agents.
+      Public examples and client configs for the hosted OpenGrid MCP server,
+      for free Solana paper trading, a paper grid bot, and Jupiter Perps
+      devnet paper leverage used by AI agents.
     category: finance-and-fintech
