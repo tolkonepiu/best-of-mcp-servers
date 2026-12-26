@@ -4687,3 +4687,8 @@ projects:
       Shared office that connects Claude Code, ChatGPT, Grok and Muse from
       WhatsApp through one remote MCP endpoint.
     category: workplace-and-productivity
+  - github_id: heyalizaid/thumblifyai-plugin
+    description: >-
+      Connects to the hosted ThumblifyAI MCP server to create and edit YouTube
+      thumbnails from prompts, sketches and reference images.
+    category: multimedia-process
