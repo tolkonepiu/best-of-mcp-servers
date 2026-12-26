@@ -4667,33 +4667,39 @@ projects:
     category: command-line
   - github_id: enigma-1111/gift-catalog
     description:
-  - github_id: aidenrichtwitter-glitch/solana-paper-trading-mcp
-        description: >-
-          Public examples and client configs for the hosted OpenGrid MCP server, for
-                free Solana paper trading, a paper grid bot, and Jupiter Perps devnet
-                paper leverage used by AI agents.
-              category: finance-and-fintech
-            - github_id: seltz-ai/seltz-mcp
-              description: >-
-                Official Seltz MCP server for real-time web search with source URLs, plus
-                full page fetching as Markdown. Hosted, with OAuth sign-in.
-              category: search-data-extraction
-            - github_id: YaakovTzedek/doffice
-              description:
-                Shared office that connects Claude Code, ChatGPT, Grok and Muse from
-                WhatsApp through one remote MCP endpoint.
-              category: workplace-and-productivity
-            - github_id: heyalizaid/thumblifyai-plugin
-              description: >-
-                Connects to the hosted ThumblifyAI MCP server to create and edit YouTube
-                thumbnails from prompts, sketches and reference images.
-              category: multimedia-process
 
-            - github_id: RenanCazon/nucmesh-mcp
+    description:
+          Free, read-only Fine Goods gift catalog for gift search, curated picks,
+                guides, ideas, brands, gift sets, the 3D town, helper bots, and shipping
+                deadlines.
+              category: marketing
+      - github_id: aidenrichtwitter-glitch/solana-paper-trading-mcp
+        description: >-
+            Public examples and client configs for the hosted OpenGrid MCP server, for
+                  free Solana paper trading, a paper grid bot, and Jupiter Perps devnet
+                  paper leverage used by AI agents.
+                category: finance-and-fintech
+              - github_id: seltz-ai/seltz-mcp
                 description: >-
-                      Remote Streamable HTTP MCP server at nucmesh.com with 43 live tools over
-                            verified public data (official entity directory, IBGE municipalities,
-                                  official YouTube, global open data), 27 of them free without login, and
-                                        Ed25519 receipts verifiable offline.
-                                            category: search-data-extraction
-          
+                  Official Seltz MCP server for real-time web search with source URLs, plus
+                  full page fetching as Markdown. Hosted, with OAuth sign-in.
+                category: search-data-extraction
+              - github_id: YaakovTzedek/doffice
+                description:
+                  Shared office that connects Claude Code, ChatGPT, Grok and Muse from
+                  WhatsApp through one remote MCP endpoint.
+                category: workplace-and-productivity
+              - github_id: heyalizaid/thumblifyai-plugin
+                description: >-
+                  Connects to the hosted ThumblifyAI MCP server to create and edit YouTube
+                  thumbnails from prompts, sketches and reference images.
+                category: multimedia-process
+
+              - github_id: RenanCazon/nucmesh-mcp
+                  description: >-
+                        Remote Streamable HTTP MCP server at nucmesh.com with 43 live tools over
+                              verified public data (official entity directory, IBGE municipalities,
+                                    official YouTube, global open data), 27 of them free without login, and
+                                          Ed25519 receipts verifiable offline.
+                                              category: search-data-extraction
+            
