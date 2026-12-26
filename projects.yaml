@@ -4625,3 +4625,11 @@ projects:
       VST3/VST2 and Universal macOS AU/VST3 plugins, build mixing chains,
       calculate bundle quotes, and verify SHA-256 checksums.
     category: art-and-culture
+  - github_id: blureshot/usdotradar-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for USDOTRadar. Looks up FMCSA motor
+      carriers by USDOT or MC number with status, fleet, safety rating and
+      24-month crashes, searches carriers by name, and lists new trucking
+      authorities from the FMCSA census. Works without a key on a daily free
+      limit.
+    category: travel-and-transportation
