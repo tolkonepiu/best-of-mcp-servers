@@ -4641,3 +4641,8 @@ projects:
       X, Pinterest, Bluesky, Mastodon, Tumblr, Vimeo, Telegram, Telegraph, and
       Discord through official APIs.
     category: social-media
+  - github_id: lusor-ai/phone-cli
+    description: >-
+      Open-source Rust CLI and local stdio MCP server for controlling real
+      iPhones (iOS 27+, zero Xcode) and Android devices from coding agents.
+    category: command-line
