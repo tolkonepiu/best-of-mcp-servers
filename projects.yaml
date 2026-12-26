@@ -4579,3 +4579,11 @@ projects:
       prepare quote briefs, and query listed-company scientific output by ticker
       and theme plus US federal lab-instrument spending.
     category: bio
+
+  - github_id: neulume/neulume-ocr-mcp
+    description: >-
+      Local stdio MCP server and 7 Agent Skills for NeuLume OCR: video
+      hard-subtitle OCR with SRT/WebVTT export and timestamp text search, plus
+      batch image and screenshot OCR (up to 1,000 files) with JSONL/XLSX export.
+      Pay-as-you-go credit packs; does not parse PDFs or transcribe audio.
+    category: multimedia-process
