@@ -4683,5 +4683,7 @@ projects:
       full page fetching as Markdown. Hosted, with OAuth sign-in.
     category: search-data-extraction
   - github_id: YaakovTzedek/doffice
-    description: Shared office that connects Claude Code, ChatGPT, Grok and Muse from WhatsApp through one remote MCP endpoint.
+    description:
+      Shared office that connects Claude Code, ChatGPT, Grok and Muse from
+      WhatsApp through one remote MCP endpoint.
     category: workplace-and-productivity
