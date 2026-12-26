@@ -4646,3 +4646,9 @@ projects:
       Open-source Rust CLI and local stdio MCP server for controlling real
       iPhones (iOS 27+, zero Xcode) and Android devices from coding agents.
     category: command-line
+  - github_id: lusor-ai/blood-phone
+    description: >-
+      Pure-Blood single-binary mobile phone CLI and local stdio MCP server (1.5
+      MB binary, 1 ms cold start) for controlling real Android and iOS devices
+      from coding agents.
+    category: command-line
