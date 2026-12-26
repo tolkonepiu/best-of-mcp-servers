@@ -4667,13 +4667,15 @@ projects:
     category: command-line
   - github_id: enigma-1111/gift-catalog
     description:
-      Free, read-only Fine Goods gift catalog for gift search, curated picks,
-      guides, ideas, brands, gift sets, the 3D town, helper bots, and shipping
-      deadlines.
-    category: marketing
-  - github_id: seltz-ai/seltz-mcp
+  - github_id: aidenrichtwitter-glitch/solana-paper-trading-mcp
         description: >-
-          Official Seltz MCP server for real-time web search with source URLs, plus
+          Public examples and client configs for the hosted OpenGrid MCP server, for
+                free Solana paper trading, a paper grid bot, and Jupiter Perps devnet
+                paper leverage used by AI agents.
+              category: finance-and-fintech
+            - github_id: seltz-ai/seltz-mcp
+              description: >-
+                Official Seltz MCP server for real-time web search with source URLs, plus
                 full page fetching as Markdown. Hosted, with OAuth sign-in.
               category: search-data-extraction
             - github_id: YaakovTzedek/doffice
