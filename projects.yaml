@@ -275,6 +275,12 @@ projects:
       Track competitor pricing and product changes, compare positioning, and
       prepare sales battlecards with a Rivalead workspace token.
     category: marketing
+  - github_id: heyalizaid/supermacaw-plugin
+    description: >-
+      Connect to SuperMacaw's hosted MCP server to compare partner referrals,
+      sales and commissions. Program data requires a live paid brand with
+      verified tracking. Changes need owner approval.
+    category: marketing
   - github_id: JoodasCode/okaytosend-plugin
     description: >-
       Verify marketing emails before an AI agent sends them. Checks every price,
