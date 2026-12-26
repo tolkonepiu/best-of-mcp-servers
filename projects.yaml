@@ -4611,7 +4611,16 @@ projects:
       company websites, job boards and German company registers, with verified
       email addresses. The server itself is a proprietary hosted service.
     category: marketing
-  - github_id: Amine3068/eu-kyb-aml-mcp-suite
+  - github_id: ashfaqahmadakashm/mcp-servers
+  description: >-
+    Three hosted remote MCP connectors (Streamable HTTP, no auth), Guest
+    Posting Sites first: search guest posting sites by niche, domain
+    authority, traffic, price, and link type; Yambroz Jobs to search the
+    latest jobs worldwide by keyword and country with apply links; and
+    Yambroz Free Tools to search free online tools for text, images, PDFs,
+    SEO, calculators, and converters.
+  category: marketing
+- github_id: Amine3068/eu-kyb-aml-mcp-suite
     description: >-
       HTTP-only EU KYB, Peppol e-invoicing, and 4-list global AML sanctions
       screening MCP server backed by official INSEE SIRENE, DILA BODACC, EC
