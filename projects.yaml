@@ -4688,11 +4688,11 @@ projects:
       WhatsApp through one remote MCP endpoint.
     category: workplace-and-productivity
   - github_id: heyalizaid/thumblifyai-plugin
-  - github_id: heyalizaid/thumblifyai-plugin
-      Connects to the hosted ThumblifyAI MCP server to create and edit YouTube
+    description: >-      Connects to the hosted ThumblifyAI MCP server to create and edit YouTube
       thumbnails from prompts, sketches and reference images.
     category: multimedia-process
   - github_id: RenanCazon/nucmesh-mcp
+    
     description: >-
       Remote Streamable HTTP MCP server at nucmesh.com with 43 live tools over
       verified public data (official entity directory, IBGE municipalities,
