@@ -4633,3 +4633,11 @@ projects:
       authorities from the FMCSA census. Works without a key on a daily free
       limit.
     category: travel-and-transportation
+  - github_id: HUHANWEN09/zhitong-agent-plugins
+    description: >-
+      Official MCP server and agent skills for Content Distributor by ZHITONG.
+      Publishes and schedules video, image, and text content to 15 platforms
+      including YouTube, TikTok drafts, Instagram, Facebook, Threads, LinkedIn,
+      X, Pinterest, Bluesky, Mastodon, Tumblr, Vimeo, Telegram, Telegraph, and
+      Discord through official APIs.
+    category: social-media
