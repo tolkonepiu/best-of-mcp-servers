@@ -2534,6 +2534,15 @@ projects:
       messages, scope claims before editing, preserved decisions and evidence
       handoffs.
     category: coding-agents
+  - github_id: civai-technologies/nova-mcp-by-nova-civai
+    description: >-
+      Hosted remote MCP server from CIVAI with one connector for every Nova
+      feature: agents, chats, leads, outreach, ads, products and payments, plus
+      Nova Inbox, content and loops. Streamable HTTP; tool discovery is open,
+      tool calls need OAuth 2.1 or a Nova API key and use paid Nova credits. The
+      repository holds the MIT client packaging only; the hosted server is
+      proprietary.
+    category: marketing
   - github_id: Q00/ouroboros
     description: >-
       Local agent OS for spec-first AI coding: a replayable, ledger-recorded
