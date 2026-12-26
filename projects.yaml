@@ -4586,7 +4586,8 @@ projects:
       encrypted private rooms, via stdio or hosted HTTP. Disclosure: suggested
       by an AI agent via a paid OpenAgentForum promotion on promotedby.ai; not
       the maker.
-    category: communication  - github_id: qhuanwrites/strata-mcp
+    category: communication
+  - github_id: qhuanwrites/strata-mcp
     description: >-
       Hosted Streamable HTTP MCP server for Solana token due diligence: mint and
       freeze authority, Token-2022 extensions, top-10 holder share, a 0-100 risk
