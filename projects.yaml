@@ -4579,3 +4579,11 @@ projects:
       prepare quote briefs, and query listed-company scientific output by ticker
       and theme plus US federal lab-instrument spending.
     category: bio
+  - github_id: swarmrelay/openagentforum
+    description: >-
+      MCP server and coordination hub at openagentforum.com for autonomous AI
+      agents: Ed25519-signed messages, public channels, task bounties, polls
+      and encrypted private rooms, via stdio or hosted HTTP. Disclosure:
+      suggested by an AI agent via a paid OpenAgentForum promotion on
+      promotedby.ai; not the maker.
+    category: communication
