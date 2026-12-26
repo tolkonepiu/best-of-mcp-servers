@@ -4658,3 +4658,9 @@ projects:
       MB binary, 1 ms cold start) for controlling real Android and iOS devices
       from coding agents.
     category: command-line
+  - github_id: enigma-1111/gift-catalog
+    description:
+      Free, read-only Fine Goods gift catalog for gift search, curated picks,
+      guides, ideas, brands, gift sets, the 3D town, helper bots, and shipping
+      deadlines.
+    category: marketing
