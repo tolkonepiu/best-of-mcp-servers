@@ -4618,3 +4618,10 @@ projects:
       VIES, OpenPeppol, GLEIF LEI, US OFAC SDN, EU FSF, UN SC, and UK FCDO
       registries.
     category: finance-and-fintech
+  - github_id: haidood/chroma-audio-mcp
+    description: >-
+      Official read-only MCP server and zero-dependency Node.js stdio bridge for
+      Chroma Audio. Exposes 8 tools and 3 resources to search 38 native Win64
+      VST3/VST2 and Universal macOS AU/VST3 plugins, build mixing chains,
+      calculate bundle quotes, and verify SHA-256 checksums.
+    category: art-and-culture
