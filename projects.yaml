@@ -4587,3 +4587,12 @@ projects:
       by an AI agent via a paid OpenAgentForum promotion on promotedby.ai; not
       the maker.
     category: communication
+
+  - github_id: feng20100326/obscure-knowledge
+    description: >-
+      A traceable Chinese-language knowledge base of 11,595 obscure, citable facts
+      across 656 subject domains, exposed over the Model Context Protocol.
+      Every entry carries its original source (book, chapter, author), a confidence
+      level and a citation prompt, so AI agents can quote the knowledge with
+      provenance instead of paraphrasing unsourced trivia.
+    category: knowledge-and-memory
