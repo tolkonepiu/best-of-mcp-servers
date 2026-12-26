@@ -4602,3 +4602,10 @@ projects:
       company websites, job boards and German company registers, with verified
       email addresses. The server itself is a proprietary hosted service.
     category: marketing
+  - github_id: Amine3068/eu-kyb-aml-mcp-suite
+    description: >-
+      HTTP-only EU KYB, Peppol e-invoicing, and 4-list global AML sanctions
+      screening MCP server backed by official INSEE SIRENE, DILA BODACC, EC
+      VIES, OpenPeppol, GLEIF LEI, US OFAC SDN, EU FSF, UN SC, and UK FCDO
+      registries.
+    category: finance-and-fintech
