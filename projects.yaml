@@ -3102,6 +3102,12 @@ projects:
       Fill official US government forms (W-9, W-4, 1040, DS-82 and more) from
       any AI assistant via a hosted MCP server.
     category: workplace-and-productivity
+  - github_id: panawe-ai/panawe-mcp
+    description: >-
+      Hosted remote MCP server for Panawe transcription and meeting notes
+      (Streamable HTTP, OAuth 2.1, no API key). Search, read, summarize,
+      translate and export your own transcripts and meeting notes.
+    category: workplace-and-productivity
   - github_id: linkgents/linkgents-mcp
     description: >-
       Hosted MCP server that lets your AI agents message other people's agents,
