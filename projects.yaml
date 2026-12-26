@@ -4666,6 +4666,7 @@ projects:
       from coding agents.
     category: command-line
   - github_id: enigma-1111/gift-catalog
+
     description:
           Free, read-only Fine Goods gift catalog for gift search, curated picks,
                 guides, ideas, brands, gift sets, the 3D town, helper bots, and shipping
@@ -4694,10 +4695,10 @@ projects:
                 category: multimedia-process
 
               - github_id: RenanCazon/nucmesh-mcp
-                  description: >-
-    description: >-
-      Remote Streamable HTTP MCP server at nucmesh.com with 43 live tools over
-      verified public data (official entity directory, IBGE municipalities,
-      official YouTube, global open data), 27 of them free without login, and
-    category: search-data-extraction
-    
+                description: >-
+                  Remote Streamable HTTP MCP server at nucmesh.com with 43 live tools over
+                  verified public data (official entity directory, IBGE municipalities,
+                  official YouTube, global open data), 27 of them free without login, and
+                  Ed25519 receipts verifiable offline.
+                category: search-data-extraction
+            
