@@ -4758,3 +4758,11 @@ projects:
       stores & App Store, Greenhouse/Lever/Ashby ATS jobs, Chrome Web Store, Y
       Combinator, Hacker News and Bluesky.
     category: search-data-extraction
+  - github_id: NemoPowerTools/iptorch-mcp
+    description: >-
+      Key-free remote Streamable HTTP (https://iptorch.com/mcp/open) and
+      npm/PyPI stdio MCP server for full-text mechanical patent prior-art
+      search across 7.2M US utility grants (1976+) and EP publications (Dec
+      1978+), returning verbatim specification quotes and links to
+      element-by-element claim charts.
+    category: search-data-extraction
