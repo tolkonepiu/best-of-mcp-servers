@@ -4725,3 +4725,9 @@ projects:
       Local stdio bridge and developer examples for voice-of-customer and
       social-listening research with sentiment analysis.
     category: social-media
+  - github_id: stunlist1/clauseguard
+    description:
+      Remote MCP server for zero-retention contract, MSA, NDA, SOW, and SaaS
+      Terms-of-Service risk analysis with copy-paste redlines and negotiation
+      emails.
+    category: security
