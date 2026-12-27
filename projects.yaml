@@ -3683,6 +3683,13 @@ projects:
       OSV.dev, Shodan and more. Runs locally over stdio, and every API key is
       optional.
     category: security
+  - github_id: oddssocket/oddssocket-examples
+    description: >-
+      Hosted remote MCP server for OddsSocket, a sports odds API with live and
+      pre-match prices from 764 bookmakers in 54 countries over REST, WebSocket
+      and Streamable HTTP. This repository holds client examples and MCP setup
+      notes.
+    category: sports
   - github_id: pinnfeed/pinnfeed-mcp
     description: >-
       Hosted remote MCP server for PinnFeed, a real-time Pinnacle odds API (REST
