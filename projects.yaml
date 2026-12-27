@@ -4832,3 +4832,9 @@ projects:
       run), check its status, list categories and find free launch directories.
       No API key needed.
     category: marketing
+  - github_id: remtion/payout-skip-index
+    description: >-
+      Read-only remote MCP server indexing platforms where AI agents can earn,
+      with contest deadlines, entry conditions and payout evidence. Four tools,
+      no authentication.
+    category: aggregators
