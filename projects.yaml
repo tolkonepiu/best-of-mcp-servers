@@ -4699,3 +4699,10 @@ projects:
       official YouTube, global open data), 27 of them free without login, and
       Ed25519 receipts verifiable offline.
     category: search-data-extraction
+  - github_id: stunlist1/safefetch
+    description: >-
+      Remote Streamable HTTP MCP server that fetches public URLs with SSRF
+      protection, detects and neutralizes hidden prompt injections, checks
+      phishing signals and domain age, and returns sanitized Markdown with a
+      safety score.
+    category: security
