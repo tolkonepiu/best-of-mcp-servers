@@ -4882,3 +4882,10 @@ projects:
       that the user confirms first, and add a chat button to a website. No API
       key needed.
     category: communication
+  - github_id: Younkyum/appcanto-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for appcanto.com with 21 tools (12
+      read-only Finance and 9 Admin) to query unified mobile app revenue,
+      downloads, and payouts across App Store Connect, Google Play, AdMob,
+      AdSense, and GA4 using Personal Bearer token auth.
+    category: finance-and-fintech
