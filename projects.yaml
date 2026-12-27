@@ -131,6 +131,11 @@ projects:
       Company Brain, SmartyTap email, Concierge voice/inbox, Subscriptions, and
       CheckoutOS.
     category: workplace-and-productivity
+  - github_id: khadinakbarlabs/humanizer-pro-mcp
+    description:
+      Rewrite text you may edit, check how AI-like it reads, and see your word
+      balance. Hosted server with OAuth sign-in.
+    category: workplace-and-productivity
   - github_id: Sophon-LLC/sophon-mcp
     description: >-
       Zero-dependency MIT MCP server (stdio and Streamable HTTP) for offline PDF
