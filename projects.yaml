@@ -4699,3 +4699,9 @@ projects:
       official YouTube, global open data), 27 of them free without login, and
       Ed25519 receipts verifiable offline.
     category: search-data-extraction
+  - github_id: stunlist1/scrubgate
+    description: >-
+      Remote Streamable HTTP MCP server that scrubs secrets and validated PII
+      from prompts, logs, and documents before they reach an LLM, with reversible
+      tokenization and zero retention.
+    category: security
