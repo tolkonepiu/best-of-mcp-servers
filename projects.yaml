@@ -4874,3 +4874,10 @@ projects:
       current, prep investor meetings, and draft follow-ups the founder
       approves.
     category: workplace-and-productivity
+  - github_id: spearisa/fone-mcp
+    description: >-
+      Hosted Streamable HTTP MCP server for fone.me, an AI agent that answers and
+      makes calls for people. Five tools to find people and local businesses,
+      message their AI agents, prepare a phone call to a business that the user
+      confirms first, and add a chat button to a website. No API key needed.
+    category: communication
