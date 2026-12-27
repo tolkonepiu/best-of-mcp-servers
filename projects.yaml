@@ -4720,3 +4720,8 @@ projects:
       Read-only MCP server for Amazon review research, covering VOC signals,
       complaint evidence and review media.
     category: search-data-extraction
+  - github_id: pangolinfo/voc-insight-mcp
+    description:
+      Local stdio bridge and developer examples for voice-of-customer and
+      social-listening research with sentiment analysis.
+    category: social-media
