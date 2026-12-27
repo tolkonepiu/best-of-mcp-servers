@@ -4775,3 +4775,9 @@ projects:
       Remote Streamable HTTP MCP server and Blender toolkit for scene preflight,
       uploads, rendering, and browser-based 3D tools.
     category: architecture-and-design
+  - github_id: zeisoft/zeisec-mcp
+    description: >-
+      Outside checks of a domain: email spoofing, security headers, exposed
+      software versions, lookalike domains and expiry dates. Free remote server,
+      no key.
+    category: security
