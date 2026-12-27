@@ -4764,3 +4764,9 @@ projects:
       other MCP clients browser, file and shell control, plus persistent goals
       and durable action receipts.
     category: os-automation
+  - github_id: zorino96/gituas-mcp
+    description: >-
+      Hosted social media MCP server: read and reply to comments and messages,
+      and publish posts on Facebook Pages, Instagram, TikTok, YouTube, WhatsApp
+      and Telegram. Free plan available.
+    category: social-media
