@@ -4658,6 +4658,13 @@ projects:
       authorities from the FMCSA census. Works without a key on a daily free
       limit.
     category: travel-and-transportation
+  - github_id: blureshot/npipulse-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for NPIPulse. Looks up US healthcare
+      providers by NPI from CMS NPPES, checks them against the OIG LEIE
+      exclusion list, searches providers by name and state, and lists new
+      clinics by state. Works without a key on a daily free limit.
+    category: bio
   - github_id: HUHANWEN09/zhitong-agent-plugins
     description: >-
       Official MCP server and agent skills for Content Distributor by ZHITONG.
