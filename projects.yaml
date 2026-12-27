@@ -4781,3 +4781,9 @@ projects:
       software versions, lookalike domains and expiry dates. Free remote server,
       no key.
     category: security
+  - github_id: Yuikij/browsewright
+    description: >-
+      Self-hosted browser automation and MCP server: pin repeatable Playwright
+      web flows as REST APIs, Cron jobs, and shareable run URLs, or give agents
+      a live multi-account browser with human takeover.
+    category: browser-automation
