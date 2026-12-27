@@ -1200,6 +1200,14 @@ projects:
       follows current best practices for React, Next.js, Laravel, FastAPI,
       Tailwind CSS, and more.
     category: developer-tools
+  - github_id: blureshot/oshaverify-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for OSHAVerify. Searches US employers in
+      public OSHA enforcement data and returns inspections, citations and
+      penalties, looks up one inspection or OSHA standard, lists recent
+      citations and screens vendor lists. Works without a key on a daily free
+      limit.
+    category: other-tools-and-integrations
   - github_id: CircleCI-Public/mcp-server-circleci
     description: Enable AI Agents to fix build failures from CircleCI.
     category: developer-tools
