@@ -4787,3 +4787,8 @@ projects:
       web flows as REST APIs, Cron jobs, and shareable run URLs, or give agents
       a live multi-account browser with human takeover.
     category: browser-automation
+  - github_id: gourav-minionarts/minionarts-mcp
+    description: >-
+      Connect AI assistants to MinionArts for cinematic image and video
+      production, structured creative projects and visual storytelling.
+    category: multimedia-process
