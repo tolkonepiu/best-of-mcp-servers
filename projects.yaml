@@ -4705,3 +4705,8 @@ projects:
       no-auth tools for B2B SaaS TCO audits, cloud and LLM inference pricing
       benchmarks, and self-hosted open-source Docker stack blueprints.
     category: cloud-platforms
+  - github_id: Pangolin-spg/pangolinfo-mcp
+    description:
+      MCP server with 19 tools giving AI agents live Amazon, WIPO and PACER data
+      over one remote Streamable HTTP endpoint, plus an npm/PyPI stdio package.
+    category: search-data-extraction
