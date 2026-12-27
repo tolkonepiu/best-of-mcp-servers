@@ -3687,7 +3687,8 @@ projects:
     description: >-
       Hosted remote MCP server for OddsSocket, a sports odds API with live and
       pre-match prices from 764 bookmakers in 54 countries over REST, WebSocket
-      and Streamable HTTP. This repository holds client examples and MCP setup notes.
+      and Streamable HTTP. This repository holds client examples and MCP
+      setup notes.
     category: sports
   - github_id: pinnfeed/pinnfeed-mcp
     description: >-
