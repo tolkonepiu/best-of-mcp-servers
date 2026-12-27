@@ -4730,3 +4730,8 @@ projects:
       Local stdio bridge and developer examples for voice-of-customer and
       social-listening research with sentiment analysis.
     category: social-media
+  - github_id: Pinchloaf/compute-on-demand-mainnet
+    description: >-
+      Peer-to-peer GPU/CPU compute marketplace MCP server where AI agents rent
+      compute from other PCs and pay in USDC through on-chain escrow on Base.
+    category: cloud-platforms
