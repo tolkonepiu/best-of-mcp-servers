@@ -4812,3 +4812,10 @@ projects:
       competitor research, ad intelligence, video hooks, UGC briefs, authorized
       publishing, and campaign analytics.
     category: social-media
+  - github_id: blureshot/zondex-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for Zondex, a catalog of 37 million live
+      websites. Counts websites by platform, hosting country, mail provider and
+      SaaS named in DNS TXT/SPF records, and looks up one domain's technologies,
+      hosting and mail provider. Works without a key on a free rate limit.
+    category: search-data-extraction
