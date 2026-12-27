@@ -4751,3 +4751,10 @@ projects:
       returns pass, warn, review or block. Works without a key for a daily
       trial; a free key gives 500 checks per month.
     category: security
+  - github_id: fieldgridapi/fieldgrid-mcp
+    description: >-
+      Key-free remote Streamable HTTP and stdio MCP server with 18 live
+      read-only data tools for Apple App Store reviews, Google Play,
+      Shopify stores & App Store, Greenhouse/Lever/Ashby ATS jobs,
+      Chrome Web Store, Y Combinator, Hacker News and Bluesky.
+    category: search-data-extraction
