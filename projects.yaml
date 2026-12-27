@@ -4819,3 +4819,9 @@ projects:
       SaaS named in DNS TXT/SPF records, and looks up one domain's technologies,
       hosting and mail provider. Works without a key on a free rate limit.
     category: search-data-extraction
+  - github_id: rbreen983/stepthrough-saas-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for the free Stepthrough SaaS Directory.
+      Agents can submit a SaaS product for a free listing (with a dry run),
+      check its status and list categories. No API key needed.
+    category: marketing
