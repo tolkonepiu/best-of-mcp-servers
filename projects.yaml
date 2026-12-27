@@ -4798,3 +4798,10 @@ projects:
       with Seedance, Kling, Nano Banana and GPT-Image models. OAuth sign-in and
       free quotes; generation is paid from a prepaid balance.
     category: multimedia-process
+  - github_id: Museon-AI/museon-cli
+    description: >-
+      Social media growth CLI, Agent Skills, and remote Streamable HTTP MCP
+      server at mcp.museon.ai for TikTok, Instagram, YouTube, and Xiaohongshu
+      competitor research, ad intelligence, video hooks, UGC briefs, authorized
+      publishing, and campaign analytics.
+    category: social-media
