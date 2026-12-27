@@ -4730,3 +4730,9 @@ projects:
       Local stdio bridge and developer examples for voice-of-customer and
       social-listening research with sentiment analysis.
     category: social-media
+  - github_id: stunlist1/pagepulse
+    description:
+      Remote MCP server for autonomous web-page, price-drop, restock, and
+      competitor/ToS change monitoring with 15-minute Cron alerts, webhooks,
+      and JSON/RSS feeds.
+    category: monitoring
