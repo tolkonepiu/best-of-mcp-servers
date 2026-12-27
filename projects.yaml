@@ -4715,3 +4715,8 @@ projects:
       Review Mining MCP for Amazon product reviews, with complaint detection,
       sentiment trends and complaint topics.
     category: search-data-extraction
+  - github_id: pangolinfo/amazon-reviews-mcp
+    description:
+      Read-only MCP server for Amazon review research, covering VOC signals,
+      complaint evidence and review media.
+    category: search-data-extraction
