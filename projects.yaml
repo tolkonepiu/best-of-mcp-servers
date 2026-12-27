@@ -4699,3 +4699,10 @@ projects:
       official YouTube, global open data), 27 of them free without login, and
       Ed25519 receipts verifiable offline.
     category: search-data-extraction
+  - github_id: bikingnetwork/biking-network-mcp
+    description: >-
+      Three hosted remote MCP servers for cyclists over Streamable HTTP, free
+      and with no key: a bike route planner with maps and GPX files, bike races
+      and triathlons worldwide with their courses, and a bike catalogue with
+      frame sizing. The repo holds the public docs.
+    category: sports
