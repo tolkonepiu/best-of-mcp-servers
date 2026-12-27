@@ -4770,3 +4770,8 @@ projects:
       and publish posts on Facebook Pages, Instagram, TikTok, YouTube, WhatsApp
       and Telegram. Free plan available.
     category: social-media
+  - github_id: BlenderAPI/blenderapi-mcp
+    description: >-
+      Remote Streamable HTTP MCP server and Blender toolkit for scene preflight,
+      uploads, rendering, and browser-based 3D tools.
+    category: architecture-and-design
