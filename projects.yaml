@@ -4699,3 +4699,9 @@ projects:
       official YouTube, global open data), 27 of them free without login, and
       Ed25519 receipts verifiable offline.
     category: search-data-extraction
+  - github_id: 99plug/99plug-mcp-server
+    description: >-
+      Remote Streamable HTTP MCP server at 99plug.com/api/mcp with 17 free
+      no-auth tools for B2B SaaS TCO audits, cloud and LLM inference pricing
+      benchmarks, and self-hosted open-source Docker stack blueprints.
+    category: cloud-platforms
