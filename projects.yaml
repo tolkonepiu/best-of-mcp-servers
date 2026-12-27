@@ -4758,3 +4758,9 @@ projects:
       stores & App Store, Greenhouse/Lever/Ashby ATS jobs, Chrome Web Store, Y
       Combinator, Hacker News and Bluesky.
     category: search-data-extraction
+  - github_id: MoonlightClarity/BLACKICE
+    description: >-
+      Windows desktop agent with an MCP bridge that gives ChatGPT, Claude and
+      other MCP clients browser, file and shell control, plus persistent goals
+      and durable action receipts.
+    category: os-automation
