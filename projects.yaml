@@ -4825,3 +4825,10 @@ projects:
       Agents can submit a SaaS product for a free listing (with a dry run),
       check its status and list categories. No API key needed.
     category: marketing
+  - github_id: rbreen983/stepthrough-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for the free Stepthrough AI Tools
+      Directory. Agents can submit an AI tool for a free listing (with a dry
+      run), check its status, list categories and find free launch directories.
+      No API key needed.
+    category: marketing
