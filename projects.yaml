@@ -4699,3 +4699,9 @@ projects:
       official YouTube, global open data), 27 of them free without login, and
       Ed25519 receipts verifiable offline.
     category: search-data-extraction
+  - github_id: stunlist1/jetdrop
+    description: >-
+      Remote Streamable HTTP MCP server for empty-leg private jet corridor
+      estimates and buyer-to-licensed-broker match requests. Prices are
+      indicative market estimates, not live inventory.
+    category: travel-and-transportation
