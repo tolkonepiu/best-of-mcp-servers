@@ -4754,7 +4754,7 @@ projects:
   - github_id: fieldgridapi/fieldgrid-mcp
     description: >-
       Key-free remote Streamable HTTP and stdio MCP server with 18 live
-      read-only data tools for Apple App Store reviews, Google Play,
-      Shopify stores & App Store, Greenhouse/Lever/Ashby ATS jobs,
-      Chrome Web Store, Y Combinator, Hacker News and Bluesky.
+      read-only data tools for Apple App Store reviews, Google Play, Shopify
+      stores & App Store, Greenhouse/Lever/Ashby ATS jobs, Chrome Web Store, Y
+      Combinator, Hacker News and Bluesky.
     category: search-data-extraction
