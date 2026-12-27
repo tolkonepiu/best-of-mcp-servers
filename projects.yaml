@@ -4889,3 +4889,9 @@ projects:
       downloads, and payouts across App Store Connect, Google Play, AdMob,
       AdSense, and GA4 using Personal Bearer token auth.
     category: finance-and-fintech
+  - github_id: lamg-Chen/omnidoc-mcp
+    description: >-
+      Local MIT-licensed stdio MCP server with 56 tools for creating, reading,
+      editing, rendering, and translating Word, PDF, PowerPoint, Excel, and UDOC
+      files across 259 languages via the free OmniDoc desktop app (omnidoc.top).
+    category: translation-services
