@@ -2998,6 +2998,13 @@ projects:
       BOSS Zhipin recruitment workflow: job search, benefits filtering,
       recruiter messaging, pipeline tracking and resume optimization.
     category: workplace-and-productivity
+  - github_id: blureshot/pdfgeny-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for PDFGeny. Renders PDFs from HTML, a
+      URL or a template with JSON data (invoices, receipts, certificates), one
+      document or a batch of up to 100, and returns download links. The agent
+      can create an account and API key by email code.
+    category: developer-tools
   - github_id: ankimcp/anki-mcp-server
     description: >-
       Anki integration for managing notes and decks through natural language.
