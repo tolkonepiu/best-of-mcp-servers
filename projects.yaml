@@ -4792,3 +4792,9 @@ projects:
       Connect AI assistants to MinionArts for cinematic image and video
       production, structured creative projects and visual storytelling.
     category: multimedia-process
+  - github_id: haryai-com/mcp
+    description: >-
+      Remote Streamable HTTP MCP server of HaryAI for making images and videos
+      with Seedance, Kling, Nano Banana and GPT-Image models. OAuth sign-in and
+      free quotes; generation is paid from a prepaid balance.
+    category: multimedia-process
