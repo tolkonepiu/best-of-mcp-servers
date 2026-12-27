@@ -2109,6 +2109,14 @@ projects:
       binaries, renaming methods and data, and listing methods, classes,
       imports, and exports.
     category: security
+  - github_id: blureshot/cagelookup-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for CAGELookup. Looks up SAM.gov entity
+      registrations by CAGE code or UEI, checks parties against active SAM.gov
+      exclusions, searches entities by name and state, lists new federal
+      contractors and screens vendor lists. Works without a key on a daily free
+      limit.
+    category: search-data-extraction
   - github_id: morluto/rea
     description: >-
       Local CLI and MCP server for evidence-backed analysis of shipped native,
