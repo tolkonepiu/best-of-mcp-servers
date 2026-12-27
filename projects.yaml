@@ -4710,3 +4710,8 @@ projects:
       MCP server with 19 tools giving AI agents live Amazon, WIPO and PACER data
       over one remote Streamable HTTP endpoint, plus an npm/PyPI stdio package.
     category: search-data-extraction
+  - github_id: pangolinfo/pangolinfo-review-mining-mcp
+    description:
+      Review Mining MCP for Amazon product reviews, with complaint detection,
+      sentiment trends and complaint topics.
+    category: search-data-extraction
