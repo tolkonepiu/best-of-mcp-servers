@@ -4699,3 +4699,9 @@ projects:
       official YouTube, global open data), 27 of them free without login, and
       Ed25519 receipts verifiable offline.
     category: search-data-extraction
+  - github_id: stunlist1/proofstamp
+    description: >-
+      Remote Streamable HTTP MCP server that creates Ed25519-signed,
+      tamper-proof notarizations of public URLs or documents and signed
+      change-diffs proving whether content changed, verifiable offline.
+    category: security
