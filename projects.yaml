@@ -4919,3 +4919,8 @@ projects:
       chats, calls, schedule, technicians, estimates and invoices over OAuth
       2.1.
     category: workplace-and-productivity
+  - github_id: Neurlead/neuro-home-mcp
+    description: >-
+      Remote MCP server for Neuro Home: book handyman and home services in 8 US
+      cities from an AI assistant, with OAuth 2.1 sign-in.
+    category: other-tools-and-integrations
