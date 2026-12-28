@@ -4959,3 +4959,9 @@ projects:
       Zero-dependency Polymarket CLOB V2 CLI and 11-tool MCP server for whale
       tracking, Perps funding (89 markets), UMA disputes, and order routing.
     category: finance-and-fintech
+  - github_id: contentstudioio/contentstudio-agent
+    description: >-
+      Remote MCP server, CLI and agent skill for ContentStudio: schedule and
+      publish social media posts, with approvals, inbox, analytics, and AI
+      images and videos.
+    category: social-media
