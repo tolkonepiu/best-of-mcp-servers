@@ -866,6 +866,12 @@ projects:
       Telegram API integration for accessing user data, managing dialogs (chats,
       channels, groups), retrieving messages, and handling read status
     category: communication
+  - github_id: ohld/telegram-ai-search-mcp
+    description: >-
+      Hosted search over 100+ public Telegram channels and chats about AI,
+      mostly in Russian. Returns short dated claims with links where available.
+      Free, sign-in with Telegram.
+    category: search-data-extraction
   - github_id: chigwell/telegram-mcp
     description: >-
       Telegram API integration for accessing user data, managing dialogs (chats,
