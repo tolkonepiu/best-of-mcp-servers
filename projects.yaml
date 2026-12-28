@@ -4895,3 +4895,21 @@ projects:
       editing, rendering, and translating Word, PDF, PowerPoint, Excel, and UDOC
       files across 259 languages via the free OmniDoc desktop app (omnidoc.top).
     category: translation-services
+  - github_id: lightsmite/jobrona-mcp
+    description: >-
+      Remote Streamable HTTP MCP server with 44 tools for searching 8M+ live
+      jobs across direct company ATS boards, benchmarking salaries, matching
+      resumes, and queueing applications via public search and OAuth 2.1 DCR.
+    category: workplace-and-productivity
+  - github_id: lightsmite/giftchecker-mcp
+    description: >-
+      Read-only, zero-auth remote Streamable HTTP MCP server with 16 tools for
+      Telegram collectible gift prices in Stars, TON, and USD, trait rarity,
+      floor history, recent sales, market movers, and cheapest live listings.
+    category: finance-and-fintech
+  - github_id: lightsmite/fixlane-plugin
+    description: >-
+      Read-only, zero-auth remote Streamable HTTP MCP server and Claude plugin
+      with 5 tools checking installed developer software and CVEs against
+      reviewed, actively exploited security incidents with verified fix steps.
+    category: security
