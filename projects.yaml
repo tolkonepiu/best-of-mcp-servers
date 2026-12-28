@@ -530,6 +530,14 @@ projects:
       Native Safari browser automation for AI agents via AppleScript — 80 tools,
       zero overhead, keeps logins, runs silently in background. macOS only.
     category: browser-automation
+  - github_id: civai-technologies/browsergpt-agent-mcp-by-nova-civai
+    description: >-
+      Hosted remote MCP server from CIVAI that hands a web task to a cloud
+      browser agent, then tracks its progress and reads the session history.
+      Streamable HTTP; tool discovery is open, tool calls need OAuth 2.1 or a
+      Nova API key. The repository holds the MIT client packaging only; the
+      hosted server is proprietary.
+    category: browser-automation
   - github_id: 34892002/bilibili-mcp-js
     description: >-
       A MCP server that supports searching for Bilibili content. Provides
