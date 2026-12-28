@@ -4978,3 +4978,9 @@ projects:
       pricing signals) and Greenhouse, Lever, Ashby, and SmartRecruiters ATS job
       feeds via Apify.
     category: marketing
+  - github_id: manganate006/openlmnp
+    description: >-
+      Open source accounting for the French LMNP furnished rental tax status,
+      with a built-in MCP server: depreciation by component, 2031 and 2033 tax
+      return, Airbnb and Booking imports, FEC export and micro-BIC comparison.
+    category: finance-and-fintech
