@@ -4965,3 +4965,10 @@ projects:
       publish social media posts, with approvals, inbox, analytics, and AI
       images and videos.
     category: social-media
+  - github_id: biome-venture/apify-b2b-workflows
+    description: >-
+      Zero-dependency MCP server, n8n workflows, and Make blueprints for B2B
+      domain lead enrichment (emails, DNS MX/SPF/DMARC, tech stack, hiring and
+      pricing signals) and Greenhouse, Lever, Ashby, and SmartRecruiters ATS
+      job feeds via Apify.
+    category: marketing
