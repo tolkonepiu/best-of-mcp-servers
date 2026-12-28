@@ -2081,6 +2081,14 @@ projects:
       provides tools for IP lookups, device searches, DNS lookups, vulnerability
       queries, CPE lookups, and more.
     category: security
+  - github_id: WhoisFreaks/whoisfreaks-mcp-server
+    description: >-
+      Official WhoisFreaks MCP server for WHOIS, DNS, SSL, subdomain, IP
+      geolocation and domain reputation lookups. Hosted remote server
+      (Streamable HTTP) with 28 read-only tools, including WHOIS and DNS
+      history, reverse WHOIS and typosquatting search. Needs a WhoisFreaks API
+      key.
+    category: security
   - github_id: warsang/merovea-agent
     description: >-
       Read-only MCP server for Merovea Cyber assessments, findings, SARIF and
