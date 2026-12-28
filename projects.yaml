@@ -4936,3 +4936,6 @@ projects:
       Zero-dependency Polymarket CLOB V2 CLI and 11-tool MCP server for whale
       tracking, Perps funding (89 markets), UMA disputes, and order routing.
     category: finance-and-fintech
+  - github_id: smocke20-lab/morse-feed-mcp
+    description: Remote MCP server that lets AI agents draft, cross-post and schedule posts to 10 social networks plus X and handle comment replies, draft-only by default.
+    category: social-media
