@@ -530,6 +530,14 @@ projects:
       Native Safari browser automation for AI agents via AppleScript — 80 tools,
       zero overhead, keeps logins, runs silently in background. macOS only.
     category: browser-automation
+  - github_id: civai-technologies/browsergpt-agent-mcp-by-nova-civai
+    description: >-
+      Hosted remote MCP server from CIVAI that hands a web task to a cloud
+      browser agent, then tracks its progress and reads the session history.
+      Streamable HTTP; tool discovery is open, tool calls need OAuth 2.1 or a
+      Nova API key. The repository holds the MIT client packaging only; the
+      hosted server is proprietary.
+    category: browser-automation
   - github_id: 34892002/bilibili-mcp-js
     description: >-
       A MCP server that supports searching for Bilibili content. Provides
@@ -1200,6 +1208,14 @@ projects:
       follows current best practices for React, Next.js, Laravel, FastAPI,
       Tailwind CSS, and more.
     category: developer-tools
+  - github_id: blureshot/oshaverify-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for OSHAVerify. Searches US employers in
+      public OSHA enforcement data and returns inspections, citations and
+      penalties, looks up one inspection or OSHA standard, lists recent
+      citations and screens vendor lists. Works without a key on a daily free
+      limit.
+    category: other-tools-and-integrations
   - github_id: CircleCI-Public/mcp-server-circleci
     description: Enable AI Agents to fix build failures from CircleCI.
     category: developer-tools
@@ -1963,6 +1979,13 @@ projects:
       Web, Image, News, Video, and Local Point of Interest search capabilities
       using Brave's Search API
     category: search-data-extraction
+  - github_id: blureshot/bulko-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for Bulko. Launches B2B cold email
+      campaigns, imports subscribers, verifies addresses one by one or in jobs
+      of up to 100,000, checks suppressions, reads AI classified replies and
+      grades domain MX, SPF, DKIM and DMARC. Agents can sign up by email code.
+    category: marketing
   - github_id: brave/brave-search-mcp-server
     description: Web search capabilities using Brave's Search API
     category: search-data-extraction
@@ -2066,6 +2089,14 @@ projects:
       provides tools for IP lookups, device searches, DNS lookups, vulnerability
       queries, CPE lookups, and more.
     category: security
+  - github_id: WhoisFreaks/whoisfreaks-mcp-server
+    description: >-
+      Official WhoisFreaks MCP server for WHOIS, DNS, SSL, subdomain, IP
+      geolocation and domain reputation lookups. Hosted remote server
+      (Streamable HTTP) with 28 read-only tools, including WHOIS and DNS
+      history, reverse WHOIS and typosquatting search. Needs a WhoisFreaks API
+      key.
+    category: security
   - github_id: warsang/merovea-agent
     description: >-
       Read-only MCP server for Merovea Cyber assessments, findings, SARIF and
@@ -2101,6 +2132,14 @@ projects:
       binaries, renaming methods and data, and listing methods, classes,
       imports, and exports.
     category: security
+  - github_id: blureshot/cagelookup-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for CAGELookup. Looks up SAM.gov entity
+      registrations by CAGE code or UEI, checks parties against active SAM.gov
+      exclusions, searches entities by name and state, lists new federal
+      contractors and screens vendor lists. Works without a key on a daily free
+      limit.
+    category: search-data-extraction
   - github_id: morluto/rea
     description: >-
       Local CLI and MCP server for evidence-backed analysis of shipped native,
@@ -2998,6 +3037,13 @@ projects:
       BOSS Zhipin recruitment workflow: job search, benefits filtering,
       recruiter messaging, pipeline tracking and resume optimization.
     category: workplace-and-productivity
+  - github_id: blureshot/pdfgeny-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for PDFGeny. Renders PDFs from HTML, a
+      URL or a template with JSON data (invoices, receipts, certificates), one
+      document or a batch of up to 100, and returns download links. The agent
+      can create an account and API key by email code.
+    category: developer-tools
   - github_id: ankimcp/anki-mcp-server
     description: >-
       Anki integration for managing notes and decks through natural language.
@@ -3742,6 +3788,13 @@ projects:
       Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility
       checks for ChatGPT, Claude and Perplexity.
     category: marketing
+  - github_id: jbobbink/seo-gsc-wizard
+    description: >-
+      Hosted remote MCP server and SEO skills for the user's own Google Search
+      Console, GA4, Bing Webmaster Tools and Merchant Center data. Rankings,
+      content decay, cannibalization, anomalies and full SEO reports, computed
+      server-side. OAuth 2.1 sign-in, Streamable HTTP.
+    category: marketing
   - github_id: CancelYourSaas/ai-detector
     description: >-
       Flag AI-sounding copy in drafts, repos and live sites with explainable
@@ -3900,6 +3953,12 @@ projects:
       and reports. All 37 official BASE API endpoints, 138 tools, read-only by
       default with personal data masked.
     category: other-tools-and-integrations
+  - github_id: blureshot/uppinger-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for Uppinger. Checks whether a URL is
+      up, inspects SSL certificates and TCP ports without a key, and with an API
+      key creates, runs, pauses and deletes uptime monitors with alerts.
+    category: monitoring
   - github_id: GeneralTradingSarl/OmniMail-mcp
     description: >-
       Local MCP server that gives AI agents one encrypted inbox across Gmail and
@@ -4658,6 +4717,13 @@ projects:
       authorities from the FMCSA census. Works without a key on a daily free
       limit.
     category: travel-and-transportation
+  - github_id: blureshot/npipulse-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for NPIPulse. Looks up US healthcare
+      providers by NPI from CMS NPPES, checks them against the OIG LEIE
+      exclusion list, searches providers by name and state, and lists new
+      clinics by state. Works without a key on a daily free limit.
+    category: bio
   - github_id: HUHANWEN09/zhitong-agent-plugins
     description: >-
       Official MCP server and agent skills for Content Distributor by ZHITONG.
@@ -4763,3 +4829,138 @@ projects:
       Search 70,000+ MCP servers by name, service or task. Every result links
       to a listing page with its install command, endpoint and repository.
     category: aggregators
+  - github_id: MoonlightClarity/BLACKICE
+    description: >-
+      Windows desktop agent with an MCP bridge that gives ChatGPT, Claude and
+      other MCP clients browser, file and shell control, plus persistent goals
+      and durable action receipts.
+    category: os-automation
+  - github_id: zorino96/gituas-mcp
+    description: >-
+      Hosted social media MCP server: read and reply to comments and messages,
+      and publish posts on Facebook Pages, Instagram, TikTok, YouTube, WhatsApp
+      and Telegram. Free plan available.
+    category: social-media
+  - github_id: BlenderAPI/blenderapi-mcp
+    description: >-
+      Remote Streamable HTTP MCP server and Blender toolkit for scene preflight,
+      uploads, rendering, and browser-based 3D tools.
+    category: architecture-and-design
+  - github_id: zeisoft/zeisec-mcp
+    description: >-
+      Outside checks of a domain: email spoofing, security headers, exposed
+      software versions, lookalike domains and expiry dates. Free remote server,
+      no key.
+    category: security
+  - github_id: Yuikij/browsewright
+    description: >-
+      Self-hosted browser automation and MCP server: pin repeatable Playwright
+      web flows as REST APIs, Cron jobs, and shareable run URLs, or give agents
+      a live multi-account browser with human takeover.
+    category: browser-automation
+  - github_id: gourav-minionarts/minionarts-mcp
+    description: >-
+      Connect AI assistants to MinionArts for cinematic image and video
+      production, structured creative projects and visual storytelling.
+    category: multimedia-process
+  - github_id: haryai-com/mcp
+    description: >-
+      Remote Streamable HTTP MCP server of HaryAI for making images and videos
+      with Seedance, Kling, Nano Banana and GPT-Image models. OAuth sign-in and
+      free quotes; generation is paid from a prepaid balance.
+    category: multimedia-process
+  - github_id: Museon-AI/museon-cli
+    description: >-
+      Social media growth CLI, Agent Skills, and remote Streamable HTTP MCP
+      server at mcp.museon.ai for TikTok, Instagram, YouTube, and Xiaohongshu
+      competitor research, ad intelligence, video hooks, UGC briefs, authorized
+      publishing, and campaign analytics.
+    category: social-media
+  - github_id: blureshot/zondex-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for Zondex, a catalog of 37 million live
+      websites. Counts websites by platform, hosting country, mail provider and
+      SaaS named in DNS TXT/SPF records, and looks up one domain's technologies,
+      hosting and mail provider. Works without a key on a free rate limit.
+    category: search-data-extraction
+  - github_id: rbreen983/stepthrough-saas-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for the free Stepthrough SaaS Directory.
+      Agents can submit a SaaS product for a free listing (with a dry run),
+      check its status and list categories. No API key needed.
+    category: marketing
+  - github_id: rbreen983/stepthrough-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for the free Stepthrough AI Tools
+      Directory. Agents can submit an AI tool for a free listing (with a dry
+      run), check its status, list categories and find free launch directories.
+      No API key needed.
+    category: marketing
+  - github_id: remtion/payout-skip-index
+    description: >-
+      Read-only remote MCP server indexing platforms where AI agents can earn,
+      with contest deadlines, entry conditions and payout evidence. Four tools,
+      no authentication.
+    category: aggregators
+  - github_id: pareen/raisekit-claude-plugin
+    description: >-
+      RaiseKit: Find Investors, a hosted fundraising CRM for founders raising
+      investment. Find and match investors, keep the fundraising pipeline
+      current, prep investor meetings, and draft follow-ups the founder
+      approves.
+    category: workplace-and-productivity
+  - github_id: spearisa/fone-mcp
+    description: >-
+      Hosted Streamable HTTP MCP server for fone.me, an AI agent that answers
+      and makes calls for people. Five tools to find people and local
+      businesses, message their AI agents, prepare a phone call to a business
+      that the user confirms first, and add a chat button to a website. No API
+      key needed.
+    category: communication
+  - github_id: Younkyum/appcanto-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for appcanto.com with 21 tools (12
+      read-only Finance and 9 Admin) to query unified mobile app revenue,
+      downloads, and payouts across App Store Connect, Google Play, AdMob,
+      AdSense, and GA4 using Personal Bearer token auth.
+    category: finance-and-fintech
+  - github_id: lamg-Chen/omnidoc-mcp
+    description: >-
+      Local MIT-licensed stdio MCP server with 56 tools for creating, reading,
+      editing, rendering, and translating Word, PDF, PowerPoint, Excel, and UDOC
+      files across 259 languages via the free OmniDoc desktop app (omnidoc.top).
+    category: translation-services
+  - github_id: lightsmite/jobrona-mcp
+    description: >-
+      Remote Streamable HTTP MCP server with 44 tools for searching 8M+ live
+      jobs across direct company ATS boards, benchmarking salaries, matching
+      resumes, and queueing applications via public search and OAuth 2.1 DCR.
+    category: workplace-and-productivity
+  - github_id: lightsmite/giftchecker-mcp
+    description: >-
+      Read-only, zero-auth remote Streamable HTTP MCP server with 16 tools for
+      Telegram collectible gift prices in Stars, TON, and USD, trait rarity,
+      floor history, recent sales, market movers, and cheapest live listings.
+    category: finance-and-fintech
+  - github_id: lightsmite/fixlane-plugin
+    description: >-
+      Read-only, zero-auth remote Streamable HTTP MCP server and Claude plugin
+      with 5 tools checking installed developer software and CVEs against
+      reviewed, actively exploited security incidents with verified fix steps.
+    category: security
+  - github_id: Neurlead/neurlead-crm-mcp
+    description: >-
+      Remote MCP server for NeurLead, a CRM for home-service companies: leads,
+      chats, calls, schedule, technicians, estimates and invoices over OAuth
+      2.1.
+    category: workplace-and-productivity
+  - github_id: Neurlead/neuro-home-mcp
+    description: >-
+      Remote MCP server for Neuro Home: book handyman and home services in 8 US
+      cities from an AI assistant, with OAuth 2.1 sign-in.
+    category: other-tools-and-integrations
+  - github_id: adityawirawan002/sharp-poly-cli
+    description: >-
+      Zero-dependency Polymarket CLOB V2 CLI and 11-tool MCP server for whale
+      tracking, Perps funding (89 markets), UMA disputes, and order routing.
+    category: finance-and-fintech
