@@ -4924,3 +4924,8 @@ projects:
       Remote MCP server for Neuro Home: book handyman and home services in 8 US
       cities from an AI assistant, with OAuth 2.1 sign-in.
     category: other-tools-and-integrations
+  - github_id: adityawirawan002/sharp-poly-cli
+    description: >-
+      Zero-dependency Polymarket CLOB V2 CLI and 11-tool MCP server for whale
+      tracking, Perps funding (89 markets), UMA disputes, and order routing.
+    category: finance-and-fintech
