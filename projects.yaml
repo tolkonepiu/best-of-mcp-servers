@@ -4913,3 +4913,7 @@ projects:
       with 5 tools checking installed developer software and CVEs against
       reviewed, actively exploited security incidents with verified fix steps.
     category: security
+  - github_id: Neurlead/neurlead-crm-mcp
+    description: >-
+      Remote MCP server for NeurLead, a CRM for home-service companies: leads, chats, calls, schedule, technicians, estimates and invoices over OAuth 2.1.
+    category: workplace-and-productivity
