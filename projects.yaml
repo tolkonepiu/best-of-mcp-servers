@@ -4762,7 +4762,7 @@ projects:
     description: >-
       Key-free remote Streamable HTTP (https://iptorch.com/mcp/open) and
       npm/PyPI stdio MCP server for full-text mechanical patent prior-art
-      search across 7.2M US utility grants (1976+) and EP publications (Dec
+      search across 6.2M US utility grants (1976+) and EP publications (Dec
       1978+), returning verbatim specification quotes and links to
       element-by-element claim charts.
     category: search-data-extraction
