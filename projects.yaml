@@ -2970,6 +2970,12 @@ projects:
       Chromium-free web content extraction in a single binary: fetch, render,
       crawl and screenshot pages with the Servo browser engine.
     category: search-data-extraction
+  - github_id: salvador-creator/clino-mcp
+    description: >-
+      Hosted, read-only server on employing a cleaner, nanny or carer in a Swiss
+      private household: employer cost, net wage, minimum wage by postcode,
+      registration steps and contract terms for all 26 cantons.
+    category: other-tools-and-integrations
   - github_id: fastcrw/crw
     description: >-
       Self-hostable web crawler and search API (fastCRW): scraping, crawling,
