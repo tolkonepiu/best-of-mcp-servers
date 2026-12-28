@@ -4969,6 +4969,6 @@ projects:
     description: >-
       Zero-dependency MCP server, n8n workflows, and Make blueprints for B2B
       domain lead enrichment (emails, DNS MX/SPF/DMARC, tech stack, hiring and
-      pricing signals) and Greenhouse, Lever, Ashby, and SmartRecruiters ATS
-      job feeds via Apify.
+      pricing signals) and Greenhouse, Lever, Ashby, and SmartRecruiters ATS job
+      feeds via Apify.
     category: marketing
