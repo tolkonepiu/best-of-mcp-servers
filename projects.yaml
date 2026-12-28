@@ -4978,3 +4978,10 @@ projects:
       pricing signals) and Greenhouse, Lever, Ashby, and SmartRecruiters ATS job
       feeds via Apify.
     category: marketing
+  - github_id: plindacom/plinda-mcp
+    description: >-
+      AI Visibility (GEO/AEO) monitoring across 9 AI engines (ChatGPT, Claude,
+      Gemini, Perplexity, Copilot, Grok, Meta AI, Google AI Overviews, Google AI
+      Mode). Remote Streamable HTTP MCP server at https://app.plinda.com/mcp
+      with 59 tools, OAuth 2.0/2.1 + DCR + PKCE S256, and 3 open-source skills.
+    category: marketing
