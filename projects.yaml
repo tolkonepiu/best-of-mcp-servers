@@ -4936,3 +4936,6 @@ projects:
       Zero-dependency Polymarket CLOB V2 CLI and 11-tool MCP server for whale
       tracking, Perps funding (89 markets), UMA disputes, and order routing.
     category: finance-and-fintech
+  - github_id: smocke20-lab/mentionmcp-plugin
+    description: Remote MCP server for brand mention, review and competitor monitoring, lead discovery and AI visibility checks, with workflow skills for Cursor and Gemini CLI.
+    category: marketing
