@@ -4978,3 +4978,6 @@ projects:
       pricing signals) and Greenhouse, Lever, Ashby, and SmartRecruiters ATS job
       feeds via Apify.
     category: marketing
+  - github_id: reenva/shiqu-MCP
+    description: Hosted remote MCP server for discovering and searching curated tech products on shiqu.net, with read-only tools and OAuth-protected tools to draft and submit products.
+    category: search-data-extraction
