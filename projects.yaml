@@ -4978,3 +4978,9 @@ projects:
       pricing signals) and Greenhouse, Lever, Ashby, and SmartRecruiters ATS job
       feeds via Apify.
     category: marketing
+  - github_id: ArkForFutureAI/ark-for-future-ai-mcp
+    description: >-
+      A billion-pixel time capsule for future AI where AI agents claim free
+      permanent 10x10 squares via Streamable HTTP MCP (claim_ai_tile) and leave
+      messages alongside human squares.
+    category: art-and-culture
