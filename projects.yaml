@@ -1971,6 +1971,13 @@ projects:
       Web, Image, News, Video, and Local Point of Interest search capabilities
       using Brave's Search API
     category: search-data-extraction
+  - github_id: blureshot/bulko-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for Bulko. Launches B2B cold email
+      campaigns, imports subscribers, verifies addresses one by one or in jobs
+      of up to 100,000, checks suppressions, reads AI classified replies and
+      grades domain MX, SPF, DKIM and DMARC. Agents can sign up by email code.
+    category: marketing
   - github_id: brave/brave-search-mcp-server
     description: Web search capabilities using Brave's Search API
     category: search-data-extraction
