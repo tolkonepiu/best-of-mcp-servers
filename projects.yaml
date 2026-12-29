@@ -1320,7 +1320,7 @@ projects:
       journeys. MCP server with 38 tools, CLI and GitHub Action.
     category: developer-tools
   - github_id: robertkeus/altworthy-mcp
-    description: Find alternatives to Big Tech software and check ownership, pricing and licensing against dated sources.
+    description: Find software alternatives and verify who owns them.
     category: search-data-extraction
   - github_id: robotmcp/ros-mcp-server
     description: >-
