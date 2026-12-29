@@ -161,6 +161,11 @@ projects:
       page numbers, votes in parliament, seats, members and party finances.
       Read-only, no account. Answers are in Dutch.
     category: search-data-extraction
+  - github_id: listerai/itjustclicked
+    description: >-
+      Hosted MCP server with shortlists of software and agencies, grouped by the
+      kind of buyer each one suits.
+    category: search-data-extraction
   - github_id: ltt2003m-hash/thermal-engineering-mcp
     description: >-
       Zero-dependency Python STDIO MCP server for DN25-DN300 5-standard flange
