@@ -5037,3 +5037,10 @@ projects:
       signed-in user, with OAuth sign-in. Requires a GanttPRO account (14-day
       free trial, then a paid plan).
     category: workplace-and-productivity
+  - github_id: Harber-Glaves/bookstorez
+    description: >-
+      Hosted server for Bookstorez, a marketplace for ebooks, guides and
+      printables. Write an ebook with your AI, get it back as a designed PDF
+      with a cover, and have it waiting as a draft in your own shop. OAuth
+      sign-in, free shop needed.
+    category: other-tools-and-integrations
