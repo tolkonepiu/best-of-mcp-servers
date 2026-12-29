@@ -402,6 +402,11 @@ projects:
       chatting with any supported model, generating images, listing models with
       pricing and checking usage and costs.
     category: aggregators
+  - github_id: listerai/agent-index
+    description: >-
+      Hosted MCP server that finds AI agents, MCP servers and public APIs by
+      task, with a source page for each result.
+    category: aggregators
   - github_id: 1mcp-app/agent
     description: >-
       A unified Model Context Protocol server implementation that aggregates
