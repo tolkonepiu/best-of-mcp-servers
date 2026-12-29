@@ -4963,3 +4963,8 @@ projects:
       libraries and transcripts from 29 platforms in one JSON format, run
       locally with uvx or used through a hosted endpoint with OAuth.
     category: search-data-extraction
+  - github_id: abcamus/uglo-client
+    description: >-
+      One MCP gateway for 20 cloud storage services with cross-drive search,
+      file management and S3/WebDAV adapters.
+    category: file-systems
