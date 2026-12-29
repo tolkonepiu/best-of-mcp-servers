@@ -5025,3 +5025,8 @@ projects:
       data, and read the accepted results, with the hosted Paidwork Ads MCP
       server.
     category: marketing
+  - github_id: HopBase-AI/hopbase-mcp
+    description: >-
+      Read-only MCP server and stdio bridge for the HopBase AI Gateway to
+      inspect live model pricing, rate limits, docs, balance, and usage.
+    category: developer-tools
