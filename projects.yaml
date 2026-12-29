@@ -5051,3 +5051,9 @@ projects:
       with a cover, and have it waiting as a draft in your own shop. OAuth
       sign-in, free shop needed.
     category: other-tools-and-integrations
+  - github_id: alfonsoguv/vitela-mcp
+    description: >-
+      Hosted server with the annual accounts of more than 25,000 companies in
+      about 120 countries, from official filings: income statement, balance
+      sheet, cash flow, ratios and rankings, in euros. No account or API key.
+    category: finance-and-fintech
