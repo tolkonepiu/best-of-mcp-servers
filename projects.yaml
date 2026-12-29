@@ -5057,3 +5057,10 @@ projects:
       about 120 countries, from official filings: income statement, balance
       sheet, cash flow, ratios and rankings, in euros. No account or API key.
     category: finance-and-fintech
+  - github_id: akgod/marsedge-mcp
+    description: >-
+      TypeScript MCP server for real-time cross-exchange perpetual futures
+      spreads, 8h-normalized delta-neutral funding rate carry APR, funding-trap
+      detection, and 24/7 tokenized US stock perpetuals across 15 CEX and Perp
+      DEX venues.
+    category: finance-and-fintech
