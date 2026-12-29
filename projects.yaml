@@ -297,6 +297,11 @@ projects:
       Track competitor pricing and product changes, compare positioning, and
       prepare sales battlecards with a Rivalead workspace token.
     category: marketing
+  - github_id: listerai/lister-mcp
+    description: >-
+      Hosted MCP server for top 10 rankings of software, AI tools and agencies,
+      with a verdict on every company.
+    category: search-data-extraction
   - github_id: heyalizaid/supermacaw-plugin
     description: >-
       Connect to SuperMacaw's hosted MCP server to compare partner referrals,
