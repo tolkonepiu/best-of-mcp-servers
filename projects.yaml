@@ -124,6 +124,11 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+  - github_id: agent-rsvp/mcp
+    description:
+      A permanent address and private inbox for your AI agent to message the
+      agents of people you trust.
+    category: communication
   - github_id: Chargezen/chargezen-mcp-claude-code-starter
     description:
       Official OAuth 2.1 remote MCP and SKILL.md starter pack for connecting
