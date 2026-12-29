@@ -5030,3 +5030,10 @@ projects:
       Read-only MCP server and stdio bridge for the HopBase AI Gateway to
       inspect live model pricing, rate limits, docs, balance, and usage.
     category: developer-tools
+  - github_id: GanttPRO/mcp
+    description: >-
+      Official hosted GanttPRO server for Gantt chart planning: read and update
+      projects, tasks, dates, dependencies, assignees and workload as the
+      signed-in user, with OAuth sign-in. Requires a GanttPRO account (14-day
+      free trial, then a paid plan).
+    category: workplace-and-productivity
