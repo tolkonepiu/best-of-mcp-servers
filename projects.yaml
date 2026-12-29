@@ -4974,3 +4974,9 @@ projects:
       academic DOI verification, Hong Kong government tenders, Polymarket
       spreads, and x402 web tools.
     category: search-data-extraction
+  - github_id: Agent-X-AI/postspan-skills
+    description: >-
+      Hosted remote MCP server and five agent skills for running social media
+      from an AI assistant: draft in each account's voice, plan the calendar,
+      publish and read results. Paid service, OAuth sign-in.
+    category: social-media
