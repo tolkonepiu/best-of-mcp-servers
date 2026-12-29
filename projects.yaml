@@ -5064,3 +5064,8 @@ projects:
       detection, and 24/7 tokenized US stock perpetuals across 15 CEX and Perp
       DEX venues.
     category: finance-and-fintech
+  - github_id: listerai/agents-can-buy
+    description: >-
+      Hosted MCP server that checks whether AI agents can shop on a website,
+      says what is missing and gives the steps to fix it.
+    category: developer-tools
