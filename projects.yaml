@@ -5011,3 +5011,8 @@ projects:
       Hosted MCP server for Autovella: look up and update projects, CRM records,
       timesheets and invoices as the signed-in user, with OAuth sign-in.
     category: workplace-and-productivity
+  - github_id: fluxwardconsulting/fluxchain-mcp
+    description: >-
+      Compare freight routes, estimate transport emissions and landed costs,
+      and check Incoterms with the hosted FluxChain MCP server.
+    category: travel-and-transportation
