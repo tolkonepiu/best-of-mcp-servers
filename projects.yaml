@@ -5013,6 +5013,6 @@ projects:
     category: workplace-and-productivity
   - github_id: fluxwardconsulting/fluxchain-mcp
     description: >-
-      Compare freight routes, estimate transport emissions and landed costs,
-      and check Incoterms with the hosted FluxChain MCP server.
+      Compare freight routes, estimate transport emissions and landed costs, and
+      check Incoterms with the hosted FluxChain MCP server.
     category: travel-and-transportation
