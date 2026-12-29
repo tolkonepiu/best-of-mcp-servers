@@ -5000,3 +5000,8 @@ projects:
       others), GA4 and Search Console, and finds wasted spend and budget pacing
       issues. OAuth sign-in. Free read-only plan for one ad account.
     category: marketing
+  - github_id: yashaswigarg-tech/autovella-mcp-registry
+    description: >-
+      Hosted MCP server for Autovella: look up and update projects, CRM records,
+      timesheets and invoices as the signed-in user, with OAuth sign-in.
+    category: workplace-and-productivity
