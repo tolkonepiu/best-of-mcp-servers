@@ -4968,3 +4968,9 @@ projects:
       One MCP gateway for 20 cloud storage services with cross-drive search,
       file management and S3/WebDAV adapters.
     category: file-systems
+  - github_id: chuktaiwai/citecheck-poly-mcp
+    description: >-
+      Zero-dependency Node.js MCP server (stdio and Streamable HTTP) for
+      academic DOI verification, Hong Kong government tenders, Polymarket
+      spreads, and x402 web tools.
+    category: search-data-extraction
