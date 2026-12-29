@@ -5019,3 +5019,7 @@ projects:
       Compare freight routes, estimate transport emissions and landed costs, and
       check Incoterms with the hosted FluxChain MCP server.
     category: travel-and-transportation
+  - name: RankInPublic MCP
+    github_id: sonnet35/rankinpublic-agents
+    category: marketing
+    description: Zero-auth Streamable HTTP MCP server (https://rankinpublic.xyz/api/mcp) for AI agents to submit SaaS and AI products and verify permanent DR 55 dofollow backlinks.
