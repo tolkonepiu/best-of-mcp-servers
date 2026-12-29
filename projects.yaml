@@ -5019,3 +5019,9 @@ projects:
       Compare freight routes, estimate transport emissions and landed costs, and
       check Incoterms with the hosted FluxChain MCP server.
     category: travel-and-transportation
+  - github_id: Paidwork-com/paidwork-ads-mcp
+    description: >-
+      Pay real people to visit, sign up, install, compare AI answers or label
+      data, and read the accepted results, with the hosted Paidwork Ads MCP
+      server.
+    category: marketing
