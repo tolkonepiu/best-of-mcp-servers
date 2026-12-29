@@ -4995,3 +4995,9 @@ projects:
       pricing signals) and Greenhouse, Lever, Ashby, and SmartRecruiters ATS job
       feeds via Apify.
     category: marketing
+  - github_id: SocialScraper/socialscrape-mcp
+    description: >-
+      Social media data for agents: profiles, posts, comments, search, ad
+      libraries and transcripts from 29 platforms in one JSON format, run
+      locally with uvx or used through a hosted endpoint with OAuth.
+    category: search-data-extraction
