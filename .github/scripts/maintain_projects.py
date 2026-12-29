@@ -3,6 +3,7 @@
 import argparse
 import csv
 from datetime import date, datetime, timezone
+import json
 from pathlib import Path
 import re
 import sys
@@ -51,8 +52,16 @@ def hidden_ids(path):
     hidden = set()
     for row in history_rows(path, "created_at"):
         github_id = row["github_id"].strip().casefold()
+        metadata = json.loads(row.get("metadata", "").strip() or "{}")
+        if not isinstance(metadata, dict):
+            raise ValueError(f"CSV metadata must be a JSON object for {github_id!r}")
+        if not github_id or row["show"] != "false":
+            continue
+        if metadata.get("github_unavailable") in ("not_found", "blocked"):
+            hidden.add(github_id)
+            continue
         created_at = row["created_at"].strip()
-        if not github_id or row["show"] != "false" or not created_at:
+        if not created_at:
             continue
         created = datetime.fromisoformat(created_at)
         if created.tzinfo is not None:
