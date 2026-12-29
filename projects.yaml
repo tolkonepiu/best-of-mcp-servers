@@ -5000,3 +5000,9 @@ projects:
       others), GA4 and Search Console, and finds wasted spend and budget pacing
       issues. OAuth sign-in. Free read-only plan for one ad account.
     category: marketing
+  - github_id: Evidova/mcp
+    description: >-
+      Hosted MCP server for monitoring live AI agents. Reads quality scores,
+      failed rules and the conversations behind them. OAuth sign-in. An Evidova
+      account is required.
+    category: monitoring
