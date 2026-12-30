@@ -4972,3 +4972,8 @@ projects:
       live dynamic CPU/RAM scaling, 3-way agent swarm merges, and verifiable
       Ed25519 receipts.
     category: code-execution
+  - github_id: tlonaiagent-maker/geo-seo-audit
+    description: >-
+      Plain-HTTP AI search (GEO) and technical SEO auditor checking AI crawler
+      rules, JSON-LD, XML sitemaps, and llms.txt.
+    category: marketing
