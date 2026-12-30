@@ -5084,3 +5084,10 @@ projects:
       Hosted MCP server that checks whether AI agents can shop on a website,
       says what is missing and gives the steps to fix it.
     category: developer-tools
+  - github_id: cantorfi/cantorfi-mcp
+    description: >-
+      Hosted MCP server of CantorFi, a lending protocol on Base: live lending
+      vaults, a wallet's loans and liquidation prices, open loans to liquidate,
+      and unsigned transactions to supply, borrow, repay, swap, stake or
+      register an application. No account or API key.
+    category: finance-and-fintech
