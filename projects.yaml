@@ -5004,3 +5004,8 @@ projects:
       Yangzhai 64-hexagram Feng Shui remote Streamable HTTP MCP server with
       zero-LLM lunar calendar calculations and 1986-1991 China DST handling.
     category: art-and-culture
+  - github_id: meetglimpse/google-trends-mcp-server
+    description: >-
+      Glimpse provides Google Trends data and estimated absolute search volumes
+      to compare keywords, analyze seasonality, and track demand.
+    category: search-data-extraction
