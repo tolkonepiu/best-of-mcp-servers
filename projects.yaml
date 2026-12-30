@@ -4984,3 +4984,9 @@ projects:
       Plain-HTTP AI search (GEO) and technical SEO auditor checking AI crawler
       rules, JSON-LD, XML sitemaps, and llms.txt.
     category: marketing
+  - github_id: xuejinwei97/tianji-ziwei-skill
+    description: >-
+      Deterministic Zi Wei Dou Shu astrology, 2027 Fire Goat transit, and
+      Yangzhai 64-hexagram Feng Shui remote Streamable HTTP MCP server with
+      zero-LLM lunar calendar calculations and 1986-1991 China DST handling.
+    category: art-and-culture
