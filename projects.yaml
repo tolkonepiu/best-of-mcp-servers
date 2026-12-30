@@ -4784,8 +4784,8 @@ projects:
     description: >-
       Remote Streamable HTTP MCP server for CourtEquity. Read-only US sheriff
       sale and foreclosure auction data without an API key: state coverage,
-      county sale calendars, auction search by state, county, city and date,
-      and foreclosure surplus funds rules by state.
+      county sale calendars, auction search by state, county, city and date, and
+      foreclosure surplus funds rules by state.
     category: search-data-extraction
   - github_id: rbreen983/stepthrough-saas-mcp
     description: >-
