@@ -4780,6 +4780,13 @@ projects:
       SaaS named in DNS TXT/SPF records, and looks up one domain's technologies,
       hosting and mail provider. Works without a key on a free rate limit.
     category: search-data-extraction
+  - github_id: blureshot/courtequity-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for CourtEquity. Read-only US sheriff
+      sale and foreclosure auction data without an API key: state coverage,
+      county sale calendars, auction search by state, county, city and date,
+      and foreclosure surplus funds rules by state.
+    category: search-data-extraction
   - github_id: rbreen983/stepthrough-saas-mcp
     description: >-
       Remote Streamable HTTP MCP server for the free Stepthrough SaaS Directory.
