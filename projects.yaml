@@ -4780,6 +4780,13 @@ projects:
       SaaS named in DNS TXT/SPF records, and looks up one domain's technologies,
       hosting and mail provider. Works without a key on a free rate limit.
     category: search-data-extraction
+  - github_id: ScanSearch/scansearch-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for ScanSearch. Nine passive security
+      and domain lookups without an API key: DNS records, WHOIS, TLS certificate
+      check with a grade, HTTP security headers, email security (MX, SPF, DMARC,
+      DKIM), CVE lookup, tech stack, IP geolocation and ASN.
+    category: security
   - github_id: rbreen983/stepthrough-saas-mcp
     description: >-
       Remote Streamable HTTP MCP server for the free Stepthrough SaaS Directory.
