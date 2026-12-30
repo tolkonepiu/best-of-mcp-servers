@@ -5030,3 +5030,9 @@ projects:
       and follow posts on Instagram, TikTok, LinkedIn and YouTube Shorts.
       Content, account and time are confirmed before scheduling.
     category: social-media
+  - github_id: treecreeper-dev/check
+    description: >-
+      Checks the agent skills, plugins and MCP servers a project uses against a
+      dated record of their earlier versions and reports what has changed since
+      they were approved. Also a hosted read-only server for the change history.
+    category: security
