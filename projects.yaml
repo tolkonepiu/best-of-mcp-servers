@@ -5018,3 +5018,9 @@ projects:
       Glimpse provides Google Trends data and estimated absolute search volumes
       to compare keywords, analyze seasonality, and track demand.
     category: search-data-extraction
+  - github_id: dealportrait/dealportrait-mcp
+    description: >-
+      Remote Streamable HTTP MCP server with OAuth 2.1 for co-branded B2B sales
+      proposals, digital sales rooms, live ROI calculators, Brand Kit
+      extraction, visual QA, and buyer forward tracking.
+    category: marketing
