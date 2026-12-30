@@ -4965,3 +4965,10 @@ projects:
       tenders, US SEC EDGAR filings (10-K, 8-K, Form 4, 13F, Form D), Yahoo
       Finance, and academic RAG (OpenAlex, arXiv, PubMed) via Apify.
     category: finance-and-fintech
+  - github_id: apenugon/chronovm
+    description: >-
+      Hosted Streamable HTTP MCP server for ChronoVM bare-metal KVM microVMs and
+      Tier-0 Wasm sandboxes on chronovm.com with 1.76 ms CoW Merkle forking,
+      live dynamic CPU/RAM scaling, 3-way agent swarm merges, and verifiable
+      Ed25519 receipts.
+    category: code-execution
