@@ -5047,3 +5047,9 @@ projects:
       Zero-key drop-in replacement for Google Perspective API (sunsetting Dec
       2026) with toxicity, prompt-injection, and video safety scoring gates.
     category: security
+  - github_id: ldc861117/industrial-compliance-lab-cas-mcp
+    description: >-
+      Zero-key industrial compliance MCP server for CPSC eFiling lab
+      accreditation scope checks, multi-region CAS chemical lookups, and
+      HMAC-SHA256 signed compliance certificates.
+    category: other-tools-and-integrations
