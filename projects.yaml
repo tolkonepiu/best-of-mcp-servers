@@ -2511,6 +2511,13 @@ projects:
       places, classical poetry sites, dynastic boundaries, city administrative
       genealogies, and historical figure trajectories.
     category: art-and-culture
+  - github_id: oneguo-boop/lukaslabs-ecommerce-mcp
+    description: >-
+      MIT stdio MCP bridge to four deterministic e-commerce risk guardrail
+      Actors on Apify (Amazon/Shopify listing compliance, C2PA/EXIF return photo
+      forensics, 3-way PO/invoice/BOL audit, and RFC 9309 AI shopping GEO). Free
+      local browser sandbox at lukaslabs.top/playground.
+    category: other-tools-and-integrations
   - github_id: move37-com/remynd-mcp
     description: >-
       MCP stdio server in the ReMynd desktop app for macOS and Windows that
