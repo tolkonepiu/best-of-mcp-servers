@@ -5036,3 +5036,9 @@ projects:
       dated record of their earlier versions and reports what has changed since
       they were approved. Also a hosted read-only server for the change history.
     category: security
+  - github_id: ldc861117/global-b2b-compliance-mcp
+    description: >-
+      Zero-key official B2B compliance MCP server for EU VIES VAT validation,
+      Brazil BCB PTAX FX rates, US Federal Register rules, and offline
+      CycloneDX/SPDX SBOM plus SLSA v1.0 attestation packs.
+    category: finance-and-fintech
