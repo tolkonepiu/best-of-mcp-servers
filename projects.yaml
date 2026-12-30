@@ -5047,3 +5047,9 @@ projects:
       Zero-key drop-in replacement for Google Perspective API (sunsetting Dec
       2026) with toxicity, prompt-injection, and video safety scoring gates.
     category: security
+  - github_id: dheerajitbhu/chargebackdesk-plugin
+    description: >-
+      Respond to Stripe chargebacks and disputes before the deadline: see each
+      dispute, gather evidence from your own records and review the response. It
+      is sent from our website, by your tap or Autopilot.
+    category: finance-and-fintech
