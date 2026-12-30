@@ -5091,3 +5091,10 @@ projects:
       and unsigned transactions to supply, borrow, repay, swap, stake or
       register an application. No account or API key.
     category: finance-and-fintech
+  - github_id: eduair94/warframe
+    description: >-
+      Hosted MCP server with trading analytics for the game Warframe: price
+      trends, Prime set and relic values, ducats, riven statistics, drop
+      locations and guides. Works without a key; a free one raises the limit.
+      Fan-made, not affiliated with Digital Extremes or warframe.market.
+    category: gaming
