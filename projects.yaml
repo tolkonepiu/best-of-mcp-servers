@@ -5024,3 +5024,9 @@ projects:
       proposals, digital sales rooms, live ROI calculators, Brand Kit
       extraction, visual QA, and buyer forward tracking.
     category: marketing
+  - github_id: krug-mikhail/warmr-mcp
+    description: >-
+      Remote Streamable HTTP MCP server with OAuth sign-in to prepare, schedule
+      and follow posts on Instagram, TikTok, LinkedIn and YouTube Shorts.
+      Content, account and time are confirmed before scheduling.
+    category: social-media
