@@ -3612,6 +3612,13 @@ projects:
     description: >-
       Collection of IBM MCP servers, clients, and developer tools.
     category: other-tools-and-integrations
+  - github_id: oneguo-boop/lukaslabs-vibe-security-mcp
+    description: >-
+      MIT stdio MCP bridge to a deterministic security and read-only Supabase
+      RLS auditor Actor on Apify (redacted secret detection, zero-PII PostgREST
+      table checks, SQL policy linting, and AI slopsquatting checks). Free local
+      sandbox at lukaslabs.top/playground.
+    category: security
   - github_id: zapier/mcp
     description: >-
       Connect MCP clients to apps and actions through Zapier.
