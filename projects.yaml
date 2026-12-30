@@ -5042,3 +5042,8 @@ projects:
       Brazil BCB PTAX FX rates, US Federal Register rules, and offline
       CycloneDX/SPDX SBOM plus SLSA v1.0 attestation packs.
     category: finance-and-fintech
+  - github_id: ldc861117/jev-perspective-video-safety-gate-mcp
+    description: >-
+      Zero-key drop-in replacement for Google Perspective API (sunsetting Dec
+      2026) with toxicity, prompt-injection, and video safety scoring gates.
+    category: security
