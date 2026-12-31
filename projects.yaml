@@ -3951,3 +3951,9 @@ projects:
       delivery zones and reports. Hosted server with OAuth sign-in; needs a
       DelivApp account.
     category: other-tools-and-integrations
+  - github_id: malupp-com/whatscook-mcp
+    description: >-
+      Search a household's saved recipes, plan meals for chosen days, save new
+      recipes and manage the shopping list. Hosted server with OAuth sign-in;
+      needs a WhatsCook account.
+    category: other-tools-and-integrations
