@@ -3957,3 +3957,10 @@ projects:
       recipes and manage the shopping list. Hosted server with OAuth sign-in;
       needs a WhatsCook account.
     category: other-tools-and-integrations
+  - github_id: l4rp7/vexil-evo
+    description: >-
+      Empirical hypothesis-search and active falsification stdio MCP companion
+      server for Vexil covering chemistry, biology, and non-closed-form domains
+      with 7 tools, K-Oracle RPNs, MAP-Elites, and SHA-256 evidence receipts
+      explicitly tagged non-formal.
+    category: data-science-tools
