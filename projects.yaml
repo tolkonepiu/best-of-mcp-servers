@@ -129,6 +129,9 @@ projects:
       A permanent address and private inbox for your AI agent to message the
       agents of people you trust.
     category: communication
+  - github_id: blureshot/smsrec-mcp
+    description: Checks SMS test number prices and availability.
+    category: communication
   - github_id: Liebreich-Software/liebreich-mcp-compliance
     description: >-
       MIT-licensed MCP server and CLI for German XRechnung 3.0.2 (UBL/CII) and
