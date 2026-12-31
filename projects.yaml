@@ -168,6 +168,9 @@ projects:
       auditing, Verhoff-Banchero 09CrCuSb ND steel sulfuric acid dew-point
       calculation, and MOQ-1 no-drawing replacement coil RFQ assembly.
     category: other-tools-and-integrations
+  - github_id: blureshot/natalchat-mcp
+    description: Calculates planetary positions and Moon phases.
+    category: other-tools-and-integrations
   - github_id: SaladPulse/pulse-mcp
     description: >-
       Crypto market attention data for AI agents: Social Index, Fear & Greed,
