@@ -4826,8 +4826,8 @@ projects:
     category: search-data-extraction
   - github_id: best-mcp/best-mcp-servers
     description: >-
-      Search 70,000+ MCP servers by name, service or task. Every result links
-      to a listing page with its install command, endpoint and repository.
+      Search 70,000+ MCP servers by name, service or task. Every result links to
+      a listing page with its install command, endpoint and repository.
     category: aggregators
   - github_id: MoonlightClarity/BLACKICE
     description: >-
