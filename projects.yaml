@@ -3882,3 +3882,10 @@ projects:
       sports scores, academic and biomedical papers, and tech news. Requires an
       Apify token and charges per tool call.
     category: search-data-extraction
+  - github_id: wygogogo19/qusou-mcp-cli
+    description: >-
+      Zero-dependency Python CLI and dual-transport (stdio and Streamable HTTP)
+      MCP server for qusou.app: search 761K+ public Telegram channels and groups
+      and 89.5M+ indexed posts across 13 languages, with SimHash spam filtering
+      and public TRC20/EVM/BTC scam-risk lookup (20 read-only tools, no login).
+    category: search-data-extraction
