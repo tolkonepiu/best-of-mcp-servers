@@ -5053,3 +5053,10 @@ projects:
       accreditation scope checks, multi-region CAS chemical lookups, and
       HMAC-SHA256 signed compliance certificates.
     category: other-tools-and-integrations
+  - github_id: gastom1987-prog/WareRushAI-Public
+    description: >-
+      Official OAuth 2.1 Streamable HTTP MCP server (com.warerushai/warerushai)
+      for European multichannel e-commerce: 30+ webshops, 165 Mirakl
+      marketplaces, 60+ EU parcel carriers, <200ms WMS, 18-language AI Photo
+      Studio & Repricer, and 0% GMV commission B2B wholesale.
+    category: other-tools-and-integrations
