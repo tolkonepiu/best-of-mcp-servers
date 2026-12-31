@@ -3889,3 +3889,10 @@ projects:
       and 89.5M+ indexed posts across 13 languages, with SimHash spam filtering
       and public TRC20/EVM/BTC scam-risk lookup (20 read-only tools, no login).
     category: search-data-extraction
+  - github_id: KEithwy1030/opuas-mcp
+    description: >-
+      Football data MCP server: live win-probability curves, shot-level xG and
+      pass networks for European and K-League competitions. Free tier of 1,000
+      requests/day with no card (sample tools need no key), paid plans from
+      $29/month. Match data only, no betting odds.
+    category: sports
