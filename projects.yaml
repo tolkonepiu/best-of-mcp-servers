@@ -3869,3 +3869,10 @@ projects:
       marketplaces, 60+ EU parcel carriers, <200ms WMS, 18-language AI Photo
       Studio & Repricer, and 0% GMV commission B2B wholesale.
     category: other-tools-and-integrations
+  - github_id: educatedbets/educatedbets-mcp
+    description: >-
+      Hosted remote MCP server for sports betting research over Streamable HTTP:
+      games, odds at named US sportsbooks, line moves, injuries, scores and a
+      publicly graded track record. It never places a bet. Eight tools need no
+      account. 21+, research, not advice.
+    category: sports
