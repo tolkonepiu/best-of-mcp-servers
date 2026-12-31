@@ -3878,7 +3878,7 @@ projects:
     category: sports
   - github_id: logunderscoren/apify-mcp-servers
     description: >-
-      Five hosted MCP servers for prediction markets, remote job listings,
-      live sports scores, academic and biomedical papers, and tech news.
-      Requires an Apify token and charges per tool call.
+      Five hosted MCP servers for prediction markets, remote job listings, live
+      sports scores, academic and biomedical papers, and tech news. Requires an
+      Apify token and charges per tool call.
     category: search-data-extraction
