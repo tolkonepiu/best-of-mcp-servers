@@ -66,9 +66,7 @@ def hidden_ids(path):
         created = datetime.fromisoformat(created_at)
         if created.tzinfo is not None:
             created = created.astimezone(timezone.utc)
-        # Use the list generator's UTC calendar-month calculation at the snapshot date.
-        months = (snapshot.year - created.year) * 12 + snapshot.month - created.month
-        if months > 1:
+        if (snapshot - created.date()).days > 15:
             hidden.add(github_id)
     return hidden
 
