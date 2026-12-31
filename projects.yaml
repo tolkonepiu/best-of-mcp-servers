@@ -145,6 +145,12 @@ projects:
       redaction and metadata leak auditing, OOXML fidelity fixture lookups, and
       16-benchmark voice-agent dataset queries.
     category: security
+  - github_id: LiveApiSec/liveapisec-mcp
+    description: >-
+      MCP server for the LiveAPISec Developer API: run and read API security
+      scans, findings, CI verdicts, compliance mapping and certificates from AI
+      agents. Hosted Streamable HTTP endpoint and local stdio via PyPI.
+    category: security
   - github_id: simonvreeman/politieke-club-mcp
     description: >-
       Hosted MCP server with facts about Dutch politics and their sources: the
