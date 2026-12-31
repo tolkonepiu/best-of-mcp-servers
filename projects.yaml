@@ -3221,11 +3221,12 @@ projects:
     category: translation-services
   - github_id: voygr-tech/placecall
     description: >-
-      VOYGR PlaceCall lets your AI agent call US businesses to book or cancel
-      reservations and appointments, ask about hours, prices and availability,
-      and get quotes. Gets through phone menus and hold, and returns the
-      verified outcome and full transcript. Hosted remote MCP server with OAuth
-      sign-in. First calls free.
+      VOYGR PlaceCall lets your AI agent call businesses in the US, UK, Canada,
+      Australia and 25+ more countries to book or cancel reservations and
+      appointments, ask about hours, prices and availability, and get quotes.
+      Gets through phone menus and hold, and returns the verified outcome and
+      full transcript. Hosted remote MCP server with OAuth sign-in. First calls
+      free.
     category: communication
   - github_id: christianreiser/ti-chip-finder
     description: >-
