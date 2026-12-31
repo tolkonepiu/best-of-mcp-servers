@@ -1006,6 +1006,9 @@ projects:
       dbt Core/Cloud CLI, project metadata discovery, model information, and
       semantic layer querying capabilities.
     category: data-platforms
+  - github_id: blureshot/subpermits-mcp
+    description: Explores US commercial permit counts by city.
+    category: data-platforms
   - github_id: blureshot/webtrackly-mcp
     description: Explores domain datasets and their schemas.
     category: data-platforms
