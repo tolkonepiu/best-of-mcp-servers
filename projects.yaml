@@ -3873,6 +3873,6 @@ projects:
     description: >-
       Hosted remote MCP server for sports betting research over Streamable HTTP:
       games, odds at named US sportsbooks, line moves, injuries, scores and a
-      publicly graded track record. It never places a bet. Eight
-      tools need no account. 21+, research, not advice.
+      publicly graded track record. It never places a bet. Eight tools need no
+      account. 21+, research, not advice.
     category: sports
