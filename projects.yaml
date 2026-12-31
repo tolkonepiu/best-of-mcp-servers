@@ -601,6 +601,9 @@ projects:
       A MCP server that enables AI assistants to operation resources on Alibaba
       Cloud, supporting ECS, Cloud Monitor, OOS and widely used cloud products.
     category: cloud-platforms
+  - github_id: blureshot/valebyte-mcp
+    description: Compares VPS plans, estimates workload costs and lists datacenter locations.
+    category: cloud-platforms
   - github_id: awslabs/mcp
     description:
       AWS MCP servers for seamless integration with AWS services and resources.
