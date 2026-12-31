@@ -378,6 +378,16 @@ projects:
       A MCP Server and an extension enables natural language control of NVIDIA
       Isaac Sim, Lab, OpenUSD and etc.
     category: art-and-culture
+  - github_id: PeacekeeperMCP/cyberstory-ai-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for drafting, styling, revising, and
+      publishing interactive CyberStory AI fiction with OAuth 2.1.
+    category: art-and-culture
+  - github_id: PeacekeeperMCP/rpg-ai-selfie-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for creating face-locked fantasy RPG
+      character portraits and managing selfie pools with OAuth 2.1.
+    category: art-and-culture
   - github_id: samuelgursky/davinci-resolve-mcp
     description: >-
       MCP server integration for DaVinci Resolve providing powerful tools for
@@ -509,6 +519,11 @@ projects:
       Terraform environments, enabling reading configurations, analyzing plans,
       applying configurations, and managing Terraform state.
     category: cloud-platforms
+  - github_id: PeacekeeperMCP/gridrocket-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for provisioning, inspecting, and
+      managing cloud AI agent servers on GridRocket with OAuth 2.1.
+    category: cloud-platforms
   - github_id: portainer/portainer-mcp
     description: >-
       A powerful MCP server that enables AI assistants to seamlessly interact
@@ -630,6 +645,11 @@ projects:
     description: >-
       A fully-featured coding agent that relies on symbolic code operations by
       using language servers.
+    category: coding-agents
+  - github_id: PeacekeeperMCP/ion7-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for building, previewing, and publishing
+      Object Pascal and PHP web apps with ion7 and OAuth 2.1.
     category: coding-agents
   - github_id: pdavis68/RepoMapper
     description: >-
@@ -1204,6 +1224,11 @@ projects:
       AI-powered developer assistant that enables advanced research, analysis
       and discovery across GitHub and NPM realms in realtime.
     category: developer-tools
+  - github_id: PeacekeeperMCP/gridrocket-relay-mcp
+    description: >-
+      Remote Streamable HTTP MCP server bridging AI coding assistants to local
+      Delphi and Free Pascal compilers over a relay.
+    category: developer-tools
   - github_id: public-ui/kolibri
     description: >-
       Streaming KoliBri MCP server (NPM: @public-ui/mcp) delivering 200+
@@ -1458,6 +1483,11 @@ projects:
       through standardized MCP interfaces, allowing AI assistants to search and
       analyze chess information.
     category: gaming
+  - github_id: PeacekeeperMCP/pulado-arcade-studio-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for building, modding, play-testing, and
+      publishing HTML5 arcade games on Pulado with OAuth 2.1.
+    category: gaming
   - github_id: rishijatia/fantasy-pl-mcp
     description:
       An MCP server for real-time Fantasy Premier League data and analysis
@@ -1667,6 +1697,11 @@ projects:
     description: >-
       ComputerVision-based sorcery of image recognition and editing tools for AI
       assistants.
+    category: multimedia-process
+  - github_id: PeacekeeperMCP/tunesizzle-mcp
+    description: >-
+      Remote Streamable HTTP MCP server for AI song and music video generation
+      and catalog browsing on TuneSizzle with OAuth 2.1.
     category: multimedia-process
   - github_id: video-creator/ffmpeg-mcp
     description: >-
