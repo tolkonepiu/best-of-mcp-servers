@@ -3945,3 +3945,9 @@ projects:
       benchmarks, arrival survival kits, and EU261/UK261/US DOT flight delay
       rights.
     category: travel-and-transportation
+  - github_id: parshim/delivapp-claude-plugin
+    description: >-
+      Build and run restaurant food delivery: online ordering website, menu,
+      delivery zones and reports. Hosted server with OAuth sign-in; needs a
+      DelivApp account.
+    category: other-tools-and-integrations
