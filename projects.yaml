@@ -3869,3 +3869,6 @@ projects:
       marketplaces, 60+ EU parcel carriers, <200ms WMS, 18-language AI Photo
       Studio & Repricer, and 0% GMV commission B2B wholesale.
     category: other-tools-and-integrations
+  - github_id: Desmath3/metatrader-mcp
+    description: Hosted MCP server connecting AI agents to MetaTrader 4 and 5 terminals via the Tickwire cloud API, with account state, positions and audited order placement.
+    category: finance-and-fintech
