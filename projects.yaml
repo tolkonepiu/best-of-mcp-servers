@@ -3937,3 +3937,11 @@ projects:
       requests/day with no card (sample tools need no key), paid plans from
       $29/month. Match data only, no betting odds.
     category: sports
+  - github_id: YANW-RGB/nubotrip-global-visa-arrival-mcp
+    description: >-
+      Free zero-auth read-only travel intelligence MCP server and CC-BY-4.0
+      dataset covering bilateral visa rules, official digital arrival card
+      portals across 11 passports and 14 destinations, roaming vs 5G eSIM
+      benchmarks, arrival survival kits, and EU261/UK261/US DOT flight delay
+      rights.
+    category: travel-and-transportation
