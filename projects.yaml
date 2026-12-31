@@ -1161,6 +1161,9 @@ projects:
       dbt Core/Cloud CLI, project metadata discovery, model information, and
       semantic layer querying capabilities.
     category: data-platforms
+  - github_id: blureshot/webtrackly-mcp
+    description: Explores domain datasets and their schemas.
+    category: data-platforms
   - github_id: keboola/mcp-server
     description: >-
       interact with Keboola Connection Data Platform. This server provides tools
