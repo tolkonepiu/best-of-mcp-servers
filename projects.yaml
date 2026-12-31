@@ -3617,6 +3617,11 @@ projects:
       stores & App Store, Greenhouse/Lever/Ashby ATS jobs, Chrome Web Store, Y
       Combinator, Hacker News and Bluesky.
     category: search-data-extraction
+  - github_id: best-mcp/best-mcp-servers
+    description: >-
+      Search 70,000+ MCP servers by name, service or task. Every result links to
+      a listing page with its install command, endpoint and repository.
+    category: aggregators
   - github_id: MoonlightClarity/BLACKICE
     description: >-
       Windows desktop agent with an MCP bridge that gives ChatGPT, Claude and
