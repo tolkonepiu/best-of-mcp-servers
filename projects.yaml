@@ -3970,3 +3970,6 @@ projects:
       with 7 tools, K-Oracle RPNs, MAP-Elites, and SHA-256 evidence receipts
       explicitly tagged non-formal.
     category: data-science-tools
+  - github_id: Andrei0181/bnb-data-engine
+    category: aggregators
+    description: Hosted pay-per-call x402 & MCP gateway with 37 deterministic tools for AI agents (MCP rug-pull scanner, LLM context compressor, GOST/DIN/AISI/GB cross-reference, Kelly & POPCNT quant guardrails).
