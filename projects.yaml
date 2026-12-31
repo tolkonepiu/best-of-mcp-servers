@@ -602,7 +602,7 @@ projects:
       Cloud, supporting ECS, Cloud Monitor, OOS and widely used cloud products.
     category: cloud-platforms
   - github_id: blureshot/valebyte-mcp
-    description: Compares VPS plans, estimates workload costs and lists datacenter locations.
+    description: Compares VPS costs and lists datacenter locations.
     category: cloud-platforms
   - github_id: awslabs/mcp
     description:
