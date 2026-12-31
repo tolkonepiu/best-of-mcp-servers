@@ -1506,6 +1506,12 @@ projects:
       Project Index, and Engine Source via MCP. 119 actions across 9 domains.
       Pure C++, embedded Streamable HTTP server, no Python bridges.
     category: gaming
+  - github_id: zamb124/linnex-plugins
+    description: >-
+      Official plugins and setup for the hosted Linnex MCP server. Search
+      documents, recall project decisions and retrieve wiki pages over
+      Streamable HTTP with OAuth.
+    category: knowledge-and-memory
   - github_id: apecloud/ApeRAG
     description: >-
       Production-ready RAG platform combining Graph RAG, vector search, and
