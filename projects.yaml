@@ -89,6 +89,13 @@ categories:
     title: OS Automation
     subtitle: MCP servers for OS automation
   - category: search-data-extraction
+  - github_id: kestreldatadev-lgtm/kestrel-data-mcp
+    description: >-
+      Zero-dependency MIT MCP server (stdio and zero-auth Streamable HTTP) with
+      7 live tools for AI SEO audits, SEC EDGAR Form D funding, ATS and remote
+      tech jobs, Google News signals, App Store reviews, and YouTube
+      transcripts.
+    category: search-data-extraction
     title: Search & Data Extraction
     subtitle: MCP servers for search and data extraction
   - category: security
