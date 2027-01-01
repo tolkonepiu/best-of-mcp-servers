@@ -4005,3 +4005,9 @@ projects:
       5-in-1 MIT MCP server for YC startups, ATS jobs, website contacts, Shopify
       catalogs, and App Store reviews via 256MB Apify Actors.
     category: web-scraping
+  - github_id: windycylind/samefont-ai-mcp
+    description: >-
+      Stateless, read-only remote MCP server and Agent Skills for planning
+      font-preserving image text edits, text removal, zero-upload screenshot
+      redaction, credit estimates, and compliance checks.
+    category: architecture-and-design
