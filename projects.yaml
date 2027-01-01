@@ -4011,3 +4011,8 @@ projects:
       font-preserving image text edits, text removal, zero-upload screenshot
       redaction, credit estimates, and compliance checks.
     category: architecture-and-design
+  - github_id: Tobiasmidskards/ippytv-bridge
+    description: >-
+      Lets an AI assistant find, play, screenshot and diagnose your own live
+      IPTV channels and programme guide in the IPPYTV app on Apple TV.
+    category: multimedia-process
