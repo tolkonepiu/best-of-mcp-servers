@@ -4019,3 +4019,9 @@ projects:
   - github_id: voicedot/voicedot-agent-plugin
     description: Read pinned website feedback in coding agents via Voicedot MCP.
     category: developer-tools
+  - github_id: krautdawg/vergabemeister-plugin
+    description: >-
+      Finds German and EU public tenders, checks whether one fits your company,
+      records requirements and deadlines with quotes and prepares bid forms via
+      a hosted remote MCP server with OAuth (account required, free plan).
+    category: search-data-extraction
