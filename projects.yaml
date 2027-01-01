@@ -1976,6 +1976,12 @@ projects:
       MCP server for Radare2 disassembler. Provides AI with capability to
       disassemble and look into binaries for reverse engineering.
     category: security
+  - github_id: benvi-labs/benvi-mcp
+    description: >-
+      Shared-expense ledger MCP server for AI assistants with receipt and order
+      OCR, 2-layer duplicate blocking, deterministic dish-by-dish tax proration,
+      shareable group invites, and spending insights. Hosted at benvi.dev/mcp.
+    category: finance-and-fintech
   - github_id: zinja-coder/apktool-mcp-server
     description: >-
       APKTool MCP Server is a MCP server for the Apk Tool to provide automation
