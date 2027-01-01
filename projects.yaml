@@ -754,6 +754,11 @@ projects:
       mostly in Russian. Returns short dated claims with links where available.
       Free, sign-in with Telegram.
     category: search-data-extraction
+  - github_id: TeleKoala/telekoala-mcp
+    description: >-
+      Hosted, read-only search in a human-reviewed directory of public Telegram
+      bots, channels, groups, sticker packs and emoji packs. No login, no key.
+    category: search-data-extraction
   - github_id: chigwell/telegram-mcp
     description: >-
       Telegram API integration for accessing user data, managing dialogs (chats,
