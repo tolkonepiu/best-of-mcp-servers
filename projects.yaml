@@ -4057,3 +4057,10 @@ projects:
       deleted-tweet recovery, follow tracking, profile updates, and tweet
       lookups.
     category: social-media
+  - github_id: crossly-dev/crossly-mcp
+    description: >-
+      Official MCP server of Crossly, a crosslisting platform for resellers:
+      create and update listings across marketplaces and manage inventory,
+      orders, offers and sales for the signed-in seller. Hosted with OAuth
+      sign-in or run locally with a personal access token.
+    category: other-tools-and-integrations
