@@ -4017,5 +4017,5 @@ projects:
       IPTV channels and programme guide in the IPPYTV app on Apple TV.
     category: multimedia-process
   - github_id: voicedot/voicedot-agent-plugin
-    description: Connects coding agents to the hosted Voicedot MCP server to read website feedback pinned to page elements and prepare changes for human review.
+    description: Read pinned website feedback in coding agents via Voicedot MCP.
     category: developer-tools
