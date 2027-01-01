@@ -4049,3 +4049,11 @@ projects:
       certification scope and the factory profile to B2B buyers through
       read-only tools.
     category: other-tools-and-integrations
+  - github_id: xanguard-tech/xanguard-mcp-server
+    description: >-
+      Official MCP server for Xanguard, a sub-second real-time Twitter/X
+      monitoring and lookup API (199 ms 7-day B2B WebSocket median). Exposes
+      tools for live latency telemetry, real-time stream target management,
+      deleted-tweet recovery, follow tracking, profile updates, and tweet
+      lookups.
+    category: social-media
