@@ -145,6 +145,12 @@ projects:
       redaction and metadata leak auditing, OOXML fidelity fixture lookups, and
       16-benchmark voice-agent dataset queries.
     category: security
+  - github_id: LiveApiSec/liveapisec-mcp
+    description: >-
+      MCP server for the LiveAPISec Developer API: run and read API security
+      scans, findings, CI verdicts, compliance mapping and certificates from AI
+      agents. Hosted Streamable HTTP endpoint and local stdio via PyPI.
+    category: security
   - github_id: simonvreeman/politieke-club-mcp
     description: >-
       Hosted MCP server with facts about Dutch politics and their sources: the
@@ -748,11 +754,21 @@ projects:
       mostly in Russian. Returns short dated claims with links where available.
       Free, sign-in with Telegram.
     category: search-data-extraction
+  - github_id: TeleKoala/telekoala-mcp
+    description: >-
+      Hosted, read-only search in a human-reviewed directory of public Telegram
+      bots, channels, groups, sticker packs and emoji packs. No login, no key.
+    category: search-data-extraction
   - github_id: chigwell/telegram-mcp
     description: >-
       Telegram API integration for accessing user data, managing dialogs (chats,
       channels, groups), retrieving messages, sending messages and handling read
       status.
+    category: communication
+  - github_id: GramCrewHQ/telegram-mcp
+    description: >-
+      Multi-account Telegram MCP connector that lets AI tools such as Claude and
+      ChatGPT read the chats you pick and draft replies.
     category: communication
   - github_id: InditexTech/mcp-teams-server
     description: >-
@@ -1500,6 +1516,12 @@ projects:
       Project Index, and Engine Source via MCP. 119 actions across 9 domains.
       Pure C++, embedded Streamable HTTP server, no Python bridges.
     category: gaming
+  - github_id: zamb124/linnex-plugins
+    description: >-
+      Official plugins and setup for the hosted Linnex MCP server. Search
+      documents, recall project decisions and retrieve wiki pages over
+      Streamable HTTP with OAuth.
+    category: knowledge-and-memory
   - github_id: apecloud/ApeRAG
     description: >-
       Production-ready RAG platform combining Graph RAG, vector search, and
@@ -1954,6 +1976,12 @@ projects:
       MCP server for Radare2 disassembler. Provides AI with capability to
       disassemble and look into binaries for reverse engineering.
     category: security
+  - github_id: benvi-labs/benvi-mcp
+    description: >-
+      Shared-expense ledger MCP server for AI assistants with receipt and order
+      OCR, 2-layer duplicate blocking, deterministic dish-by-dish tax proration,
+      shareable group invites, and spending insights. Hosted at benvi.dev/mcp.
+    category: finance-and-fintech
   - github_id: zinja-coder/apktool-mcp-server
     description: >-
       APKTool MCP Server is a MCP server for the Apk Tool to provide automation
@@ -3957,3 +3985,81 @@ projects:
       each with official source and last-checked date; search quotas, get
       entries, list expiring offers. Zero-dependency Python, data CC BY 4.0.
     category: finance-and-fintech
+  - github_id: malupp-com/whatscook-mcp
+    description: >-
+      Search a household's saved recipes, plan meals for chosen days, save new
+      recipes and manage the shopping list. Hosted server with OAuth sign-in;
+      needs a WhatsCook account.
+    category: other-tools-and-integrations
+  - github_id: l4rp7/vexil-evo
+    description: >-
+      Empirical hypothesis-search and active falsification stdio MCP companion
+      server for Vexil covering chemistry, biology, and non-closed-form domains
+      with 7 tools, K-Oracle RPNs, MAP-Elites, and SHA-256 evidence receipts
+      explicitly tagged non-formal.
+    category: data-science-tools
+  - github_id: IranRouter/iranrouter-mcp-server
+    description: >-
+      Search the models available on IranRouter, ask a model for a second
+      opinion, compare answers from two or three models, and check API health.
+      Runs locally over stdio and needs an IranRouter API key.
+    category: developer-tools
+  - github_id: a1lane/a1lane-mcp
+    description: >-
+      Draft, schedule and publish social posts and videos across 12 platforms,
+      plus 7 community connectors, with per-destination delivery receipts.
+    category: social-media
+  - github_id: l4rp7/vexil
+    description: >-
+      Zero-dependency Rust scientific verification kernel, systems language, and
+      local stdio MCP server exposing 64 catalog tools behind a bounded 2-tool
+      default (vexil_find, vexil_exec), with BigInt Sylvester PSD and
+      conservation checks, Lean 4 export, and tamper-evident preprint checks.
+    category: data-science-tools
+  - github_id: miltung/mirtung-seo-media-mcp
+    description: >-
+      5-in-1 MIT MCP server for Technical SEO/GEO (llms.txt), Google News URL
+      decoding, podcast host emails, email verification, and keyword
+      autocomplete.
+    category: web-scraping
+  - github_id: miltung/mirtung-growth-sales-mcp
+    description: >-
+      5-in-1 MIT MCP server for YC startups, ATS jobs, website contacts, Shopify
+      catalogs, and App Store reviews via 256MB Apify Actors.
+    category: web-scraping
+  - github_id: windycylind/samefont-ai-mcp
+    description: >-
+      Stateless, read-only remote MCP server and Agent Skills for planning
+      font-preserving image text edits, text removal, zero-upload screenshot
+      redaction, credit estimates, and compliance checks.
+    category: architecture-and-design
+  - github_id: Tobiasmidskards/ippytv-bridge
+    description: >-
+      Lets an AI assistant find, play, screenshot and diagnose your own live
+      IPTV channels and programme guide in the IPPYTV app on Apple TV.
+    category: multimedia-process
+  - github_id: voicedot/voicedot-agent-plugin
+    description: Read pinned website feedback in coding agents via Voicedot MCP.
+    category: developer-tools
+  - github_id: krautdawg/vergabemeister-plugin
+    description: >-
+      Finds German and EU public tenders, checks whether one fits your company,
+      records requirements and deadlines with quotes and prepares bid forms via
+      a hosted remote MCP server with OAuth (account required, free plan).
+    category: search-data-extraction
+  - github_id: WHONOTDESIGNIT/ishine-b2b-mcp
+    description: >-
+      Official MCP server for iShine, an OEM/ODM manufacturer of home-use IPL
+      hair-removal devices and LED light-therapy beauty devices. It exposes
+      product specifications, MOQ and order terms, return policy, per-model
+      certification scope and the factory profile to B2B buyers through
+      read-only tools.
+    category: other-tools-and-integrations
+  - github_id: xanguard-tech/xanguard-mcp-server
+    description: >-
+      Official MCP server for Xanguard, a sub-second real-time Twitter/X
+      monitoring and lookup API (199 ms 7-day B2B WebSocket median). Exposes
+      tools for live latency telemetry, real-time stream target management,
+      deleted-tweet recovery, follow tracking, profile updates, and tweet
+      lookups.
+    category: social-media
