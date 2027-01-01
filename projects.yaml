@@ -3982,3 +3982,8 @@ projects:
       opinion, compare answers from two or three models, and check API health.
       Runs locally over stdio and needs an IranRouter API key.
     category: developer-tools
+  - github_id: a1lane/a1lane-mcp
+    description: >-
+      Draft, schedule and publish social posts and videos across 12 platforms,
+      plus 7 community connectors, with per-destination delivery receipts.
+    category: social-media
