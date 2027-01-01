@@ -3976,3 +3976,9 @@ projects:
       with 7 tools, K-Oracle RPNs, MAP-Elites, and SHA-256 evidence receipts
       explicitly tagged non-formal.
     category: data-science-tools
+  - github_id: IranRouter/iranrouter-mcp-server
+    description: >-
+      Search the models available on IranRouter, ask a model for a second
+      opinion, compare answers from two or three models, and check API health.
+      Runs locally over stdio and needs an IranRouter API key.
+    category: developer-tools
