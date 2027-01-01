@@ -4060,7 +4060,7 @@ projects:
   - github_id: JohnLemonNFT/giftback-open-data
     description: >-
       Official remote Streamable HTTP MCP server (14 tools, 6 guided prompts,
-      zero auth) and CC-BY-4.0 open datasets for GiftBack: build universal
-      baby, wedding, and birthday registries, compare US cash-fund fees,
-      run Secret Santa draws, and organize virtual White Elephant exchanges.
+      zero auth) and CC-BY-4.0 open datasets for GiftBack: build universal baby,
+      wedding, and birthday registries, compare US cash-fund fees, run Secret
+      Santa draws, and organize virtual White Elephant exchanges.
     category: other-tools-and-integrations
