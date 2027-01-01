@@ -4041,3 +4041,11 @@ projects:
       records requirements and deadlines with quotes and prepares bid forms via
       a hosted remote MCP server with OAuth (account required, free plan).
     category: search-data-extraction
+  - github_id: WHONOTDESIGNIT/ishine-b2b-mcp
+    description: >-
+      Official MCP server for iShine, an OEM/ODM manufacturer of home-use IPL
+      hair-removal devices and LED light-therapy beauty devices. It exposes
+      product specifications, MOQ and order terms, return policy, per-model
+      certification scope and the factory profile to B2B buyers through
+      read-only tools.
+    category: other-tools-and-integrations
