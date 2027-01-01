@@ -4016,3 +4016,6 @@ projects:
       Lets an AI assistant find, play, screenshot and diagnose your own live
       IPTV channels and programme guide in the IPPYTV app on Apple TV.
     category: multimedia-process
+  - github_id: voicedot/voicedot-agent-plugin
+    description: Read pinned website feedback in coding agents via Voicedot MCP.
+    category: developer-tools
