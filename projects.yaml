@@ -760,6 +760,11 @@ projects:
       channels, groups), retrieving messages, sending messages and handling read
       status.
     category: communication
+  - github_id: GramCrewHQ/telegram-mcp
+    description: >-
+      Multi-account Telegram MCP connector that lets AI tools such as Claude and
+      ChatGPT read the chats you pick and draft replies.
+    category: communication
   - github_id: InditexTech/mcp-teams-server
     description: >-
       MCP server that integrates Microsoft Teams messaging (read, post, mention,
