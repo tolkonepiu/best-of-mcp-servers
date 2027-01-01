@@ -3987,3 +3987,11 @@ projects:
       Draft, schedule and publish social posts and videos across 12 platforms,
       plus 7 community connectors, with per-destination delivery receipts.
     category: social-media
+  - github_id: R7lab/r7lab-mcp-actors
+    description: >-
+      Read-only Streamable HTTP MCP server exposing 12 pure-HTTP intelligence
+      tools for Post-Quantum TLS 1.3 and SSH auditing, GEO and AI crawler
+      readiness, Chrome MV3 extension risk, YC startup search, TrustMRR,
+      prediction markets, and Korea kimchi premium data, with optional
+      500-credit trial keys and x402 v2 USDC pay-per-call.
+    category: search-data-extraction
