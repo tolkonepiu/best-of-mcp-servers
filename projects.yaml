@@ -3994,3 +3994,9 @@ projects:
       default (vexil_find, vexil_exec), with BigInt Sylvester PSD and
       conservation checks, Lean 4 export, and tamper-evident preprint checks.
     category: data-science-tools
+  - github_id: miltung/mirtung-seo-media-mcp
+    description: >-
+      5-in-1 MIT MCP server for Technical SEO/GEO (llms.txt), Google News URL
+      decoding, podcast host emails, email verification, and keyword
+      autocomplete.
+    category: web-scraping
