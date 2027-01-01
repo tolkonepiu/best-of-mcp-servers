@@ -3987,3 +3987,10 @@ projects:
       Draft, schedule and publish social posts and videos across 12 platforms,
       plus 7 community connectors, with per-destination delivery receipts.
     category: social-media
+  - github_id: l4rp7/vexil
+    description: >-
+      Zero-dependency Rust scientific verification kernel, systems language, and
+      local stdio MCP server exposing 64 catalog tools behind a bounded 2-tool
+      default (vexil_find, vexil_exec), with BigInt Sylvester PSD and
+      conservation checks, Lean 4 export, and tamper-evident preprint checks.
+    category: data-science-tools
