@@ -4098,3 +4098,9 @@ projects:
       Self-hosted TypeScript framework whose endpoint definitions are served as
       MCP tools, and also as CLI commands, web pages and agent tools.
     category: developer-tools
+  - github_id: fetchgrid/fetchgrid-mcp
+    description: >-
+      Remote Streamable HTTP and stdio MCP server for real-time public Instagram
+      creator emails, Reels play & save counts, account country verification,
+      LinkedIn companies, and Meta Ad Library research.
+    category: search-data-extraction
