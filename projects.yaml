@@ -4121,3 +4121,10 @@ projects:
       clients. Each transactional edit is one Revit Undo entry, and a read-only
       mode is available. Runs locally on Windows.
     category: architecture-and-design
+  - github_id: diatomfoundry/muserush-mcp
+    description: >-
+      Read-only remote Streamable HTTP MCP server for muserush.net with 21 tools
+      covering verified creative contests, AI-use policy checks, tool commercial
+      rights and pricing, winning workflows, Mock Jury review packs, and daily
+      creative signals.
+    category: art-and-culture
