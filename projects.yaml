@@ -4115,3 +4115,9 @@ projects:
       Self-hosted TypeScript framework whose endpoint definitions are served as
       MCP tools, and also as CLI commands, web pages and agent tools.
     category: developer-tools
+  - github_id: sharafutdinovdi/revit-model-mcp
+    description: >-
+      Read, check and edit live Autodesk Revit 2022-2027 projects from MCP
+      clients. Each transactional edit is one Revit Undo entry, and a read-only
+      mode is available. Runs locally on Windows.
+    category: architecture-and-design
