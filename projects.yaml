@@ -4093,3 +4093,8 @@ projects:
       direct routes (180+ countries and territories) via Streamable HTTP or
       local stdio. Zero auth or API key required.
     category: travel-and-transportation
+  - github_id: techfreaque/next-vibe
+    description: >-
+      Self-hosted TypeScript framework whose endpoint definitions are served as
+      MCP tools, and also as CLI commands, web pages and agent tools.
+    category: developer-tools
