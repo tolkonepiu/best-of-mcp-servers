@@ -2318,6 +2318,11 @@ projects:
       reusing your components and tokens, or create frames, text, styles,
       variables and screens.
     category: architecture-and-design
+  - github_id: mishafyi/OpenFigma-MCP
+    description: >-
+      Agents read and edit the files open in the Figma desktop app, through a
+      plugin of its own. No API key and no monthly limit.
+    category: architecture-and-design
   - github_id: DayuanJiang/next-ai-draw-io
     description: >-
       Draw and edit draw.io diagrams from your project's files on a live browser
