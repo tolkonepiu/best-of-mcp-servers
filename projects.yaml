@@ -124,6 +124,9 @@ categories:
     title: Other Tools and Integrations
     subtitle: MCP servers for other tools and integrations
 projects:
+- github_id: Tomedes-Org/machinetranslation.com-mcp
+  description: MachineTranslation.com MCP by Tomedes brings SMART multi-model consensus translation from Tomedes to AI chats.
+  category: translation-services
   - github_id: agent-rsvp/mcp
     description:
       A permanent address and private inbox for your AI agent to message the
