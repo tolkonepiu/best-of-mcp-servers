@@ -1195,6 +1195,12 @@ projects:
       MCP server that gives AI assistants seamless access to shadcn/ui v4
       components, blocks, demos, and metadata.
     category: developer-tools
+  - github_id: mishafyi/OpenDesign-MCP
+    description: >-
+      Finds a ready-made UI component by what it does, among 200,000 for
+      websites, iPhone and Mac apps, and shows the candidates side by side.
+      Searches work offline.
+    category: developer-tools
   - github_id: kadykov/mcp-openapi-schema-explorer
     description:
       Token-efficient access to OpenAPI/Swagger specs via MCP Resources.
