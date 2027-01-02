@@ -4079,3 +4079,10 @@ projects:
       HTTP server with OAuth sign-in. Needs a FileFeed account; the free plan is
       enough.
     category: file-systems
+  - github_id: mr-attcs/schemaforge-mcp-servers
+    description: >-
+      Zero-dependency Python STDIO and Streamable HTTP OAuth MCP server for
+      structured B2B data extraction across public Shopify product catalogs,
+      Greenhouse, Lever, and Ashby job boards, OpenAlex scientific papers, npm
+      packages, and Hacker News tech signals.
+    category: browser-automation
