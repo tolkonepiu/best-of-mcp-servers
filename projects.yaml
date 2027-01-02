@@ -4079,3 +4079,6 @@ projects:
       HTTP server with OAuth sign-in. Needs a FileFeed account; the free plan is
       enough.
     category: file-systems
+  - github_id: AI2ROOT/ai2root-mcp
+    description: Read-only CVE, CISA KEV, EPSS and patch-state lookup for AI-stack components.
+    category: other-tools-and-integrations
