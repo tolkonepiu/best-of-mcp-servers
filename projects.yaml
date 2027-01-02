@@ -4144,6 +4144,6 @@ projects:
     category: monitoring
   - github_id: dash-pup/dash-mcp
     description: >-
-      Connect AI clients to a paid Dash workspace to delegate tasks,
-      schedule work and use connected apps.
+      Connect AI clients to a paid Dash workspace to delegate tasks, schedule
+      work and use connected apps.
     category: workplace-and-productivity
