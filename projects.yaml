@@ -1267,6 +1267,12 @@ projects:
       Xcode integration for project management, file operations, and build
       automation
     category: developer-tools
+  - github_id: mishafyi/Apple-Docs-2.0-MCP
+    description: >-
+      Agents read Apple's API reference, sample code, design and review
+      guidelines and WWDC sessions before they write Swift, then check their
+      code for outdated APIs.
+    category: developer-tools
   - github_id: janwilmake/openapi-mcp-server
     description: Connect any HTTP/REST API server using an Open API spec (v3)
     category: developer-tools
