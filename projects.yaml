@@ -4142,3 +4142,8 @@ projects:
       144 MIT telemetry adapters with 24h token volume, cross-venue model
       pricing, market anomalies, and 5-axis Verifiability Rosette v2 scoring.
     category: monitoring
+  - github_id: dash-pup/dash-mcp
+    description: >-
+      Connect AI clients to a paid Dash workspace to delegate tasks,
+      schedule work and use connected apps.
+    category: workplace-and-productivity
