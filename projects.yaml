@@ -3996,6 +3996,12 @@ projects:
       delivery zones and reports. Hosted server with OAuth sign-in; needs a
       DelivApp account.
     category: other-tools-and-integrations
+  - github_id: j8c2026/ai-free-tier-dataset-mcp
+    description: >-
+      Verified free tiers for AI APIs: 190+ tracked entries and growing, each
+      with official source and last-checked date; search quotas, get entries,
+      list expiring offers. Zero-dependency Python, data CC BY 4.0.
+    category: finance-and-fintech
   - github_id: malupp-com/whatscook-mcp
     description: >-
       Search a household's saved recipes, plan meals for chosen days, save new
