@@ -4086,3 +4086,10 @@ projects:
       Greenhouse, Lever, and Ashby job boards, OpenAlex scientific papers, npm
       packages, and Hacker News tech signals.
     category: browser-automation
+  - github_id: YANW-RGB/esim-home-mcp
+    description: >-
+      Query live prepaid 5G/4G travel and business eSIM prices, partner
+      carriers, measured latency, and Daypass Unlimited availability across 103
+      direct routes (180+ countries and territories) via Streamable HTTP or
+      local stdio. Zero auth or API key required.
+    category: travel-and-transportation
