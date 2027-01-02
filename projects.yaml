@@ -4128,3 +4128,10 @@ projects:
       rights and pricing, winning workflows, Mock Jury review packs, and daily
       creative signals.
     category: art-and-culture
+  - github_id: crawlapi-dev/crawl
+    description: >-
+      Official crawlapi CLI and MCP server (hosted OAuth 2.1 or API key, plus
+      local stdio) that turns public web pages, JavaScript sites, PDFs, Office
+      documents, YouTube transcripts, and X posts into clean markdown or
+      structured JSON, including custom JSON Schema extraction.
+    category: search-data-extraction
